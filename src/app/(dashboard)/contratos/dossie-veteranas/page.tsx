@@ -94,6 +94,7 @@ export default async function DossieVeteranasPage() {
         aditivos: adits.map(a => ({ id: a.id, titulo: a.titulo, resumo: a.resumo, dataAssinatura: a.data_assinatura, assinado: a.assinado, driveUrl: a.drive_url })),
         arquivos,
         extraido: ext,
+        reajuste2027: ext?.reajuste_2027 ?? null,
         manual,
         lacunas: lac,
         regua,

@@ -199,7 +199,15 @@
     "tipo": "contrato"
    }
   ],
-  "gerado_em": "2026-12-29"
+  "gerado_em": "2026-12-29",
+  "reajuste_2027": {
+   "tipo": "ipca",
+   "rotulo": "IPCA",
+   "valor": "R$ 15,00 por aluno × IPCA acumulado. Parcela mínima hoje R$ 3.045,00 (203 alunos). A cada 1% de IPCA, +R$ 30,45 por mês.",
+   "quando": "Parcela 13, vence 05/02/2027 (aniversário do contrato).",
+   "clausula": "cl. 4.2.2 e 4.2.3",
+   "obs": "Deflação conta como zero. O valor final depende do IPCA apurado. O contrato não fixa o período de apuração. Cabe renegociação extraordinária por alta de papel, logística ou software (30 dias)."
+  }
  },
  "2bc24e2d-4efc-4128-974f-fb514207c627": {
   "escola": "CEA - Centro de Ensino Ágape",
@@ -397,7 +405,15 @@
     "tipo": "contrato"
    }
   ],
-  "gerado_em": "2026-12-29"
+  "gerado_em": "2026-12-29",
+  "reajuste_2027": {
+   "tipo": "ipca",
+   "rotulo": "IPCA",
+   "valor": "R$ 15,00 por aluno × IPCA acumulado. Parcela mínima hoje R$ 450,00 (30 alunos). A cada 1% de IPCA, +R$ 4,50 por mês.",
+   "quando": "Parcela 13, vence 05/02/2027 (aniversário do contrato).",
+   "clausula": "cl. 4.2.2 e 4.2.3",
+   "obs": "Deflação conta como zero. O contrato não fixa o período de apuração do IPCA."
+  }
  },
  "bdf7fe81-c373-4be9-9de3-4e048fa80e80": {
   "escola": "Escola Cristã do Reino",
@@ -597,7 +613,16 @@
     "tipo": "contrato"
    }
   ],
-  "gerado_em": "2026-12-29"
+  "gerado_em": "2026-12-29",
+  "reajuste_2027": {
+   "tipo": "tabela",
+   "rotulo": "Tabela fixa",
+   "sem_indice": true,
+   "valor": "R$ 20,75 por aluno (era R$ 20,00 em 2026): +3,75%. Parcela mínima R$ 498,00 (24 alunos).",
+   "quando": "Janeiro de 2027, parcela com vencimento dia 10.",
+   "clausula": "cl. 4.2.2 e Anexo II",
+   "obs": "Sem cláusula de reajuste por índice nem de renegociação extraordinária. O preço de cada ano já está escrito no contrato (2028: R$ 21,75; 2029: R$ 22,50)."
+  }
  },
  "a677e7ba-52d1-41b0-b276-79b7042bd05a": {
   "escola": "Colégio Journey",
@@ -815,7 +840,16 @@
    "Assinaturas manuscritas ou em imagem podem não aparecer na extração de texto. 'tem_assinatura_comprovada: false' do contrato significa 'sem assinatura nem trilha no texto', e não prova de que não foi assinado.",
    "Valores anuais de 2026 e 2027 foram calculados por mim a partir das parcelas e do aditivo. 2028 e 2029 ficam null porque dependem do IPCA."
   ],
-  "gerado_em": "2026-12-29"
+  "gerado_em": "2026-12-29",
+  "reajuste_2027": {
+   "tipo": "fixo",
+   "rotulo": "Preço fixo (aditivo)",
+   "valor": "R$ 24,00 por aluno × 342 = R$ 8.208,00 por mês (2026: R$ 4.945,00). +66% na parcela; +11,6% no valor por aluno.",
+   "quando": "Janeiro de 2027. IPCA só a partir de jan/2028.",
+   "clausula": "Aditivo cl. 3.1.2 e 3.2",
+   "alerta": "O salto vem do fim do subsídio integral de 112 alunos do Ensino Médio, que valia só em 2026. O aditivo não define o mínimo de 2028 e 2029.",
+   "obs": "O contrato original não tinha reajuste, só desconto decrescente."
+  }
  },
  "5c70228b-0226-4bbb-8bc6-9facf2202d75": {
   "escola": "Educar Londrina (CEI Educar Kids)",
@@ -1022,7 +1056,16 @@
    "O 'valor_previsto_total' de 2026 (R$57.412,00) é cálculo meu somando competências. A 1ª parcela (R$3.300,00) foi paga em out/2025, e há quem conte o devido em 2026 como R$54.112,00.",
    "O minimo_alunos por ano (200) vem da cl. 4.4, que fala em 'limite mínimo ... em cada ano de contrato conforme a cl. 4.1'. O contrato não traz tabela por ano."
   ],
-  "gerado_em": "2026-12-29"
+  "gerado_em": "2026-12-29",
+  "reajuste_2027": {
+   "tipo": "ipca",
+   "rotulo": "IPCA",
+   "valor": "R$ 16,50 por aluno × IPCA acumulado. Parcela mínima hoje R$ 3.300,00 (200 alunos). A cada 1% de IPCA, +R$ 33,00 por mês.",
+   "quando": "Parcela 13, vence 12/01/2027 (aniversário do contrato).",
+   "clausula": "cl. 4.2.2 e 4.2.3; Anexo II",
+   "alerta": "O censo de 2026 apurou 322 alunos. Os 122 acima do mínimo tiveram condição transitória até dez/2026. Em 2027 o excedente volta ao valor por aluno com IPCA.",
+   "obs": "Deflação conta como zero. Cabe renegociação extraordinária (cl. 4.2.3)."
+  }
  },
  "9b4c9253-e356-4e0d-988b-6a95373c6ada": {
   "escola": "Colégio Cristão Amar",
@@ -1219,7 +1262,17 @@
    "Assinaturas manuscritas ou em imagem podem não aparecer na extração. 'tem_assinatura_comprovada: false' significa que há só carimbo digital da Contratante no texto e nenhuma trilha, e não prova de que o Contratado não assinou.",
    "Não há aditivo para esta escola entre os arquivos fornecidos."
   ],
-  "gerado_em": "2026-12-29"
+  "gerado_em": "2026-12-29",
+  "reajuste_2027": {
+   "tipo": "tabela",
+   "rotulo": "Tabela fixa",
+   "sem_indice": true,
+   "valor": "R$ 28,75 por aluno (era R$ 25,00): +15%. Mínimo sobe de 180 para 240 alunos. Parcela mínima R$ 6.900,00 (2026: R$ 4.500,00).",
+   "quando": "Janeiro de 2027.",
+   "clausula": "cl. 5.1.1 e 5.2.3",
+   "alerta": "A parcela mínima sobe 53% porque o valor por aluno e o mínimo de alunos crescem juntos. O PDF não mostra assinatura da We Make.",
+   "obs": "Sem cláusula de reajuste por índice. O IGP-M só corrige atraso (cl. 5.7). Em 2028: R$ 30,00 e mínimo de 320."
+  }
  },
  "5fce1869-dc56-426b-8fbe-102e9b0fc10f": {
   "escola": "Escola Cristã Paz",
@@ -1415,7 +1468,15 @@
    "O arquivo se chama '[conformidade]'. Não vi outra versão de contrato desta escola no Drive; a busca foi só pelo fileId informado.",
    "O endereço de faturamento, e-mail financeiro e IE ficaram nulos porque o contrato não os traz. O endereço da sede está em partes.endereco."
   ],
-  "gerado_em": "2026-12-29"
+  "gerado_em": "2026-12-29",
+  "reajuste_2027": {
+   "tipo": "sem_reajuste_2027",
+   "rotulo": "Sem reajuste em 2027",
+   "valor": "Contrato começa em 01/01/2027 com R$ 3.762,00 por mês (base mínima de 180 alunos). Nada a reajustar neste ano.",
+   "quando": "Primeiro reajuste por IPCA após 12 meses, ou seja, jan/2028. O contrato não escreve o mês.",
+   "clausula": "cl. 4.5 a 4.5.5",
+   "obs": "Índice negativo vira zero. Há renegociação por fato extraordinário (cl. 4.5.4)."
+  }
  },
  "95a3e9d8-b4d0-42d5-9ad5-c32a8a4ed4ca": {
   "escola": "ACR Classical Christian School",
@@ -1610,7 +1671,16 @@
    "PDF lido por inteiro: 20 páginas, com trilha de auditoria. Não foi cortado em 80 páginas, e o texto está legível.",
    "A cl. 2.2 'a' pede para o Censo nome e e-mail do responsável, sem o CPF; as versões das outras escolas pedem CPF (cl. 9.2.1 deste contrato restringe seu uso)."
   ],
-  "gerado_em": "2026-12-29"
+  "gerado_em": "2026-12-29",
+  "reajuste_2027": {
+   "tipo": "tabela",
+   "rotulo": "Tabela fixa em 2027",
+   "valor": "R$ 23,25 por aluno (era R$ 20,00): +16,25%. Parcela mínima R$ 976,50 (42 alunos). IPCA só a partir de 2028.",
+   "quando": "Janeiro de 2027. Primeiro IPCA na parcela 22, vence 05/01/2028.",
+   "clausula": "cl. 4.4.3",
+   "alerta": "A cláusula diz \"aniversário do contrato\" (abril), mas as parcelas e o Anexo II colocam o reajuste em janeiro. O período de apuração do IPCA não é definido.",
+   "obs": "Vigência de 45 meses, retroativa a abril/2026."
+  }
  },
  "c22f82b8-5021-419e-bd0f-a7b131b63910": {
   "escola": "Escola Sagrados Corações",
@@ -1814,7 +1884,15 @@
    "Todos os dados abaixo (vigência, valores, minimo, multas) são da minuta, não de contrato comprovadamente em vigor.",
    "PDF lido por inteiro, sem corte em 80 páginas; texto legível."
   ],
-  "gerado_em": "2026-12-29"
+  "gerado_em": "2026-12-29",
+  "reajuste_2027": {
+   "tipo": "tabela",
+   "rotulo": "Tabela fixa (minuta)",
+   "valor": "R$ 17,50 por aluno (era R$ 15,00): +16,7%. Parcela mínima R$ 1.050,00 (60 alunos). IPCA só a partir de 2029.",
+   "quando": "Janeiro de 2027. Primeiro IPCA na parcela 37, vence 07/01/2029.",
+   "clausula": "cl. 4.2.2 a 4.2.4",
+   "alerta": "Só existe a minuta, sem assinatura. Essas condições só valem se o contrato assinado repetir a minuta."
+  }
  },
  "d0c20506-e7ec-4fc7-8921-bc9e522996e1": {
   "escola": "Escola Cristã Aprender e Viver",
@@ -2053,6 +2131,15 @@
    "PDFs lidos por inteiro, sem corte em 80 páginas.",
    "A data de assinatura do contrato original é 2025-10-15 (última assinatura, a da testemunha). O documento é de 13 de outubro de 2025."
   ],
-  "gerado_em": "2026-12-29"
+  "gerado_em": "2026-12-29",
+  "reajuste_2027": {
+   "tipo": "kit",
+   "rotulo": "Kit We Make (2TA)",
+   "valor": "Sem reajuste em 2027: Kit a R$ 250,00 por aluno por ano × 158 = R$ 39.500,00, em 5 parcelas de R$ 7.900,00 (jan a mai). IPCA só a partir de 2028.",
+   "quando": "Reajuste do Kit a cada ano letivo, a partir de 2028, pelo IPCA dos 12 meses até outubro. Exige aditivo anual.",
+   "clausula": "2TA cl. 6.1 a 6.7",
+   "alerta": "O 2TA não tem assinatura comprovada no PDF. Sem ele vale a tabela do contrato original: R$ 18,25 por aluno, mínimo de 150 = R$ 2.737,50 por mês (R$ 32.850,00 no ano).",
+   "obs": "2026 é gratuito no contrato original (premiação da ACSI Brasil)."
+  }
  }
 }

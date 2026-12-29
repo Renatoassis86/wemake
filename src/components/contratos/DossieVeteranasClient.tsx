@@ -2,7 +2,7 @@
 
 import { useState, useTransition } from 'react'
 import { formatCurrency } from '@/lib/utils'
-import type { DossieExtraido, DossieManual, ItemEskolare } from '@/lib/dossie-veteranas'
+import type { DossieExtraido, DossieManual, ItemEskolare, Reajuste2027 } from '@/lib/dossie-veteranas'
 import { DriveDocViewer } from './DriveDocViewer'
 import { DossieArquivos, type ArquivoDossie } from './DossieArquivos'
 import { salvarDossieManual } from '@/app/(dashboard)/contratos/dossie-veteranas/actions'
@@ -31,6 +31,7 @@ export interface DossieEscola {
   aditivos: { id: string; titulo: string; resumo: string | null; dataAssinatura: string | null; assinado: boolean; driveUrl: string | null }[]
   arquivos: ArquivoDossie[]
   extraido: DossieExtraido | null
+  reajuste2027: Reajuste2027 | null
   manual: Partial<DossieManual> | null
   lacunas: Lacuna[]
   regua: ItemEskolare[]
@@ -299,6 +300,63 @@ function Eskolare({ e }: { e: DossieEscola }) {
   )
 }
 
+
+const COR_REAJ: Record<string, 'verde' | 'amarelo' | 'cinza'> = { ipca: 'amarelo', tabela: 'cinza', fixo: 'amarelo', kit: 'verde', sem_reajuste_2027: 'verde' }
+
+function Reajuste2027Bloco({ e }: { e: DossieEscola }) {
+  const r = e.reajuste2027
+  if (!r) {
+    return (
+      <div style={{ margin: '0 0 1rem', padding: '.8rem 1rem', borderRadius: 10, background: '#fee2e2', color: '#991b1b', fontSize: '.82rem' }}>
+        <b>Reajuste 2027:</b> nenhuma cláusula de reajuste identificada neste contrato. Confira o PDF.
+      </div>
+    )
+  }
+  return (
+    <div style={{ margin: '0 0 1rem', padding: '.9rem 1rem', borderRadius: 10, background: '#f4fbfc', border: '1px solid #bde3ea', display: 'flex', flexDirection: 'column', gap: '.4rem' }}>
+      <div style={{ display: 'flex', gap: '.6rem', alignItems: 'center', flexWrap: 'wrap' }}>
+        <strong style={{ fontSize: '.85rem', color: C.ink }}>Reajuste em 2027</strong>
+        <Pill cor={COR_REAJ[r.tipo] ?? 'cinza'}>{r.rotulo}</Pill>
+        {r.sem_indice ? <Pill cor="vermelho">Sem cláusula de reajuste por índice</Pill> : null}
+        <span style={{ fontSize: '.72rem', color: '#94a3b8' }}>{r.clausula}</span>
+      </div>
+      <div style={{ fontSize: '.84rem', color: C.ink }}>{r.valor}</div>
+      <div style={{ fontSize: '.78rem', color: C.mut }}><b>Quando:</b> {r.quando}</div>
+      {r.alerta ? <div style={{ fontSize: '.78rem', color: '#92400e', background: '#fef3c7', padding: '.4rem .6rem', borderRadius: 8 }}>{r.alerta}</div> : null}
+      {r.obs ? <div style={{ fontSize: '.76rem', color: C.mut }}>{r.obs}</div> : null}
+    </div>
+  )
+}
+
+function ResumoReajuste2027({ escolas }: { escolas: DossieEscola[] }) {
+  return (
+    <div style={{ border: `1px solid ${C.line}`, borderRadius: 12, background: '#fff', overflow: 'hidden' }}>
+      <div style={{ padding: '.8rem 1.1rem', borderBottom: `1px solid ${C.line}`, background: C.bg }}>
+        <strong style={{ fontSize: '.88rem', color: C.ink }}>Reajuste em 2027, escola por escola</strong>
+        <span style={{ marginLeft: '.6rem', fontSize: '.74rem', color: C.mut }}>conforme cada contrato e aditivo. Abra a escola para ver a cláusula e os alertas.</span>
+      </div>
+      <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '.78rem' }}>
+        <tbody>
+          {escolas.map(e => {
+            const r = e.reajuste2027
+            return (
+              <tr key={e.escolaId} style={{ borderBottom: `1px solid ${C.line}`, verticalAlign: 'top' }}>
+                <td style={{ padding: '.55rem 1.1rem', fontWeight: 700, color: C.ink, width: 210 }}>{e.nome}</td>
+                <td style={{ padding: '.55rem .5rem', width: 190 }}>
+                  {r ? <Pill cor={COR_REAJ[r.tipo] ?? 'cinza'}>{r.rotulo}</Pill> : <Pill cor="vermelho">Sem cláusula identificada</Pill>}
+                  {r?.sem_indice ? <div style={{ marginTop: '.25rem' }}><Pill cor="vermelho">Sem cláusula de índice</Pill></div> : null}
+                </td>
+                <td style={{ padding: '.55rem .5rem', color: C.ink }}>{r ? r.valor : '—'}{r?.alerta ? <div style={{ color: '#92400e', marginTop: '.2rem' }}>⚠ {r.alerta}</div> : null}</td>
+                <td style={{ padding: '.55rem 1.1rem .55rem .5rem', color: C.mut, width: 230 }}>{r ? r.quando : '—'}</td>
+              </tr>
+            )
+          })}
+        </tbody>
+      </table>
+    </div>
+  )
+}
+
 const ABAS = ['Documentos', 'Condições', 'Aditivos', 'Lacunas contratuais', 'Dados Eskolare'] as const
 
 export function DossieVeteranasClient({ escolas, tabelaOk }: { escolas: DossieEscola[]; tabelaOk: boolean }) {
@@ -312,6 +370,7 @@ export function DossieVeteranasClient({ escolas, tabelaOk }: { escolas: DossieEs
           Os campos preenchidos à mão (censo, pago em 2026, dados Eskolare) só salvam depois de rodar <b>add_dossie_veteranas.sql</b> no Supabase. O resto da página já funciona.
         </div>
       ) : null}
+      <ResumoReajuste2027 escolas={escolas} />
       {escolas.map(e => {
         const obrig = e.regua.filter(i => i.obrigatorio)
         const okEsk = obrig.filter(i => i.ok).length
@@ -331,6 +390,7 @@ export function DossieVeteranasClient({ escolas, tabelaOk }: { escolas: DossieEs
             </button>
             {open ? (
               <div style={{ padding: '0 1.1rem 1.2rem' }}>
+                <Reajuste2027Bloco e={e} />
                 <div role="tablist" style={{ display: 'flex', gap: '.3rem', borderBottom: `1px solid ${C.line}`, margin: '.2rem 0 1rem', flexWrap: 'wrap' }}>
                   {ABAS.map(a => (
                     <button key={a} type="button" role="tab" aria-selected={aba === a} onClick={() => setAba(a)}

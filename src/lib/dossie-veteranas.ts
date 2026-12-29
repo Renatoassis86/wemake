@@ -27,6 +27,19 @@ export interface DossieExtraido {
   lacunas_vs_modelo_atual?: { item: string; situacao: 'ok' | 'ausente' | 'divergente' | string; detalhe?: string | null }[]
   pontos_de_atencao?: string[]
   avisos?: string[]
+  reajuste_2027?: Reajuste2027
+}
+
+/** Como o contrato manda reajustar para 2027 (resumo conferido contra as cláusulas). */
+export interface Reajuste2027 {
+  tipo: 'ipca' | 'tabela' | 'fixo' | 'kit' | 'sem_reajuste_2027' | string
+  rotulo: string
+  valor: string
+  quando: string
+  clausula: string
+  sem_indice?: boolean
+  alerta?: string
+  obs?: string
 }
 
 /** Campos preenchidos à mão (tabela dossie_veteranas). */
