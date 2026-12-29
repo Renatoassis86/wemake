@@ -122,7 +122,7 @@ function RankingBarras({ titulo, itens, maior }: { titulo: string; itens: { nome
   )
 }
 
-export function ContratosDashboardClient({ data, mapa }: { data: DashboardData; mapa: React.ReactNode }) {
+export function ContratosDashboardClient({ data, mapa, ipca }: { data: DashboardData; mapa: React.ReactNode; ipca?: React.ReactNode }) {
   const { kpis, modeloComercial, alunosPorSegmento, renovacoes, contratosResumo, clausulasEspeciais, reajuste2027 } = data
 
   const topAnual = [...contratosResumo].filter(c => c.valorAnual > 0).sort((a, b) => b.valorAnual - a.valorAnual).slice(0, 10)
@@ -167,6 +167,8 @@ export function ContratosDashboardClient({ data, mapa }: { data: DashboardData; 
         <Kpi label="Cláusulas Especiais" value={String(kpis.comClausulaEspecial)} insight="Contratos com condição comercial fora do padrão — ver lista de referência abaixo." color="#dc2626" bg="#fef2f2" border="#fecaca" />
       </div>
 
+
+      {ipca}
 
       {/* ── Reajuste em 2027 por escola veterana (destaque) ───────────── */}
       {reajuste2027.length > 0 && (

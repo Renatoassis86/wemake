@@ -5,6 +5,8 @@ import { calcTotalAlunosContrato, calcValorTotalContrato, SERIES_CONTRATO } from
 // isso é montado aqui (Server Component) e passado pronto como children pro
 // componente client, em vez de ser importado lá dentro.
 import { extraidoDaEscola } from '@/lib/dossie-veteranas'
+import { getIpcaRef, escolasComReajusteIpca } from '@/lib/ipca-referencia'
+import { IpcaCard } from '@/components/contratos/IpcaCard'
 import { BrasilMapa } from '@/components/comercial/BrasilMapa'
 
 export const dynamic = 'force-dynamic'
@@ -16,6 +18,7 @@ const MODELO_LABEL: Record<string, string> = {
 
 export default async function ContratosPage() {
   const admin = createAdminClient()
+  const ipca = await getIpcaRef()
 
   const [{ data: contratos }, { data: aditivos }] = await Promise.all([
     admin.from('contratos').select('*'),
@@ -141,5 +144,5 @@ export default async function ContratosPage() {
 
   const data: DashboardData = { kpis, modeloComercial, alunosPorSegmento, renovacoes, contratosResumo, clausulasEspeciais, reajuste2027 }
 
-  return <ContratosDashboardClient data={data} mapa={<BrasilMapa porEstado={porEstado} width={360} height={360} />} />
+  return <ContratosDashboardClient data={data} mapa={<BrasilMapa porEstado={porEstado} width={360} height={360} />} ipca={<IpcaCard ipca={ipca} escolas={escolasComReajusteIpca()} />} />
 }

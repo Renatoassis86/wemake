@@ -3,6 +3,8 @@ import { createAdminClient } from '@/lib/supabase/admin'
 import { calcTotalAlunosContrato, calcValorTotalContrato, SERIES_CONTRATO } from '@/lib/contratos'
 import { extraidoDaEscola, KIT_POR_SERIE, reguaEskolare, type DossieManual } from '@/lib/dossie-veteranas'
 import { DossieVeteranasClient, type DossieEscola, type Lacuna } from '@/components/contratos/DossieVeteranasClient'
+import { getIpcaRef, escolasComReajusteIpca } from '@/lib/ipca-referencia'
+import { IpcaCard } from '@/components/contratos/IpcaCard'
 import type { ArquivoDossie } from '@/components/contratos/DossieArquivos'
 
 export const dynamic = 'force-dynamic'
@@ -13,6 +15,7 @@ const dg = (s: string | null | undefined) => (s ?? '').replace(/\D/g, '')
 
 export default async function DossieVeteranasPage() {
   const admin = createAdminClient()
+  const ipca = await getIpcaRef()
 
   const [{ data: contratos }, { data: aditivos }, { data: arquivosRaw }, { data: precads }, manualRes] = await Promise.all([
     admin.from('contratos').select('*').eq('marcado_veterana', true).eq('declinou', false),
@@ -115,6 +118,7 @@ export default async function DossieVeteranasPage() {
         em relação ao nosso modelo atual e os dados que a Eskolare pede para abrir o acordo. {comLacuna} têm lacunas contratuais;{' '}
         {eskProntas} já estão com o cadastro Eskolare completo. Clique numa escola para abrir o dossiê.
       </p>
+      <div style={{ marginBottom: '1rem' }}><IpcaCard ipca={ipca} escolas={escolasComReajusteIpca()} /></div>
       <DossieVeteranasClient escolas={escolas} tabelaOk={tabelaOk} />
     </section>
   )
