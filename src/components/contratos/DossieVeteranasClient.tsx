@@ -357,6 +357,56 @@ function ResumoReajuste2027({ escolas }: { escolas: DossieEscola[] }) {
   )
 }
 
+type Aba = 'Documentos' | 'Condições' | 'Aditivos' | 'Lacunas contratuais' | 'Dados Eskolare'
+
+/** Tudo o que ainda impede de subir o acordo de venda desta escola na Eskolare. */
+function pendenciasDoAcordo(e: DossieEscola): { texto: string; onde: Aba }[] {
+  const p: { texto: string; onde: Aba }[] = []
+  for (const i of e.regua.filter(i => i.obrigatorio && !i.ok)) {
+    p.push({ texto: i.rotulo === 'CNPJ (dígito válido)' ? 'CNPJ com dígito válido' : i.rotulo, onde: 'Dados Eskolare' })
+  }
+  const lac = (nome: string) => e.lacunas.find(l => l.origem === 'banco' && l.item.startsWith(nome) && l.situacao !== 'ok')
+  if (lac('Alunos por série')) p.push({ texto: 'Alunos por série (censo real): hoje estão todos lançados numa série só', onde: 'Condições' })
+  const semKit = e.series.filter(s => !s.kit)
+  if (semKit.length) p.push({ texto: `Kit da Eskolare ainda não mapeado para ${semKit.map(s => s.rotulo).join(', ')} (${semKit.reduce((a, s) => a + s.qtd, 0)} alunos)`, onde: 'Dados Eskolare' })
+  if (lac('Assinatura comprovada')) p.push({ texto: 'Contrato assinado em PDF: o disponível é minuta ou não tem trilha de assinatura', onde: 'Documentos' })
+  if (lac('Contrato anexado')) p.push({ texto: 'Anexar o contrato (PDF) para o acordo', onde: 'Documentos' })
+  const semAss = e.aditivos.filter(a => !a.assinado)
+  if (semAss.length) p.push({ texto: `Aditivo sem assinatura registrada: ${semAss.map(a => a.titulo).join('; ')}`, onde: 'Aditivos' })
+  if (lac('Modelo comercial atual')) p.push({ texto: 'Definir o modelo de 2027: contrato em mensalidade, a migração para o Kit exige aditivo (o total do acordo tem de bater com o valor do contrato)', onde: 'Lacunas contratuais' })
+  return p
+}
+
+function AcordoPendencias({ e, ir }: { e: DossieEscola; ir: (a: Aba) => void }) {
+  const lista = pendenciasDoAcordo(e)
+  if (lista.length === 0) {
+    return (
+      <div style={{ margin: '0 0 1rem', padding: '.8rem 1rem', borderRadius: 10, background: '#dcfce7', color: '#166534', fontSize: '.84rem', fontWeight: 700 }}>
+        Acordo de venda: nada pendente. Pronto para subir na Eskolare.
+      </div>
+    )
+  }
+  return (
+    <div style={{ margin: '0 0 1rem', padding: '.9rem 1rem', borderRadius: 10, background: '#fff7ed', border: '1.5px solid #fb923c' }}>
+      <div style={{ display: 'flex', gap: '.6rem', alignItems: 'center', flexWrap: 'wrap', marginBottom: '.5rem' }}>
+        <strong style={{ fontSize: '.85rem', color: '#9a3412' }}>Falta para subir o acordo de venda</strong>
+        <Pill cor="amarelo">{lista.length} pendência{lista.length !== 1 ? 's' : ''}</Pill>
+      </div>
+      <ul style={{ margin: 0, padding: 0, listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '.3rem' }}>
+        {lista.map((x, i) => (
+          <li key={i} style={{ display: 'flex', gap: '.6rem', alignItems: 'baseline', fontSize: '.8rem', color: '#431407' }}>
+            <span style={{ color: '#dc2626', fontWeight: 800 }}>✕</span>
+            <span style={{ flex: 1 }}>{x.texto}</span>
+            <button type="button" onClick={() => ir(x.onde)} style={{ border: 'none', background: 'none', cursor: 'pointer', fontSize: '.72rem', fontWeight: 700, color: C.teal, whiteSpace: 'nowrap' }}>
+              {x.onde} →
+            </button>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )
+}
+
 const ABAS = ['Documentos', 'Condições', 'Aditivos', 'Lacunas contratuais', 'Dados Eskolare'] as const
 
 export function DossieVeteranasClient({ escolas, tabelaOk }: { escolas: DossieEscola[]; tabelaOk: boolean }) {
@@ -390,6 +440,7 @@ export function DossieVeteranasClient({ escolas, tabelaOk }: { escolas: DossieEs
             </button>
             {open ? (
               <div style={{ padding: '0 1.1rem 1.2rem' }}>
+                <AcordoPendencias e={e} ir={a => setAba(a)} />
                 <Reajuste2027Bloco e={e} />
                 <div role="tablist" style={{ display: 'flex', gap: '.3rem', borderBottom: `1px solid ${C.line}`, margin: '.2rem 0 1rem', flexWrap: 'wrap' }}>
                   {ABAS.map(a => (
