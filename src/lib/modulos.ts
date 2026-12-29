@@ -147,6 +147,7 @@ export const MODULOS: Modulo[] = [
       { nome: 'Visão geral', descricao: 'Dashboard de indicadores: receita contratada, mapa por estado, modelo comercial, renovações e cláusulas especiais.', href: '/contratos', status: 'disponível', icone: 'dashboard' },
       { nome: 'Jornada contratual', descricao: 'Minuta, retorno, envio e assinatura de cada contrato, com os arquivos da escola.', href: '/comercial/contratos', status: 'disponível', icone: 'jornada' },
       { nome: 'Dados dos Contratos', descricao: 'Dados sistematizados de cada contrato assinado, com visualização do documento original.', href: '/contratos/dados', status: 'disponível', icone: 'contratos-dados' },
+      { nome: 'Dossiê escolas veteranas', descricao: 'Contrato, aditivos, condições acordadas, lacunas contratuais e dados Eskolare de cada escola veterana, com local para anexar documentos.', href: '/contratos/dossie-veteranas', status: 'disponível', icone: 'contratos-dados' },
       { nome: 'Modelos e minutas', descricao: 'Modelos de contrato reutilizáveis.', status: 'em estruturação', icone: 'modelos' },
       { nome: 'Assinatura eletrônica', descricao: 'Envio e acompanhamento de assinaturas.', status: 'em estruturação', icone: 'assinatura' },
       { nome: 'Certidões e documentos', descricao: 'Certidões e documentos jurídicos da empresa e das escolas.', status: 'em estruturação', icone: 'certidoes' },

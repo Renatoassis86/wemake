@@ -1,0 +1,2058 @@
+{
+ "60e2c3bf-60a9-4a38-ae3c-c519dcdd3c4d": {
+  "escola": "CESE - Centro Educacional Sonho de Eloí",
+  "partes": {
+   "contratante_razao_social": "BETANIA DE KASSIA MARTINS ARAÚJO (nome fantasia: CENTRO EDUCACIONAL SONHO DE ELOÍ) (preâmbulo)",
+   "cnpj": "015.724.83/0001-61 (grafado assim no preâmbulo, fora do padrão XX.XXX.XXX/XXXX-XX)",
+   "representante_legal": "Betânia de Kássia Martins Araújo, CPF 727.724.094-49",
+   "endereco": "Rua Presidente João Pessoa, nº 18, Centro, Ingá/PB, CEP 58380-000",
+   "email": "pedagogicocese@gmail.com",
+   "telefone": "(83) 99148-0043 (WhatsApp)"
+  },
+  "vigencia": {
+   "inicio": "2026-01-01",
+   "fim": "2029-12-31",
+   "meses": 48,
+   "renovacao": "Sem prorrogação automática; continuidade só por aditamento expresso (cl. 7.2). Serviços de Ecologia Formativa começam na assinatura (cl. 7.1)."
+  },
+  "objeto_resumo": "Serviços de currículo pedagógico de educação tecnológica e maker com cosmovisão cristã (1º ao 9º ano do EF), plataforma virtual de aprendizagem, assessoria educacional e assessoria de ecologia formativa (cl. 1.1). Inclui empréstimo de 1 impressora 3D (cl. 6.2).",
+  "modelo_comercial": "mensalidade (valor por aluno/mês, com mínimo de alunos; 48 parcelas mensais, cl. 4.1.1 e 4.6)",
+  "valores": {
+   "descricao": "Valor de referência R$ 33,00/aluno/mês; preço negociado de R$ 15,00/aluno/mês no 1º ano (cl. 4.2, 4.2.1). Valor total do contrato de R$ 321.552,00 = 203 alunos x R$ 33,00 x 48 meses, ou seja, calculado ao valor de referência e não ao valor com desconto (cl. 4.1, 4.1.2).",
+   "mensalidade_inicial": 3045.0,
+   "por_ano": [
+    {
+     "ano": 2026,
+     "valor_mensal": 3045.0,
+     "valor_anual": 36540.0,
+     "valor_por_aluno": 15.0
+    },
+    {
+     "ano": 2027,
+     "valor_mensal": null,
+     "valor_anual": null,
+     "valor_por_aluno": null
+    },
+    {
+     "ano": 2028,
+     "valor_mensal": null,
+     "valor_anual": null,
+     "valor_por_aluno": null
+    },
+    {
+     "ano": 2029,
+     "valor_mensal": null,
+     "valor_anual": null,
+     "valor_por_aluno": null
+    }
+   ],
+   "desconto_progressivo": "Não há tabela de desconto progressivo. Há apenas o desconto do 1º ano (de R$ 33,00 para R$ 15,00, cl. 4.2). Do 13º mês em diante o valor por aluno é corrigido pelo IPCA (cl. 4.2.2); 2027 a 2029 ficam null porque dependem do IPCA acumulado, e o Anexo II só diz Reajuste anual.",
+   "forma_de_calculo": "Parcela mensal = alunos ativos x valor por aluno vigente, com piso de 203 alunos (R$ 3.045,00 no 1º ano, cl. 4.2.1). Alunos excedentes pagam o valor mensal por aluno vigente (cl. 4.4), inclusive retroativo entre atualizações do censo (cl. 4.4.1). 48 parcelas (cl. 4.6; Anexo II)."
+  },
+  "minimo_alunos": {
+   "por_ano": [
+    {
+     "ano": 2026,
+     "minimo": 203
+    },
+    {
+     "ano": 2027,
+     "minimo": 203
+    },
+    {
+     "ano": 2028,
+     "minimo": 203
+    },
+    {
+     "ano": 2029,
+     "minimo": 203
+    }
+   ],
+   "tolerancia_flutuacao": "Margem de até 8% para menos sobre o mínimo de 203 alunos (cl. 4.1.3). Dentro da margem, o valor unitário não muda e o faturamento mensal usa o número real de alunos matriculados. Pelo texto, o cálculo do limite é 203 x 0,92 = 186,76 alunos (conta minha, não está no contrato). O contrato não diz o que acontece abaixo da margem.",
+   "regra_excedente": "Aluno excedente paga o valor mensal por aluno vigente no período (cl. 4.4). Matrículas novas entram pelo censo, com cobrança retroativa se ocorrerem entre atualizações (cl. 4.4.1). O mínimo de 203 é citado como válido para cada ano de contrato (cl. 4.4), sem reajuste anual do número."
+  },
+  "censo": {
+   "existe_clausula": true,
+   "periodicidade_ou_data": "Cadastramento inicial até 27/02/2026 e atualizações bimestrais (cl. 2.6.2). O Anexo I lista, para cada ano de 2026 a 2029, cadastramento até 27 ou 28 de fevereiro e atualizações até 5 de maio, 5 de julho, 5 de setembro, 5 de novembro e 5 de dezembro.",
+   "como_funciona": "A Contratante cadastra e atualiza o Censo de Alunos no local indicado pela We Make (nome do aluno, segmento, série, turma, data de matrícula, data de saída em caso de transferência, e nome, CPF e e-mail do responsável; cl. 2.2 a e 2.6). O censo libera a plataforma e é base de cobrança de excedentes (cl. 4.4.1). O censo não ajusta o mínimo: ele só alimenta a cobrança de excedentes e a tolerância de 8% (cl. 4.1.3).",
+   "clausula": "cl. 2.2 a, 2.6, 2.6.1, 2.6.2, 4.4.1 e Anexo I"
+  },
+  "reajuste_anual": {
+   "indice": "IPCA (cl. 4.2.2). Se o IPCA acabar, vale o índice oficial que o substituir (cl. 4.2.2 b).",
+   "data_base": "Aniversário do contrato: primeiro reajuste na parcela nº 13 (vence 05/02/2027) e a cada 12 meses (cl. 4.2.2 c). Vigência começa em 01/01/2026.",
+   "regra": "Correção anual pelo IPCA acumulado. Deflação conta como zero e não reduz o valor (cl. 4.2.2 a). O primeiro reajuste parte da base de R$ 15,00 (cl. 4.2.2 c). Cabe ainda renegociação extraordinária se papel, logística ou licenciamento de software subirem de forma anormal, com 30 dias de negociação (cl. 4.2.3).",
+   "clausula": "cl. 4.2.2, 4.2.3, 4.6.1",
+   "tabela_propria": null
+  },
+  "pagamento": {
+   "forma": "Boleto ou transferência bancária (Banco Inter 077, ag. 0001, c/c 28894037-7, Pix CNPJ 48.760.895/0001-99) (cl. 4.7). O contrato não cita Eskolare.",
+   "parcelas": "48 parcelas mensais e sucessivas (cl. 4.6; Anexo II). Parcelas 1 a 12 de R$ 3.045,00. Parcelas 13 a 48 constam como Reajuste anual, sem valor.",
+   "dia_vencimento": "Dia 5 de cada mês (cl. 4.6 e 4.7). A parcela 48 vence em 05/01/2030, depois do fim da vigência.",
+   "primeira_parcela": "05/02/2026, R$ 3.045,00, referente à competência de janeiro/2026, com carência comercial e nada devido na assinatura (cl. 4.5).",
+   "juros": "Juros simples de mora de 1% ao mês, pro rata die (cl. 4.8)",
+   "multa": "2% (cl. 4.8), mais correção monetária pelo IGP-M ou, se extinto, índice substituto ou IPCA (cl. 4.8)",
+   "clausula": "cl. 4.5, 4.6, 4.7, 4.8, Anexo II"
+  },
+  "devido_em_2026": {
+   "valor_previsto_total": 36540.0,
+   "como_calculei": "12 parcelas de competência 2026 x R$ 3.045,00 (203 alunos x R$ 15,00, cl. 4.2.1 e Anexo II) = R$ 36.540,00, no mínimo contratual. Por data de vencimento, 11 parcelas caem em 2026 (05/02 a 05/12), somando R$ 33.495,00. A 12ª parcela vence em 05/01/2027. Não inclui excedentes (cl. 4.4), multa ou juros.",
+   "parcelas_2026": "Parcelas 1 a 12, R$ 3.045,00 cada, vencimentos de 05/02/2026 a 05/01/2027 (Anexo II)"
+  },
+  "comodato_equipamentos": "Empréstimo gratuito, durante a vigência, de 1 impressora 3D Flashforge A5M ou similar (cl. 6.2). A Contratante guarda e zela pelo equipamento (cl. 6.2.1). Ao fim de 48 meses, com a escola adimplente, a propriedade passa à escola por doação, sem custo (cl. 6.2.2). Em rescisão antecipada, por qualquer motivo, a impressora volta em perfeito funcionamento (cl. 6.2.3). Há deveres de uso e conservação (PLA/PETG, local limpo, comunicar avaria, sem reparo próprio; cl. 6.2.4).",
+  "rescisao_e_multa": "O descumprimento de qualquer cláusula gera rescisão imediata (cl. 5.1) e aplica a multa escalonada da cl. 7.3 (cl. 5.2). Rescisão unilateral imotivada por qualquer das partes: multa sobre o valor remanescente (parcelas vincendas) de 30% no 1º ano, 25% no 2º ano e 20% do 3º ano até o fim (cl. 7.3 a, b, c). A multa vale para as duas partes.",
+  "foro": "Comarca de Natal/RN (cl. 11.11)",
+  "clausulas_especiais": [
+   "Carência comercial: 1ª parcela (competência jan/2026) vence só em 05/02/2026 (cl. 4.5)",
+   "Margem de flutuação de 8% para menos no mínimo de alunos (cl. 4.1.3)",
+   "Renegociação extraordinária de preço por custo de papel, logística e licenciamento de software (cl. 4.2.3)",
+   "Impressora 3D em comodato com doação final por fidelidade (cl. 6.2.2)",
+   "Cobrança retroativa de matrículas feitas entre atualizações do censo (cl. 4.4.1)",
+   "Autorização de uso de imagem e marca da escola como case (cl. 2.5)",
+   "Vedação de uso de dados de alunos e responsáveis para marketing (cl. 9.6)",
+   "Sem prorrogação automática (cl. 7.2)",
+   "Custos da assessoria presencial de implantação ficam com a We Make, salvo se a escola não oferecer as condições mínimas e não avisar com 30 dias (cl. 6.1.3 a iii e iv)",
+   "Sigilo por 5 anos após o término (cl. 10.2)"
+  ],
+  "dados_para_eskolare": {
+   "razao_social": "BETANIA DE KASSIA MARTINS ARAÚJO (nome fantasia Centro Educacional Sonho de Eloí), conforme preâmbulo",
+   "cnpj": "015.724.83/0001-61 (conferir formato, preâmbulo)",
+   "inscricao_estadual": null,
+   "endereco_faturamento": null,
+   "email_financeiro": null,
+   "contato_portal": "pedagogicocese@gmail.com; WhatsApp (83) 99148-0043 (preâmbulo). O log de assinatura usa betaniadekassia@hotmail.com.",
+   "quem_recebe_kits": null
+  },
+  "lacunas_vs_modelo_atual": [
+   {
+    "item": "1. Cobrança por boleto/Eskolare prevista",
+    "situacao": "divergente",
+    "detalhe": "Cl. 4.7 prevê boleto ou transferência/Pix para conta da We Make no Banco Inter. Não cita Eskolare nem faturamento por terceiro. Mudar o faturador exige aditivo (cl. 11.5)."
+   },
+   {
+    "item": "2. Censo anual de alunos com ajuste do mínimo",
+    "situacao": "divergente",
+    "detalhe": "Há censo bimestral (cl. 2.6.2; Anexo I), mais frequente que o anual. Ele não ajusta o mínimo: só gera cobrança de excedentes (cl. 4.4.1). O mínimo de 203 é fixo nos 4 anos. O texto diz bimestral, mas o Anexo I lista 5 atualizações por ano (mai, jul, set, nov, dez)."
+   },
+   {
+    "item": "3. Reajuste anual com índice e data-base definidos",
+    "situacao": "ok",
+    "detalhe": "IPCA, anual, a partir da parcela 13 (aniversário do contrato), com piso zero em deflação (cl. 4.2.2). Ponto fraco: o reajuste parte da base de R$ 15,00, e o contrato não diz se o desconto sobre os R$ 33,00 permanece."
+   },
+   {
+    "item": "4. Previsão de migração para o Kit We Make 2027",
+    "situacao": "ausente",
+    "detalhe": "Nada sobre kit físico por aluno. Contrato de 48 meses em mensalidade até 2029 (cl. 7.1). A migração exigiria aditivo (cl. 11.5), e a rescisão unilateral tem multa de 30%, 25% ou 20% sobre o remanescente (cl. 7.3)."
+   },
+   {
+    "item": "5. Dados cadastrais completos para a Eskolare",
+    "situacao": "ausente",
+    "detalhe": "Constam razão social, CNPJ, sede, e-mail e WhatsApp. Faltam inscrição estadual, e-mail e contato financeiros, endereço de entrega de kits e responsável pelo recebimento. O CNPJ está com formatação irregular."
+   },
+   {
+    "item": "6. Assinatura comprovada (trilha) no PDF",
+    "situacao": "ok",
+    "detalhe": "Trilha Autentique completa com datas, IPs, CPFs e hash SHA256 do PDF, e as duas partes mais uma testemunha assinaram (20/20)."
+   },
+   {
+    "item": "7. Juros 1% a.m. e multa 2% por atraso",
+    "situacao": "ok",
+    "detalhe": "Multa de 2% e juros simples de 1% ao mês pro rata die, com correção pelo IGP-M (cl. 4.8)."
+   },
+   {
+    "item": "8. Comodato/equipamentos e destino ao fim",
+    "situacao": "ok",
+    "detalhe": "Impressora 3D em empréstimo gratuito (cl. 6.2), com doação ao final se cumprido o prazo de 48 meses e adimplente (cl. 6.2.2) e devolução em rescisão antecipada (cl. 6.2.3). Faltam número de série e valor do bem."
+   },
+   {
+    "item": "9. Mínimo de alunos e tolerância",
+    "situacao": "ok",
+    "detalhe": "Mínimo de 203 alunos e tolerância de 8% para menos (cl. 4.1 e 4.1.3). Lacuna: não diz como cobrar se o número cair abaixo de 8%."
+   },
+   {
+    "item": "10. Vigência alinhada ao ano letivo",
+    "situacao": "ok",
+    "detalhe": "Vigência de 01/01/2026 a 31/12/2029 (cl. 7.1), ano-calendário, e o censo cadastra até fevereiro. O contrato não fala em ano letivo, mas as 48 parcelas seguem até 05/01/2030, depois do fim da vigência, e sem cláusula de sobrevivência do pagamento (diferente da CEA, cl. 7.2)."
+   }
+  ],
+  "pontos_de_atencao": [
+   "Valor total de R$ 321.552,00 (cl. 4.1) usa R$ 33,00 por aluno. O contrato só prevê R$ 15,00 por aluno no 1º ano, então o total não é o valor realmente devido.",
+   "Não há valores de 2027 a 2029: o Anexo II traz Reajuste anual nas parcelas 13 a 48. Será preciso calcular o IPCA acumulado a cada aniversário.",
+   "Reajuste IPCA parte de R$ 15,00 (cl. 4.2.2 c). Não está dito se o preço volta ao valor de referência de R$ 33,00.",
+   "Rescisão unilateral imotivada tem multa de 30%, 25% ou 20% do remanescente (cl. 7.3). Isso pesa para a We Make migrar a escola para o Kit em 2027.",
+   "Cl. 5.1 diz rescisão imediata por qualquer descumprimento, mas cl. 5.2 só remete à multa da cl. 7.3 (que fala de rescisão imotivada).",
+   "O mínimo é de 203 alunos, e o contrato é de 48 meses. Alunos abaixo da margem de 8% não têm regra expressa.",
+   "A parcela 48 vence em 05/01/2030, depois do fim da vigência (31/12/2029), sem cláusula sobre pagamento depois do prazo.",
+   "O nome da Contratante no preâmbulo é de pessoa física (Betânia de Kássia Martins Araújo), com nome fantasia da escola. Confirmar a natureza jurídica antes de cadastrar na Eskolare.",
+   "A cl. 4.1.3 cita 'valor unitário mensal estipulado na cláusula 4.2', mas a 4.2 só trata do desconto do primeiro ano."
+  ],
+  "avisos": [
+   "PDF lido integralmente via read_file_content. Texto não vem cortado em 80 páginas (contrato com anexos, cerca de 14 páginas).",
+   "O texto tem as assinaturas manuscritas como imagens (Luiz M, Betânia). A comprovação vem da página de assinaturas Autentique.",
+   "CNPJ da escola impresso como 015.724.83/0001-61; transcrito como está."
+  ],
+  "documentos": [
+   {
+    "titulo": "7. CESE.pdf (Instrumento Particular de Contratação de Serviços, Natal/RN, 5 de dezembro de 2025)",
+    "fileId": "15sa2hd2d06bxtkrwUiehYisXvcG4nDgn",
+    "tem_assinatura_comprovada": true,
+    "obs_assinatura": "Página de assinaturas Autentique com hash SHA256 e link valida.ae. Dênis Júlio P. Francisco assinou em 05/12/2025 09:31; Betânia de Kássia M. Araújo assinou em 06/12/2025 09:18 (e-mail do log: betaniadekassia@hotmail.com, diferente do e-mail do preâmbulo); testemunha Luiz Felipe da Silva Marinho assinou em 05/12/2025. Autenticação 20/20 (cl. 11.10 prevê assinatura eletrônica).",
+    "tipo": "contrato"
+   }
+  ],
+  "gerado_em": "2026-12-29"
+ },
+ "2bc24e2d-4efc-4128-974f-fb514207c627": {
+  "escola": "CEA - Centro de Ensino Ágape",
+  "partes": {
+   "contratante_razao_social": "CEA CENTRO DE ENSINO AGAPE LTDA (nome fantasia CEA CENTRO DE ENSINO AGAPE)",
+   "cnpj": "57.486.834/0001-76",
+   "representante_legal": "Valéria Silva Máximo dos Santos, CPF 049.295.903-02",
+   "endereco": "Av. Santana Brito, nº 222, bairro Das Missionárias, Milagres/CE, CEP 63.250-000",
+   "email": "centrodeensinoagape08@gmail.com",
+   "telefone": "(88) 9 9361-6506 (WhatsApp)"
+  },
+  "vigencia": {
+   "inicio": "2026-01-01",
+   "fim": "2029-12-31",
+   "meses": 48,
+   "renovacao": "Sem prorrogação automática; só por aditamento expresso (cl. 7.3). Obrigações financeiras com vencimento após 31/12/2029 sobrevivem até a quitação (cl. 7.2)."
+  },
+  "objeto_resumo": "Serviços de currículo pedagógico de educação tecnológica e maker com cosmovisão cristã (1º ao 9º ano do EF), plataforma virtual de aprendizagem, assessoria educacional e assessoria de ecologia formativa (cl. 1.1). A We Make não faz investimento físico no espaço maker (cl. 3.1 e).",
+  "modelo_comercial": "mensalidade (valor por aluno/mês com mínimo de 30 alunos; 48 parcelas mensais, cl. 4.1.1 e 4.6)",
+  "valores": {
+   "descricao": "Valor de referência R$ 33,00/aluno/mês e preço negociado de R$ 15,00/aluno/mês no 1º ano (cl. 4.2, 4.2.1). Valor total do contrato de R$ 47.520,00 = 30 alunos x R$ 33,00 x 48 meses (cl. 4.1), calculado ao valor de referência.",
+   "mensalidade_inicial": 450.0,
+   "por_ano": [
+    {
+     "ano": 2026,
+     "valor_mensal": 450.0,
+     "valor_anual": 5400.0,
+     "valor_por_aluno": 15.0
+    },
+    {
+     "ano": 2027,
+     "valor_mensal": null,
+     "valor_anual": null,
+     "valor_por_aluno": null
+    },
+    {
+     "ano": 2028,
+     "valor_mensal": null,
+     "valor_anual": null,
+     "valor_por_aluno": null
+    },
+    {
+     "ano": 2029,
+     "valor_mensal": null,
+     "valor_anual": null,
+     "valor_por_aluno": null
+    }
+   ],
+   "desconto_progressivo": "Não há desconto progressivo em tabela. Só o desconto do 1º ano (R$ 33,00 para R$ 15,00, cl. 4.2). Do 13º mês em diante o valor por aluno é corrigido pelo IPCA (cl. 4.2.2); 2027 a 2029 ficam null porque dependem do índice (Anexo II: Reajuste anual).",
+   "forma_de_calculo": "Parcela = alunos ativos x valor por aluno vigente, com piso de 30 alunos (R$ 450,00 no 1º ano, cl. 4.2.1). Excedentes pagam o valor mensal por aluno vigente (cl. 4.4), inclusive retroativo entre atualizações do censo (cl. 4.4.1). 48 parcelas (cl. 4.6; Anexo II)."
+  },
+  "minimo_alunos": {
+   "por_ano": [
+    {
+     "ano": 2026,
+     "minimo": 30
+    },
+    {
+     "ano": 2027,
+     "minimo": 30
+    },
+    {
+     "ano": 2028,
+     "minimo": 30
+    },
+    {
+     "ano": 2029,
+     "minimo": 30
+    }
+   ],
+   "tolerancia_flutuacao": null,
+   "regra_excedente": "Aluno excedente paga o valor mensal por aluno vigente no período (cl. 4.4). Matrículas novas entram pelo censo, com cobrança retroativa se ocorrerem entre atualizações (cl. 4.4.1). O mínimo de 30 é referido para cada ano de contrato (cl. 4.4), sem ajuste anual."
+  },
+  "censo": {
+   "existe_clausula": true,
+   "periodicidade_ou_data": "Cadastramento inicial até 27/02/2026 e atualizações bimestrais (cl. 2.6.2). O Anexo I lista, em cada ano de 2026 a 2029, cadastramento até 27 ou 28 de fevereiro e atualizações até 5 de maio, 5 de julho, 5 de setembro, 5 de novembro e 5 de dezembro.",
+   "como_funciona": "A Contratante cadastra e atualiza o Censo no local indicado pela We Make (aluno, segmento, série, turma, data de matrícula e saída, e responsável com CPF e e-mail; cl. 2.2 a e 2.6). O censo libera a plataforma e embasa a cobrança de excedentes (cl. 4.4.1). Não ajusta o mínimo.",
+   "clausula": "cl. 2.2 a, 2.6, 2.6.1, 2.6.2, 4.4.1 e Anexo I"
+  },
+  "reajuste_anual": {
+   "indice": "IPCA (cl. 4.2.2). Se o IPCA acabar, vale o índice oficial que o substituir (cl. 4.2.2 b).",
+   "data_base": "Aniversário do contrato: primeiro reajuste na parcela nº 13 (vence 05/02/2027) e a cada 12 meses (cl. 4.2.2 c).",
+   "regra": "Correção anual pelo IPCA acumulado, com deflação tratada como zero (cl. 4.2.2 a). O primeiro reajuste parte de R$ 15,00 (cl. 4.2.2 c). Há renegociação extraordinária por custo de papel, logística ou licenciamento (cl. 4.2.3).",
+   "clausula": "cl. 4.2.2, 4.2.3, 4.6.1",
+   "tabela_propria": null
+  },
+  "pagamento": {
+   "forma": "Boleto ou transferência bancária (Banco Inter 077, ag. 0001, c/c 28894037-7, Pix CNPJ 48.760.895/0001-99) (cl. 4.7). Eskolare não é citada.",
+   "parcelas": "48 parcelas mensais e sucessivas (cl. 4.6; Anexo II). Parcelas 1 a 12 de R$ 450,00. Parcelas 13 a 48 constam como Reajuste anual, sem valor.",
+   "dia_vencimento": "Dia 05 de cada mês (cl. 4.6 e 4.7). A parcela 48 vence em 05/01/2030.",
+   "primeira_parcela": "05/02/2026, R$ 450,00, referente à competência de janeiro/2026, com carência comercial e nada devido na assinatura (cl. 4.5).",
+   "juros": "Juros simples de mora de 1% ao mês, pro rata die (cl. 4.8)",
+   "multa": "2% (cl. 4.8), mais correção pelo IGP-M ou, se extinto, índice substituto ou IPCA (cl. 4.8)",
+   "clausula": "cl. 4.5, 4.6, 4.7, 4.8, Anexo II"
+  },
+  "devido_em_2026": {
+   "valor_previsto_total": 5400.0,
+   "como_calculei": "12 parcelas de competência 2026 x R$ 450,00 (30 alunos x R$ 15,00, cl. 4.2.1 e Anexo II) = R$ 5.400,00, no mínimo contratual. Por vencimento, 11 parcelas caem em 2026 (05/02 a 05/12) e somam R$ 4.950,00. A 12ª vence em 05/01/2027. Não inclui excedentes (cl. 4.4), multa ou juros.",
+   "parcelas_2026": "Parcelas 1 a 12, R$ 450,00 cada, vencimentos de 05/02/2026 a 05/01/2027 (Anexo II)"
+  },
+  "comodato_equipamentos": null,
+  "rescisao_e_multa": "Descumprimento de qualquer cláusula gera rescisão imediata (cl. 5.1) e multa de 30% sobre o valor total do contrato da cl. 4.1 (cl. 5.2): 30% x R$ 47.520,00 = R$ 14.256,00 (conta minha). Rescisão unilateral: multa de 30% sobre o valor remanescente (cl. 7.4). Não há escalonamento regressivo nem multa menor com o passar do tempo.",
+  "foro": "Comarca de Natal/RN (cl. 11.11)",
+  "clausulas_especiais": [
+   "Carência comercial: 1ª parcela (competência jan/2026) vence em 05/02/2026 (cl. 4.5)",
+   "Renegociação extraordinária de preço por custo de papel, logística e licenciamento de software (cl. 4.2.3)",
+   "Parcelas vencidas após 31/12/2029 continuam exigíveis até a quitação (cl. 7.2)",
+   "Cobrança retroativa de matrículas feitas entre atualizações do censo (cl. 4.4.1)",
+   "Autorização de uso de imagem e marca da escola como case (cl. 2.5)",
+   "Custos da assessoria presencial de implantação ficam com a We Make, salvo condições mínimas não oferecidas e falta de aviso de 30 dias (cl. 6.1.3 a iii e iv)",
+   "Sem prorrogação automática (cl. 7.3)",
+   "Sigilo por 5 anos após o término (cl. 10.2)"
+  ],
+  "dados_para_eskolare": {
+   "razao_social": "CEA CENTRO DE ENSINO AGAPE LTDA",
+   "cnpj": "57.486.834/0001-76",
+   "inscricao_estadual": null,
+   "endereco_faturamento": null,
+   "email_financeiro": null,
+   "contato_portal": "centrodeensinoagape08@gmail.com; WhatsApp (88) 9 9361-6506 (preâmbulo)",
+   "quem_recebe_kits": null
+  },
+  "lacunas_vs_modelo_atual": [
+   {
+    "item": "1. Cobrança por boleto/Eskolare prevista",
+    "situacao": "divergente",
+    "detalhe": "Cl. 4.7 prevê boleto ou transferência/Pix para a conta da We Make no Banco Inter. Não cita Eskolare. Mudar exige aditivo (cl. 11.5)."
+   },
+   {
+    "item": "2. Censo anual de alunos com ajuste do mínimo",
+    "situacao": "divergente",
+    "detalhe": "Censo bimestral (cl. 2.6.2; Anexo I), não anual. Não ajusta o mínimo, que fica fixo em 30. Só gera cobrança de excedentes (cl. 4.4.1)."
+   },
+   {
+    "item": "3. Reajuste anual com índice e data-base definidos",
+    "situacao": "ok",
+    "detalhe": "IPCA anual a partir da parcela 13 (aniversário do contrato), piso zero em deflação (cl. 4.2.2). Parte da base de R$ 15,00."
+   },
+   {
+    "item": "4. Previsão de migração para o Kit We Make 2027",
+    "situacao": "ausente",
+    "detalhe": "Nada sobre kit físico. O contrato é de 48 meses em mensalidade até 2029 (cl. 7.1). A migração exige aditivo (cl. 11.5), e a rescisão unilateral custa 30% do remanescente (cl. 7.4)."
+   },
+   {
+    "item": "5. Dados cadastrais completos para a Eskolare",
+    "situacao": "ausente",
+    "detalhe": "Constam razão social, CNPJ, sede, e-mail e WhatsApp. Faltam inscrição estadual, contato financeiro, endereço de entrega de kits e responsável pelo recebimento."
+   },
+   {
+    "item": "6. Assinatura comprovada (trilha) no PDF",
+    "situacao": "ok",
+    "detalhe": "Trilha Autentique completa (datas, IPs, CPFs, hash) com as duas partes e a testemunha (19/19)."
+   },
+   {
+    "item": "7. Juros 1% a.m. e multa 2% por atraso",
+    "situacao": "ok",
+    "detalhe": "Multa de 2% e juros simples de 1% ao mês pro rata die, com correção pelo IGP-M (cl. 4.8)."
+   },
+   {
+    "item": "8. Comodato/equipamentos e destino ao fim",
+    "situacao": "ausente",
+    "detalhe": "Não há comodato nem equipamento da We Make com a escola. A escola compra todo o material do espaço maker (cl. 2.3 e 3.1 e)."
+   },
+   {
+    "item": "9. Mínimo de alunos e tolerância",
+    "situacao": "divergente",
+    "detalhe": "Há mínimo de 30 alunos (cl. 4.1), mas sem tolerância de flutuação. Não há regra para queda de matrículas."
+   },
+   {
+    "item": "10. Vigência alinhada ao ano letivo",
+    "situacao": "ok",
+    "detalhe": "Vigência de 01/01/2026 a 31/12/2029 (cl. 7.1), ano-calendário. A cl. 7.2 prevê que parcelas após 31/12/2029 continuam exigíveis."
+   }
+  ],
+  "pontos_de_atencao": [
+   "Valor total de R$ 47.520,00 (cl. 4.1) usa R$ 33,00 por aluno. A escola só tem R$ 15,00 por aluno no 1º ano, então o total não é o valor devido.",
+   "Não há valores de 2027 a 2029: o Anexo II diz Reajuste anual nas parcelas 13 a 48. O IPCA acumulado precisa ser calculado a cada aniversário.",
+   "Multa de 30% sobre o valor total do contrato, na cl. 5.2, vale para qualquer descumprimento, inclusive no último mês. A cl. 7.4 repete 30% sobre o remanescente. Duas bases para multa, com risco de contestação por desproporção.",
+   "Cl. 4.6 diz que o vencimento no dia 05 vale a partir da segunda parcela, mas a cl. 4.5 e o Anexo II fixam a 1ª parcela em 05/02/2026. Pequena inconsistência.",
+   "Cl. 4.2.2 c faz o reajuste partir de R$ 15,00 e não diz se o desconto sobre R$ 33,00 permanece.",
+   "Mínimo de apenas 30 alunos e 48 parcelas, com valor mensal mínimo de R$ 450,00 no 1º ano, rende pouco por escola. Conferir viabilidade do Kit 2027.",
+   "Não há tolerância de flutuação, ao contrário do CESE (cl. 4.1.3)."
+  ],
+  "avisos": [
+   "PDF lido integralmente via read_file_content. Texto não vem cortado em 80 páginas (contrato com anexos, cerca de 14 páginas).",
+   "O fileId do CEA no pedido estava truncado (1xxK... / 1xCJ...). Usei o fileId indicado na URL completa de reserva (1xRDDFdJp8Jcn5ArW3KsuuuedkN-4V2tC), que abriu normalmente como 8. Centro de Ensino Ágape.pdf.",
+   "Assinaturas manuscritas aparecem como imagem; a comprovação vem da página de assinaturas Autentique."
+  ],
+  "documentos": [
+   {
+    "titulo": "8. Centro de Ensino Ágape.pdf (Instrumento Particular de Contratação de Serviços, Natal/RN, 18 de dezembro de 2025)",
+    "fileId": "1xRDDFdJp8Jcn5ArW3KsuuuedkN-4V2tC",
+    "tem_assinatura_comprovada": true,
+    "obs_assinatura": "Trilha Autentique com hash SHA256 e link valida.ae. Dênis Júlio P. Francisco assinou em 18/12/2025 13:56; Valéria Silva Máximo dos Santos assinou em 19/12/2025 09:18 (e-mail do log igual ao do preâmbulo); testemunha Luiz Felipe da Silva Marinho assinou em 19/12/2025 11:08. Autenticação 19/19.",
+    "tipo": "contrato"
+   }
+  ],
+  "gerado_em": "2026-12-29"
+ },
+ "bdf7fe81-c373-4be9-9de3-4e048fa80e80": {
+  "escola": "Escola Cristã do Reino",
+  "partes": {
+   "contratante_razao_social": "ESCOLA CRISTÃ DO REINO LTDA (nome fantasia ESCOLA CRISTÃ DO REINO)",
+   "cnpj": "51653363/0001-67 (grafado assim no preâmbulo, sem pontuação completa)",
+   "representante_legal": "Bruna Flora Martins dos Santos Falbot, CPF 077.443.939-45",
+   "endereco": "Rua Santa Catarina, nº 1342, Centro, Campo Mourão/PR, CEP 87.300-410",
+   "email": "florafalbot@gmail.com",
+   "telefone": "(44) 3068-3020 (indicado como WhatsApp no preâmbulo); site https://escolacristadoreino.com.br/"
+  },
+  "vigencia": {
+   "inicio": "2026-01-01",
+   "fim": "2029-12-31",
+   "meses": 48,
+   "renovacao": "Sem prorrogação automática; só por aditamento expresso (cl. 7.2, que remete por erro à cláusula 8.1). Serviços de Ecologia Formativa começam na assinatura (cl. 7.1)."
+  },
+  "objeto_resumo": "Serviços de currículo pedagógico de educação tecnológica e maker com cosmovisão cristã para o Ensino Fundamental I (1º ao 5º ano, 100 planos de aula), plataforma virtual de aprendizagem, assessoria educacional (4 encontros) e assessoria de ecologia formativa (cl. 1.1, 6.1.1, 6.1.3). A escola assume os custos de viagem do onboarding presencial (cl. 2.12).",
+  "modelo_comercial": "mensalidade (valor por aluno/mês com mínimo de 24 alunos e tabela de preço por ano; 48 parcelas mensais, cl. 4.1, 4.2 e 4.5)",
+  "valores": {
+   "descricao": "Valor de referência R$ 33,00/aluno/mês x 24 alunos x 48 meses = R$ 38.016,00 (cl. 4.1, 4.1.1), com desconto de R$ 13.536,00 e valor final de R$ 24.480,00 (cl. 4.2). Preço por aluno com desconto fixo por ano letivo: R$ 20,00 em 2026, R$ 20,75 em 2027, R$ 21,75 em 2028 e R$ 22,50 em 2029 (cl. 4.2.1 a 4.2.4).",
+   "mensalidade_inicial": 480.0,
+   "por_ano": [
+    {
+     "ano": 2026,
+     "valor_mensal": 480.0,
+     "valor_anual": 5760.0,
+     "valor_por_aluno": 20.0
+    },
+    {
+     "ano": 2027,
+     "valor_mensal": 498.0,
+     "valor_anual": 5976.0,
+     "valor_por_aluno": 20.75
+    },
+    {
+     "ano": 2028,
+     "valor_mensal": 522.0,
+     "valor_anual": 6264.0,
+     "valor_por_aluno": 21.75
+    },
+    {
+     "ano": 2029,
+     "valor_mensal": 540.0,
+     "valor_anual": 6480.0,
+     "valor_por_aluno": 22.5
+    }
+   ],
+   "desconto_progressivo": "Desconto por aluno que diminui a cada ano: R$ 13,00 (2026), R$ 12,25 (2027), R$ 11,25 (2028) e R$ 10,50 (2029) sobre os R$ 33,00 (cl. 4.2.1 a 4.2.4). O preço por aluno sobe para R$ 20,00, 20,75, 21,75 e 22,50. A soma das 4 anuidades de mínimo fecha em R$ 24.480,00.",
+   "forma_de_calculo": "Parcela mínima mensal = 24 alunos x preço por aluno do ano (cl. 4.2.1 a 4.2.4). Alunos excedentes pagam o preço do ano vigente (cl. 4.4), com cobrança retroativa de matrículas entre censos (cl. 4.4.1). 48 parcelas (cl. 4.5; Anexo II)."
+  },
+  "minimo_alunos": {
+   "por_ano": [
+    {
+     "ano": 2026,
+     "minimo": 24
+    },
+    {
+     "ano": 2027,
+     "minimo": 24
+    },
+    {
+     "ano": 2028,
+     "minimo": 24
+    },
+    {
+     "ano": 2029,
+     "minimo": 24
+    }
+   ],
+   "tolerancia_flutuacao": null,
+   "regra_excedente": "Aluno excedente paga R$ 20,00 (2026), R$ 20,75 (2027), R$ 21,75 (2028) e R$ 22,50 (2029) (cl. 4.4). Matrículas novas entram pelo censo, com cobrança retroativa entre atualizações (cl. 4.4.1). O mínimo é indicado para cada ano do contrato (cl. 4.4, que remete por erro à cl. 5.1.1)."
+  },
+  "censo": {
+   "existe_clausula": true,
+   "periodicidade_ou_data": "Cadastramento inicial até 27/02/2026 e atualizações bimestrais (cl. 2.6.2). O Anexo I lista, em cada ano de 2026 a 2029, cadastramento até 27 ou 28 de fevereiro e atualizações até 5 de maio, 5 de julho, 5 de setembro, 5 de novembro e 5 de dezembro.",
+   "como_funciona": "A escola cadastra e atualiza o Censo no local indicado pela We Make (aluno, segmento, série, turma, datas, e responsável com CPF e e-mail; cl. 2.2 a e 2.6). Libera a plataforma e embasa a cobrança de excedentes (cl. 4.4.1). Não ajusta o mínimo.",
+   "clausula": "cl. 2.2 a, 2.6, 2.6.1, 2.6.2, 4.4.1 e Anexo I"
+  },
+  "reajuste_anual": {
+   "indice": null,
+   "data_base": null,
+   "regra": "Não há reajuste por índice. O contrato fixa o preço por aluno para cada ano (R$ 20,00 / 20,75 / 21,75 / 22,50) e o valor mensal mínimo (R$ 480 / 498 / 522 / 540), que muda em janeiro de cada ano letivo (cl. 4.2.1 a 4.2.4; Anexo II). Não há cláusula de renegociação extraordinária nem correção por IPCA/IGP-M do preço (IGP-M só incide sobre atraso, cl. 4.7).",
+   "clausula": "cl. 4.2.1 a 4.2.4 e Anexo II",
+   "tabela_propria": "Sim, em cl. 4.2.1 a 4.2.4: 2026 = R$ 20,00 (parcela R$ 480,00); 2027 = R$ 20,75 (R$ 498,00); 2028 = R$ 21,75 (R$ 522,00); 2029 = R$ 22,50 (R$ 540,00), todos com 24 alunos."
+  },
+  "pagamento": {
+   "forma": "Boleto ou transferência bancária (Banco Inter 077, ag. 0001, c/c 28894037-7, Pix CNPJ 48.760.895/0001-99) (cl. 4.6). Eskolare não é citada.",
+   "parcelas": "48 parcelas mensais e sucessivas (cl. 4.5; Anexo II): 12 x R$ 480,00 (2026), 12 x R$ 498,00 (2027), 12 x R$ 522,00 (2028), 12 x R$ 540,00 (2029).",
+   "dia_vencimento": "Dia 10 de cada mês (cl. 4.5 e 4.6). A 48ª parcela vence em 10/12/2029, dentro da vigência.",
+   "primeira_parcela": "R$ 480,00 até 10/01/2026 (cl. 4.3 e 4.5). A cl. 4.6 diz que o pagamento corre a partir de fevereiro de 2026 e que a primeira parcela é paga no dia da assinatura, o que conflita com a cl. 4.5.",
+   "juros": "Juros simples de mora de 1% ao mês, pro rata die (cl. 4.7)",
+   "multa": "2% (cl. 4.7), mais correção pelo IGP-M ou, se extinto, índice substituto ou IPCA (cl. 4.7)",
+   "clausula": "cl. 4.3, 4.5, 4.6, 4.7, Anexo II"
+  },
+  "devido_em_2026": {
+   "valor_previsto_total": 5760.0,
+   "como_calculei": "12 parcelas de R$ 480,00 (24 alunos x R$ 20,00, cl. 4.2.1 e 4.5), de 10/01/2026 a 10/12/2026, totalizando R$ 5.760,00, que o próprio contrato declara em 4.5. Todas vencem em 2026, e a data de hoje (29/12/2026) já passou do último vencimento. No mínimo contratual; não inclui excedentes, multa, juros ou correção por atraso.",
+   "parcelas_2026": "12 parcelas de R$ 480,00, vencendo no dia 10 de cada mês, de janeiro a dezembro de 2026 (cl. 4.5; Anexo II)"
+  },
+  "comodato_equipamentos": null,
+  "rescisao_e_multa": "Descumprimento de qualquer cláusula gera rescisão imediata (cl. 5.1) e multa de 30% sobre o valor total do contrato (cl. 5.2, que remete por erro à cl. 5.1 em vez de 4.1). Rescisão unilateral: multa de 30% sobre o valor remanescente (cl. 7.3). Base ambígua: valor total pode ser R$ 38.016,00 (cl. 4.1) ou R$ 24.480,00 (cl. 4.2). Se for R$ 38.016,00, 30% = R$ 11.404,80, e se for R$ 24.480,00, 30% = R$ 7.344,00 (contas minhas).",
+  "foro": "Comarca de Natal/RN (cl. 11.11)",
+  "clausulas_especiais": [
+   "A escola assume integralmente passagens aéreas, translado e hospedagem do onboarding presencial (cl. 2.12 e 6.1.3 a iii)",
+   "Currículo só do 1º ao 5º ano do EF, com 100 planos de aula (cl. 1.1 a e 6.1.1)",
+   "4 encontros de assessoria educacional, sendo o 1º presencial (cl. 6.1.3), enquanto os outros dois contratos preveem 3",
+   "Tabela de preço fixa por ano, com desconto decrescente (cl. 4.2.1 a 4.2.4)",
+   "Cobrança retroativa de matrículas feitas entre atualizações do censo (cl. 4.4.1)",
+   "Autorização de uso de imagem e marca da escola como case (cl. 2.5)",
+   "Sem prorrogação automática (cl. 7.2)",
+   "Sigilo por 5 anos após o término (cl. 10.2)"
+  ],
+  "dados_para_eskolare": {
+   "razao_social": "ESCOLA CRISTÃ DO REINO LTDA",
+   "cnpj": "51653363/0001-67 (conferir formatação, preâmbulo)",
+   "inscricao_estadual": null,
+   "endereco_faturamento": null,
+   "email_financeiro": null,
+   "contato_portal": "florafalbot@gmail.com; telefone (44) 3068-3020; site https://escolacristadoreino.com.br/ (preâmbulo)",
+   "quem_recebe_kits": null
+  },
+  "lacunas_vs_modelo_atual": [
+   {
+    "item": "1. Cobrança por boleto/Eskolare prevista",
+    "situacao": "divergente",
+    "detalhe": "Cl. 4.6 prevê boleto ou transferência/Pix para conta da We Make no Banco Inter. Não cita Eskolare. Mudar exige aditivo (cl. 11.5)."
+   },
+   {
+    "item": "2. Censo anual de alunos com ajuste do mínimo",
+    "situacao": "divergente",
+    "detalhe": "Censo bimestral (cl. 2.6.2; Anexo I), não anual, e não ajusta o mínimo de 24. Só embasa excedentes (cl. 4.4.1)."
+   },
+   {
+    "item": "3. Reajuste anual com índice e data-base definidos",
+    "situacao": "divergente",
+    "detalhe": "Não há índice. O preço sobe por tabela fixa (R$ 20,00 a R$ 22,50, cl. 4.2.1 a 4.2.4) em janeiro de cada ano, sem IPCA nem renegociação extraordinária."
+   },
+   {
+    "item": "4. Previsão de migração para o Kit We Make 2027",
+    "situacao": "ausente",
+    "detalhe": "Nada sobre kit físico. O contrato fixa mensalidade até 12/2029 (cl. 7.1). A migração exige aditivo (cl. 11.5), e a rescisão unilateral custa 30% do remanescente (cl. 7.3)."
+   },
+   {
+    "item": "5. Dados cadastrais completos para a Eskolare",
+    "situacao": "ausente",
+    "detalhe": "Constam razão social, CNPJ, sede, e-mail e telefone. Faltam inscrição estadual, contato financeiro, endereço de entrega de kits e responsável pelo recebimento. O CNPJ tem formatação irregular."
+   },
+   {
+    "item": "6. Assinatura comprovada (trilha) no PDF",
+    "situacao": "ok",
+    "detalhe": "Trilha Autentique completa (datas, IPs, CPFs, hash) com as duas partes e a testemunha (21/21)."
+   },
+   {
+    "item": "7. Juros 1% a.m. e multa 2% por atraso",
+    "situacao": "ok",
+    "detalhe": "Multa de 2% e juros simples de 1% ao mês pro rata die, com correção pelo IGP-M (cl. 4.7)."
+   },
+   {
+    "item": "8. Comodato/equipamentos e destino ao fim",
+    "situacao": "ausente",
+    "detalhe": "Não há comodato. A escola compra todo o material do espaço maker (cl. 2.3 e 3.1 e)."
+   },
+   {
+    "item": "9. Mínimo de alunos e tolerância",
+    "situacao": "divergente",
+    "detalhe": "Mínimo de 24 alunos (cl. 4.1), mas sem tolerância de flutuação e sem regra para queda de matrículas. A cl. 4.4 remete a cláusula inexistente (5.1.1)."
+   },
+   {
+    "item": "10. Vigência alinhada ao ano letivo",
+    "situacao": "ok",
+    "detalhe": "Vigência de 01/01/2026 a 31/12/2029 (cl. 7.1). A cl. 4.2.1 liga os 12 primeiros meses ao ano letivo de 2026 e as seguintes aos anos letivos 2027, 2028 e 2029 (cl. 4.2.2 a 4.2.4)."
+   }
+  ],
+  "pontos_de_atencao": [
+   "Remissões erradas em várias cláusulas: 2.4 (remete à 5.3), 3.1 d (à 2.4), 4.2 (à 5.1), 4.4 (à 5.1.1), 4.6 (à 5.3), 5.2 (à 5.1), 6.1.3 a iv (à 7.1.4), 7.2 (à 8.1), 10.7.1 e 10.8 (às 11 e 11.2). O texto foi adaptado de outro modelo. Revisar por aditivo.",
+   "Cl. 4.1.1 diz R$ 33,00 por 48 (trinta e seis) meses, divergindo da soma por extenso. A conta fecha em 48 meses (R$ 38.016,00).",
+   "Cl. 6.1.3 a iv inverte as partes (Contratada, Contratado) nos deveres de aviso e custo da viagem.",
+   "A 1ª parcela vence em 10/01/2026 (cl. 4.5), mas a cl. 4.6 diz que a primeira parcela é paga na assinatura e que o pagamento vai a partir de fevereiro.",
+   "Multa de 30% sobre o valor total (cl. 5.2) por qualquer descumprimento: base de cálculo ambígua (R$ 38.016,00 ou R$ 24.480,00).",
+   "A escola assume viagem e hospedagem do onboarding (cl. 2.12), custo que nos outros dois contratos é da We Make.",
+   "Preço sem índice de reajuste: se o custo subir, a We Make só poderá mudar o preço por aditivo.",
+   "Valor mensal baixo (R$ 480,00 em 2026) com 48 meses. Conferir viabilidade ao migrar para o Kit 2027.",
+   "Assinado em 09/09/2025, antes dos demais contratos, e com modelo de preço diferente (tabela por ano). Provavelmente por isso as cláusulas divergem."
+  ],
+  "avisos": [
+   "A resposta da ferramenta passou do limite e foi salva em arquivo. Li o arquivo inteiro (texto integral, sem corte em 80 páginas; contrato com anexos, cerca de 14 páginas).",
+   "As assinaturas manuscritas aparecem como imagem. A comprovação vem da página de assinaturas Autentique.",
+   "CNPJ transcrito como está impresso no preâmbulo (51653363/0001-67)."
+  ],
+  "documentos": [
+   {
+    "titulo": "4. Escola Cristã do Reino.pdf (Instrumento Particular de Contratação de Serviços, Natal/RN, 9 de setembro de 2025)",
+    "fileId": "1rsQjZj9ig97gn6p_rmXp-vk24xKl9f2n",
+    "tem_assinatura_comprovada": true,
+    "obs_assinatura": "Trilha Autentique com hash SHA256 e link valida.ae. Dênis Júlio P. Francisco assinou em 09/09/2025 09:50; Bruna Flora Falbot assinou em 09/09/2025 16:58 (e-mail do log igual ao do preâmbulo); testemunha Luiz Felipe da Silva Marinho assinou em 09/09/2025. Autenticação 21/21.",
+    "tipo": "contrato"
+   }
+  ],
+  "gerado_em": "2026-12-29"
+ },
+ "a677e7ba-52d1-41b0-b276-79b7042bd05a": {
+  "escola": "Colégio Journey",
+  "documentos": [
+   {
+    "tipo": "contrato",
+    "titulo": "Instrumento Particular de Contratação de Serviços nº 051124 (3. Journey.pdf)",
+    "fileId": "1_SBUzoTDeB9E9igfhY2AASh4HYwjRFr6",
+    "tem_assinatura_comprovada": false,
+    "data_assinatura": "2024-11-05",
+    "efeito_resumo": "Contrato original de 48 meses (2025-2028), 100 alunos mínimos, valor por aluno escalonado de R$26,00 a R$37,50 (cl. 5.2.1 a 5.2.4). Data de 5/11/2024 em João Pessoa/PB. As linhas de assinatura estão em branco e não há trilha de auditoria no PDF."
+   },
+   {
+    "tipo": "aditivo",
+    "titulo": "Termo Aditivo ao Instrumento nº 051124 (3.1 Aditivo Journey.pdf)",
+    "fileId": "1V6mojggm62x8pnecAy9nbu1o9_F3dZgX",
+    "tem_assinatura_comprovada": true,
+    "data_assinatura": "2026-02-13",
+    "efeito_resumo": "Amplia o escopo a partir de 2026 para Ensino Médio (1ª a 3ª séries) e Fundamental I (cl. 1.1). Mínimo de 342 alunos, com subsídio de 112 alunos do EM só em 2026 (cl. 2.1-2.2). Preço novo a partir da competência fev/2026: R$21,50 por aluno-mês em 2026 e R$24,00 em 2027 (cl. 3.1). Reajuste IPCA a partir de jan/2028 (cl. 3.2). Prorroga a vigência para 01/01/2026 a 31/12/2029 (cl. 5.1). Assinado via Autentique: Dênis e Tania em 13/02/2026, testemunhas em 13/02 e 23/02/2026."
+   }
+  ],
+  "partes": {
+   "contratante_razao_social": "COLÉGIO JOURNEY LTDA (aditivo, preâmbulo); no contrato aparece apenas como COLÉGIO JOURNEY, pessoa jurídica de direito privado",
+   "cnpj": "29.038.327/0001-34",
+   "representante_legal": "Tania Vazzoler Caruso (contrato e aditivo)",
+   "endereco": "Avenida Governador Ney Braga, Rodovia BR-116, nº 15530, Novo Mundo, Curitiba/PR, CEP 81.690-200",
+   "email": "financeiro2@colegiojourney.com.br (aditivo); financeiro1@colegiojourney.com.br (contrato); representante: cledsonversiani@bol.com.br (contrato) e tania@colegiojourney.com.br (trilha de assinatura do aditivo)",
+   "telefone": null
+  },
+  "vigencia": {
+   "inicio": "2026-01-01",
+   "fim": "2029-12-31",
+   "meses": 48,
+   "renovacao": "Contrato original: sem prorrogação automática; renovação só por aditamento expresso (cl. 8.2). Aditivo cl. 5.1 prorrogou e reestruturou para 01/01/2026 a 31/12/2029. O contrato original ia de 01/01/2025 a 31/12/2028 (cl. 8.1). Não há cláusula de renovação após 2029."
+  },
+  "objeto_resumo": "Currículo de educação tecnológica e maker com cosmovisão cristã, plataforma virtual, assessoria educacional e assessoria de ecologia formativa (cl. 1.1 do contrato). Originalmente do 6º ao 9º ano; o aditivo (cl. 1.1) inclui Ensino Médio e Fundamental I a partir de 2026.",
+  "modelo_comercial": "mensalidade: valor por aluno ativo/mês sobre quantidade mínima de alunos, com excedente cobrado ao mesmo valor unitário (contrato cl. 5.1.1, 5.4; aditivo cl. 2.3 e 3.1). Sem kit físico.",
+  "valores": {
+   "descricao": "Contrato: referência de R$40,00 por aluno/mês com desconto decrescente por ano (cl. 5.1.1 e 5.2): 2025 = R$26,00; 2026 = R$30,00; 2027 = R$33,00; 2028 = R$37,50, base de 100 alunos. Total do contrato R$192.000,00, menos desconto de R$40.200,00, igual a R$151.800,00 (cl. 5.1 e 5.2). O aditivo substitui a partir de fev/2026 (cl. 3.1, 4.3 e 5.2): 2026 = R$21,50 por aluno-mês sobre 230 alunos faturáveis (342 menos 112 subsidiados) = R$4.945,00 por mês, por 11 meses; 2027 = R$24,00 sobre 342 alunos = R$8.208,00 por mês, por 12 meses. A competência jan/2026 continua pelo contrato original (R$3.000,00, aditivo cl. 4.3).",
+   "mensalidade_inicial": 2600.0,
+   "por_ano": [
+    {
+     "ano": 2025,
+     "valor_mensal": 2600.0,
+     "valor_anual": 31200.0,
+     "valor_por_aluno": 26.0
+    },
+    {
+     "ano": 2026,
+     "valor_mensal": 4945.0,
+     "valor_anual": 57395.0,
+     "valor_por_aluno": 21.5
+    },
+    {
+     "ano": 2027,
+     "valor_mensal": 8208.0,
+     "valor_anual": 98496.0,
+     "valor_por_aluno": 24.0
+    },
+    {
+     "ano": 2028,
+     "valor_mensal": null,
+     "valor_anual": null,
+     "valor_por_aluno": null
+    },
+    {
+     "ano": 2029,
+     "valor_mensal": null,
+     "valor_anual": null,
+     "valor_por_aluno": null
+    }
+   ],
+   "desconto_progressivo": "No contrato original, desconto por aluno de R$14,00 (2025), R$10,00 (2026), R$7,00 (2027) e R$2,50 (2028) sobre R$40,00 (cl. 5.2.1-5.2.4). Para 2026 o aditivo ainda dá subsídio integral de 112 alunos do EM (cl. 2.2). Subsídio só em 2026; 2027 sem subsídio (cl. 3.1.2 b).",
+   "forma_de_calculo": "Alunos faturáveis x valor por aluno-mês. 2026: (342 - 112) x R$21,50 = R$4.945,00. 2027: 342 x R$24,00 = R$8.208,00 (aditivo cl. 3.1). Valor anual 2026 = R$3.000,00 (jan, contrato original) + 11 x R$4.945,00, calculado por mim a partir das cláusulas. Valor anual 2027 = 12 x R$8.208,00, calculado. 2028 e 2029: valor mensal reajustado por IPCA (Anexo I do aditivo), sem valor numérico no documento."
+  },
+  "minimo_alunos": {
+   "por_ano": [
+    {
+     "ano": 2025,
+     "minimo": 100
+    },
+    {
+     "ano": 2026,
+     "minimo": 342
+    },
+    {
+     "ano": 2027,
+     "minimo": 342
+    },
+    {
+     "ano": 2028,
+     "minimo": null
+    },
+    {
+     "ano": 2029,
+     "minimo": null
+    }
+   ],
+   "tolerancia_flutuacao": "Não há faixa de tolerância. Abaixo do mínimo, o faturamento mantém a base mínima, salvo ajuste escrito (aditivo cl. 2.4). Em 2026 a base faturável é 230, após subsídio de 112 (aditivo cl. 2.2.1 e 3.1.1).",
+   "regra_excedente": "Excedente faturado ao mesmo valor unitário vigente no período, seguindo o procedimento de atualização do Censo (aditivo cl. 2.3; contrato cl. 5.4 e 5.4.1), com cobrança retroativa para matrículas entre atualizações do Censo (contrato cl. 5.4.1)."
+  },
+  "censo": {
+   "existe_clausula": true,
+   "periodicidade_ou_data": "Atualização bimestral (cl. 2.6.2). Anexo I: cadastramento até 28/fev e atualizações até 5/mai, 5/jul, 5/set, 5/nov e 5/dez de cada ano, de 2025 a 2028. Não há calendário para 2029.",
+   "como_funciona": "A escola cadastra e atualiza o Censo de Alunos (nome, segmento, série, turma, data de matrícula, saída e dados do responsável) no local indicado pela We Make (cl. 2.2 a e 2.6). O Censo libera a plataforma e serve de base de cobrança (cl. 5.4.1). No aditivo a escola deve identificar no Censo os 112 alunos subsidiados, por série e turma (cl. 2.2.1).",
+   "clausula": "Contrato cl. 2.2 a, 2.6, 2.6.1, 2.6.2, 5.4.1 e Anexo I; aditivo cl. 2.2.1 e 2.3",
+   "resultado_censo_2026": null
+  },
+  "reajuste_anual": {
+   "indice": "IPCA/IBGE",
+   "data_base": "Janeiro de cada ano, a partir de jan/2028",
+   "regra": "Valores reajustados anualmente pela variação acumulada do IPCA nos 12 meses imediatamente anteriores (aditivo cl. 3.2). Os preços de 2026 e 2027 são fixos (cl. 3.1.1 e 3.1.2). No contrato original não havia reajuste; havia desconto decrescente. O IGP-M só aparece como correção por atraso (contrato cl. 5.7).",
+   "clausula": "Aditivo cl. 3.2 e Anexo I (parcelas 37ª a 60ª 'reajustadas pelo IPCA/IBGE')",
+   "tabela_propria": "Contrato original: valores fixos escalonados por ano (cl. 5.2.1-5.2.4). Aditivo: 2026 e 2027 fixos (cl. 3.1) e IPCA a partir de 2028."
+  },
+  "pagamento": {
+   "forma": "Boleto ou transferência/Pix na conta do Banco Inter, 077, ag. 0001, c/c 28894037-7, chave Pix CNPJ 48.760.895/0001-99 (contrato cl. 5.6; aditivo cl. 4.1)",
+   "parcelas": "Parcelas mensais e sucessivas. Aditivo: 14ª a 24ª parcelas de R$4.945,00 (fev a dez/2026), 25ª a 36ª de R$8.208,00 (2027), 37ª a 60ª reajustadas por IPCA (jan/2028 a dez/2029), Anexo I do aditivo.",
+   "dia_vencimento": "Dia 5 de cada mês. Exceção: a parcela de fev/2026 venceu em 20/02/2026 (aditivo cl. 4.1.1).",
+   "primeira_parcela": "R$2.600,00 na assinatura do contrato (cl. 5.3 e 5.5). Pelo aditivo, a primeira parcela do novo regime é a competência fev/2026, R$4.945,00 (cl. 4.3).",
+   "juros": "1% ao mês, juros simples, pro rata die; mais correção monetária por IGP-M (ou IPCA, se o IGP-M for extinto)",
+   "multa": "2%",
+   "clausula": "Contrato cl. 5.5, 5.6 e 5.7; aditivo cl. 4.1 a 4.3"
+  },
+  "devido_em_2026": {
+   "valor_previsto_total": 57395.0,
+   "como_calculei": "Jan/2026: R$3.000,00 pelo contrato original (aditivo cl. 4.3 mantém jan/2026 no regime antigo). Fev a dez/2026: 11 x R$4.945,00 = R$54.395,00 (230 alunos faturáveis x R$21,50). Total R$57.395,00, sem excedentes. Não há dado de censo sobre excedentes em 2026.",
+   "parcelas_2026": "13ª parcela R$3.000,00 (jan, dia 5); 14ª a 24ª de R$4.945,00 (a 14ª venceu 20/02/2026; as demais dia 5 de mar a dez)."
+  },
+  "comodato_equipamentos": "Não há. A We Make não faz investimento físico na escola (contrato cl. 3.1 e). A escola compra materiais e equipamentos do espaço maker (cl. 2.3). A cl. 2.9 proíbe a escola de dar em comodato os projetos da We Make a terceiros.",
+  "rescisao_e_multa": "Descumprimento de qualquer cláusula gera rescisão imediata (cl. 6.1) e multa de 30% sobre o valor total do contrato da cl. 5.1 (cl. 6.2). Rescisão unilateral: multa de 20% sobre o valor remanescente (cl. 8.3). As cl. 6.2 e 8.3 se sobrepõem. O aditivo não trata de rescisão.",
+  "foro": "Comarca de João Pessoa/PB (contrato cl. 12.1, que repete o número 12.1); mantido pelo aditivo (cl. 7.3)",
+  "clausulas_especiais": [
+   "Subsídio We Make 2026 de 112 alunos do EM (2ª e 3ª séries), que não são faturados (aditivo cl. 2.2). Dura só 2026; em 2027 a base faturável vai a 342 (cl. 3.1.2).",
+   "Aditivo não é novação das obrigações de 2025 e de jan/2026 (cl. 4.3).",
+   "O novo regime prevalece desde a competência fev/2026 e revoga disposições conflitantes (aditivo cl. 5.2).",
+   "Contrato cl. 2.5: autoriza a We Make a divulgar imagens e a marca da escola como case.",
+   "Contrato cl. 12.4: comunicações só por meios que provem ciência.",
+   "Contrato cl. 12.10: assinatura eletrônica válida."
+  ],
+  "dados_para_eskolare": {
+   "razao_social": "COLÉGIO JOURNEY LTDA",
+   "cnpj": "29.038.327/0001-34",
+   "inscricao_estadual": null,
+   "endereco_faturamento": "Avenida Governador Ney Braga, Rodovia BR-116, nº 15530, Novo Mundo, Curitiba/PR, CEP 81.690-200",
+   "email_financeiro": "financeiro2@colegiojourney.com.br (aditivo, mais recente); contrato traz financeiro1@colegiojourney.com.br",
+   "contato_portal": null,
+   "quem_recebe_kits": null
+  },
+  "lacunas_vs_modelo_atual": [
+   {
+    "item": "1. Cobrança por boleto/Eskolare prevista",
+    "situacao": "divergente",
+    "detalhe": "Boleto ou transferência/Pix para conta do Banco Inter (contrato cl. 5.6; aditivo cl. 4.1). Eskolare não é citada. A cobrança pela Eskolare exige comunicação ou aditivo."
+   },
+   {
+    "item": "2. Censo anual de alunos com ajuste do mínimo",
+    "situacao": "divergente",
+    "detalhe": "Há Censo bimestral com cobrança de excedente e retroativo (cl. 2.6.2, 5.4.1). O mínimo é fixo (342) e não se ajusta pelo Censo. Abaixo dele vale a base mínima (aditivo cl. 2.4)."
+   },
+   {
+    "item": "3. Reajuste anual com índice e data-base",
+    "situacao": "ok",
+    "detalhe": "IPCA/IBGE acumulado de 12 meses, em janeiro, a partir de 2028 (aditivo cl. 3.2). Até 2027 os preços são fixos."
+   },
+   {
+    "item": "4. Previsão de migração para Kit We Make 2027",
+    "situacao": "ausente",
+    "detalhe": "Não há menção a kit físico. O contrato fixa o modelo por aluno/mês até 31/12/2029 (aditivo cl. 3.1.2 e 5.1). Migrar em 2027 exige aditivo."
+   },
+   {
+    "item": "5. Dados cadastrais completos para a Eskolare",
+    "situacao": "ausente",
+    "detalhe": "Constam razão social, CNPJ, endereço e e-mails financeiros. Faltam inscrição estadual, contato do portal e endereço/responsável de entrega dos kits."
+   },
+   {
+    "item": "6. Assinatura comprovada (trilha) no PDF",
+    "situacao": "divergente",
+    "detalhe": "Aditivo com trilha Autentique completa (assinaturas de 13/02/2026, testemunhas em 13/02 e 23/02). Contrato original sem assinaturas nem trilha no PDF lido."
+   },
+   {
+    "item": "7. Juros 1% a.m. e multa 2% por atraso",
+    "situacao": "ok",
+    "detalhe": "Multa de 2% e juros simples de 1% ao mês, pro rata die, mais correção por IGP-M (contrato cl. 5.7)."
+   },
+   {
+    "item": "8. Comodato/equipamentos e destino ao fim",
+    "situacao": "ausente",
+    "detalhe": "Sem comodato. A escola adquire os equipamentos (cl. 2.3). A We Make não investe fisicamente (cl. 3.1 e). Nada sobre devolução, porque não há bem cedido."
+   },
+   {
+    "item": "9. Mínimo de alunos e tolerância",
+    "situacao": "divergente",
+    "detalhe": "Mínimo de 342 alunos (aditivo cl. 2.1; 100 no contrato original). Tolerância de flutuação inexistente. O mínimo para 2028 e 2029 não é afirmado de forma expressa."
+   },
+   {
+    "item": "10. Vigência alinhada ao ano letivo",
+    "situacao": "ok",
+    "detalhe": "De 1º de janeiro de 2026 a 31 de dezembro de 2029, ou seja, anos civis completos (aditivo cl. 5.1)."
+   }
+  ],
+  "pontos_de_atencao": [
+   "O contrato original no Drive não mostra assinaturas nem trilha. Só o aditivo tem prova de assinatura. Convém localizar a via assinada do contrato.",
+   "O preço de 2027 sobe de R$4.945,00 para R$8.208,00 por mês (cerca de 66%). O subsídio de 112 alunos acaba e o valor por aluno vai a R$24,00. Há risco de contestação em 2027.",
+   "O aditivo não diz o mínimo de alunos para 2028 e 2029, nem o valor-base do reajuste IPCA de 2028 (presume-se R$8.208,00, mas o texto não afirma).",
+   "O Anexo I do contrato (calendário de Censo) vai só até 2028. O aditivo prorrogou até 2029 sem calendário para 2029.",
+   "Multas se sobrepõem: 30% do valor total (cl. 6.2) e 20% do remanescente (cl. 8.3). O valor total de referência (R$192.000) ficou desatualizado após o aditivo.",
+   "A parte contratada mudou de pessoa física/MEI (Denis Júlio Pereira Francisco, residente em João Pessoa) para WE MAKE EDUCACAO TECNOLOGICA LTDA (Natal/RN) com o mesmo CNPJ 48.760.895/0001-99. A cl. 12.2 veda cessão sem consentimento por escrito, e o aditivo foi assinado pela LTDA.",
+   "Erros de redação no contrato: '48 (trinta e seis) meses' na cl. 5.1.1, e a Cláusula 4ª não aparece (vai da 3ª para a 5ª). Há dois itens numerados 12.1. A cl. 3.1 d remete à 2.4, quando o tema é a 2.5.",
+   "O e-mail do representante varia entre contrato (cledsonversiani@bol.com.br) e trilha do aditivo (tania@colegiojourney.com.br). Confirmar o contato antes de enviar cobrança ou convite do portal."
+  ],
+  "avisos": [
+   "Os 2 PDFs foram lidos completos por read_file_content. Não houve corte em 80 páginas e o texto veio legível.",
+   "O contrato original veio sem a Cláusula 4ª. Pode ser omissão do documento ou falha da extração. Conferir no PDF visualmente.",
+   "Assinaturas manuscritas ou em imagem podem não aparecer na extração de texto. 'tem_assinatura_comprovada: false' do contrato significa 'sem assinatura nem trilha no texto', e não prova de que não foi assinado.",
+   "Valores anuais de 2026 e 2027 foram calculados por mim a partir das parcelas e do aditivo. 2028 e 2029 ficam null porque dependem do IPCA."
+  ],
+  "gerado_em": "2026-12-29"
+ },
+ "5c70228b-0226-4bbb-8bc6-9facf2202d75": {
+  "escola": "Educar Londrina (CEI Educar Kids)",
+  "documentos": [
+   {
+    "tipo": "contrato",
+    "titulo": "Instrumento Particular de Contratação de Serviços (6. Colégio Educar Londrina 2026.pdf)",
+    "fileId": "1ghic6svtkmrOVCJz0-GaZ2qtkLCIXJGa",
+    "tem_assinatura_comprovada": true,
+    "data_assinatura": "2025-10-20",
+    "efeito_resumo": "Contrato de 48 meses (01/01/2026 a 31/12/2029), mínimo de 200 alunos, R$16,50 por aluno/mês no 1º ano (parcela de R$3.300,00) e reajuste anual por IPCA a partir da 13ª parcela (cl. 4.2). Assinado via Autentique (3 de 3) em 20/10/2025."
+   },
+   {
+    "tipo": "aditivo",
+    "titulo": "Termo Aditivo nº 201025 (6.1 [300426] Termo Aditivo Educar Londrina - 2026 [conformidade].pdf)",
+    "fileId": "1ssXlgyIJ6gDd2d1x7QQM_fIph9kG5GEz",
+    "tem_assinatura_comprovada": true,
+    "data_assinatura": "2026-04-30",
+    "efeito_resumo": "Registra o censo de 2026: 322 alunos ativos, 122 acima do mínimo de 200 (cl. 2). Fixa a parcela de abril/2026 em R$5.313,00 e o retroativo de jan a mar em R$6.039,00, diluído em 8 parcelas (cl. 3 e 4). De mai a dez/2026 o excedente custa R$10,00 por aluno (transitório). A diferença de R$6.344,00 é cobrada em 6 parcelas em jan a jun/2027 (cl. 5 e 6). Assinado via Autentique (4 de 4) em 30/04/2026."
+   }
+  ],
+  "partes": {
+   "contratante_razao_social": "SOUZA E MOREIRA SS LTDA (nome fantasia CEI EDUCAR KIDS)",
+   "cnpj": "80.931.140/0001-12",
+   "representante_legal": "Ana Flávia Moreira de Souza Maniaes",
+   "endereco": "Rua Pequim, nº 11, Jardim Cláudia, Londrina/PR, CEP 86.050-310",
+   "email": "anaflavia@colegioeducarlondrina.com.br",
+   "telefone": "(43) 9 9982-1328 (WhatsApp)"
+  },
+  "vigencia": {
+   "inicio": "2026-01-01",
+   "fim": "2029-12-31",
+   "meses": 48,
+   "renovacao": "Sem prorrogação automática. Para continuar após o fim é preciso aditamento expresso (cl. 7.2)."
+  },
+  "objeto_resumo": "Currículo de educação tecnológica e maker com cosmovisão cristã do 1º ao 9º ano (180 planos de aula), plataforma virtual, assessoria educacional (3 encontros por ano) e assessoria de ecologia formativa (cl. 1.1 e 6.1). A escola compra os materiais e equipamentos do espaço maker.",
+  "modelo_comercial": "mensalidade: valor por aluno ativo/mês sobre mínimo de 200 alunos (cl. 4.1 a 4.4). Excedente cobrado por aluno. Sem kit físico.",
+  "valores": {
+   "descricao": "Valor de referência R$33,00 por aluno/mês, total de R$316.800,00 com 200 alunos por 48 meses (cl. 4.1 e 4.1.1). Preço negociado: R$16,50 por aluno/mês no 1º ano de vigência (2026), parcela mínima de R$3.300,00 (cl. 4.2.1). Depois, reajuste anual por IPCA sobre o valor por aluno, com piso zero em caso de deflação (cl. 4.2.2). Aditivo de abr/2026: condição transitória de R$10,00 por aluno excedente por mês, de mai a dez/2026, para 122 alunos (cl. 5.1).",
+   "mensalidade_inicial": 3300.0,
+   "por_ano": [
+    {
+     "ano": 2026,
+     "valor_mensal": 3300.0,
+     "valor_anual": 39600.0,
+     "valor_por_aluno": 16.5
+    },
+    {
+     "ano": 2027,
+     "valor_mensal": null,
+     "valor_anual": null,
+     "valor_por_aluno": null
+    },
+    {
+     "ano": 2028,
+     "valor_mensal": null,
+     "valor_anual": null,
+     "valor_por_aluno": null
+    },
+    {
+     "ano": 2029,
+     "valor_mensal": null,
+     "valor_anual": null,
+     "valor_por_aluno": null
+    }
+   ],
+   "desconto_progressivo": "Não há tabela de desconto progressivo. Há um preço promocional de 1 ano (R$16,50 contra R$33,00 de referência), que depois sofre reajuste IPCA (cl. 4.2 e 4.2.2). O excedente de 2026 teve preço transitório de R$10,00 (aditivo cl. 5.1). Em 2027 deixa de valer.",
+   "forma_de_calculo": "Alunos ativos x valor por aluno-mês, com piso de 200 alunos (R$3.300,00/mês). 2026 (valor-base mínimo) = 200 x R$16,50 = R$3.300,00 por mês, ou R$39.600,00 por ano, mais excedentes. 2027 em diante = valor por aluno de R$16,50 reajustado por IPCA, que o documento não informa."
+  },
+  "minimo_alunos": {
+   "por_ano": [
+    {
+     "ano": 2026,
+     "minimo": 200
+    },
+    {
+     "ano": 2027,
+     "minimo": 200
+    },
+    {
+     "ano": 2028,
+     "minimo": 200
+    },
+    {
+     "ano": 2029,
+     "minimo": 200
+    }
+   ],
+   "tolerancia_flutuacao": "Não há faixa de tolerância. A cl. 4.6.1 a diz que a parcela pode superar o mínimo se houver excedentes. Não há cláusula expressa sobre queda abaixo do mínimo, só a parcela mínima de R$3.300,00 (cl. 4.2.1).",
+   "regra_excedente": "Cobrança do valor mensal por aluno vigente (cl. 4.4) e retroativa para matrículas entre atualizações do Censo (cl. 4.4.1). Condição transitória (aditivo cl. 5): em mai a dez/2026, R$10,00 por aluno para 122 excedentes, ou R$1.220,00 por mês. A diferença para o valor cheio (R$6.344,00) vira dívida paga em jan a jun/2027 (aditivo cl. 6)."
+  },
+  "censo": {
+   "existe_clausula": true,
+   "periodicidade_ou_data": "Atualização bimestral (cl. 2.6.2). Anexo I: cadastramento até 27/02/2026 e atualizações até 5/mai, 5/jul, 5/set, 5/nov e 5/dez de 2026. Datas equivalentes para 2027, 2028 e 2029, com cadastramento até 28/fev.",
+   "como_funciona": "A escola cadastra e atualiza o Censo de Alunos (nome, segmento, série, turma, data de matrícula/saída e dados do responsável) no local indicado pela We Make (cl. 2.2 a e 2.6). A cobrança de excedente considera o Censo, com retroativo para matrículas entre atualizações (cl. 4.4.1).",
+   "clausula": "Contrato cl. 2.2 a, 2.6, 2.6.1, 2.6.2, 4.4, 4.4.1 e Anexo I; aditivo cl. 1.1 e 2",
+   "resultado_censo_2026": "322 alunos ativos, 122 acima da base mínima de 200 (aditivo cl. 2.1 e 2.2)"
+  },
+  "reajuste_anual": {
+   "indice": "IPCA (IBGE); se for extinto, o índice oficial que o substituir (cl. 4.2.2 b)",
+   "data_base": "Aniversário do contrato, na 13ª parcela, ou seja, janeiro (venc. 12/01/2027), e a cada 12 meses (cl. 4.2.2 c)",
+   "regra": "Valor por aluno corrigido pelo IPCA acumulado, tendo como base R$16,50 no primeiro reajuste. Deflação conta como zero, sem redução (cl. 4.2.2 a). A cl. 4.2.3 permite renegociação extraordinária por alta de papel, logística ou licenciamento de software, com notificação e documentos, em 30 dias.",
+   "clausula": "Contrato cl. 4.2.2, 4.2.3 e 4.6.1; Anexo II (parcelas 13ª a 48ª 'Reajuste anual')",
+   "tabela_propria": null
+  },
+  "pagamento": {
+   "forma": "Boleto ou transferência bancária na conta do Banco Inter, 077, ag. 0001, c/c 28894037-7, Pix CNPJ 48.760.895/0001-99 (cl. 4.7). O aditivo permite boletos ou cobranças separados para mensalidade regular, retroativo de 2026 e diferença diferida para 2027 (cl. 7.2).",
+   "parcelas": "48 parcelas mensais e sucessivas (cl. 4.6). 1ª a 12ª de R$3.300,00 em 2026; da 13ª em diante, valor reajustado (Anexo II).",
+   "dia_vencimento": "Dia 12 de cada mês (cl. 4.6 e 4.7)",
+   "primeira_parcela": "R$3.300,00 na assinatura do contrato (cl. 4.5): 200 alunos x R$16,50",
+   "juros": "1% ao mês, juros simples, pro rata die; mais correção por IGP-M (ou IPCA, se o IGP-M for extinto)",
+   "multa": "2%",
+   "clausula": "Contrato cl. 4.5 a 4.8; aditivo cl. 7 e 8 (inadimplência acima de 15 dias dá vencimento antecipado das parcelas do aditivo e cancela a condição transitória)"
+  },
+  "devido_em_2026": {
+   "valor_previsto_total": 57412.0,
+   "como_calculei": "Jan a mar/2026: 3 x R$3.300,00 = R$9.900,00. Abril: 322 x R$16,50 = R$5.313,00 (aditivo cl. 3.1). Mai a dez: 8 x R$4.520,00 (R$3.300,00 + 122 x R$10,00) = R$36.160,00. Retroativo jan a mar: R$6.039,00 (122 x R$16,50 x 3), diluído nas parcelas de mai a dez (aditivo cl. 4). Total = 9.900 + 5.313 + 36.160 + 6.039 = R$57.412,00. Conferência: 7 x 5.274,87 + 5.274,91 = R$42.199,00 para mai a dez; 9.900 + 5.313 + 42.199 = 57.412. A 1ª parcela (R$3.300,00) foi paga na assinatura, em out/2025. O que vence de fato em 2026 é R$54.112,00. Ficam fora a diferença diferida de R$6.344,00 (vence em 2027) e eventuais excedentes novos acima de 322.",
+   "parcelas_2026": "Jan a mar: R$3.300,00 cada (a 1ª, na assinatura). Abr: R$5.313,00. Mai a nov: R$5.274,87 cada. Dez: R$5.274,91. Vencimento dia 12 de cada mês. O retroativo está embutido nas parcelas de mai a dez."
+  },
+  "comodato_equipamentos": "Não há. A We Make não faz investimento físico (cl. 3.1 e). A escola compra e repõe materiais e equipamentos (cl. 2.3). A cl. 2.9 proíbe emprestar ou dar em comodato os projetos da We Make a terceiros.",
+  "rescisao_e_multa": "Descumprimento de qualquer cláusula gera rescisão imediata (cl. 5.1) e multa de 30% sobre o valor total do contrato da cl. 4.1 (cl. 5.2). Rescisão unilateral: multa de 30% sobre o valor remanescente (cl. 7.3). Aditivo cl. 8.2: inadimplência acima de 15 dias dá vencimento antecipado, cancela a condição transitória e permite cobrança integral.",
+  "foro": "Comarca de Natal/RN (contrato cl. 11.11; aditivo cl. 10.3)",
+  "clausulas_especiais": [
+   "Aditivo cl. 5.1 e 5.5: R$10,00 por aluno excedente só de mai a dez/2026, para 122 alunos. É excepcional, temporário e não renovável. Não muda o valor contratual por aluno e não é novação nem renúncia de crédito.",
+   "Aditivo cl. 6: R$6.344,00 de diferença diferida para 2027, em 6 parcelas (5 de R$1.057,33 e 1 de R$1.057,35), de jan a jun/2027, com cobrança separada da mensalidade. A cl. 6.4 diz que não se mistura com a mensalidade regular, que segue as regras ordinárias de reajuste.",
+   "Aditivo cl. 7.2: a We Make pode emitir boletos separados para mensalidade, retroativo e diferença de 2027.",
+   "Contrato cl. 4.2.3: renegociação por alta extraordinária de custos (papel, logística, licença de software).",
+   "Contrato cl. 4.2.2 a: deflação do IPCA não reduz a mensalidade.",
+   "Contrato cl. 2.5: autoriza a We Make a divulgar imagem e marca da escola como case."
+  ],
+  "dados_para_eskolare": {
+   "razao_social": "SOUZA E MOREIRA SS LTDA (fantasia CEI EDUCAR KIDS; site colegioeducarlondrina.com.br)",
+   "cnpj": "80.931.140/0001-12",
+   "inscricao_estadual": null,
+   "endereco_faturamento": "Rua Pequim, nº 11, Jardim Cláudia, Londrina/PR, CEP 86.050-310",
+   "email_financeiro": null,
+   "contato_portal": "anaflavia@colegioeducarlondrina.com.br e WhatsApp (43) 9 9982-1328, ambos da representante legal; o documento não os designa como contato de portal",
+   "quem_recebe_kits": null
+  },
+  "lacunas_vs_modelo_atual": [
+   {
+    "item": "1. Cobrança por boleto/Eskolare prevista",
+    "situacao": "divergente",
+    "detalhe": "Boleto ou transferência/Pix para o Banco Inter (cl. 4.7). O aditivo cl. 7.2 deixa a We Make emitir boletos separados. Eskolare não é citada."
+   },
+   {
+    "item": "2. Censo anual de alunos com ajuste do mínimo",
+    "situacao": "divergente",
+    "detalhe": "O censo bimestral existe (cl. 2.6.2) e mediu 322 alunos em 2026. O mínimo contratual continua em 200 e não foi atualizado. O excedente de 122 é cobrado à parte (cl. 4.4)."
+   },
+   {
+    "item": "3. Reajuste anual com índice e data-base",
+    "situacao": "ok",
+    "detalhe": "IPCA, a cada aniversário, com o primeiro reajuste na 13ª parcela (jan/2027) sobre R$16,50. Deflação conta zero (cl. 4.2.2)."
+   },
+   {
+    "item": "4. Previsão de migração para Kit We Make 2027",
+    "situacao": "ausente",
+    "detalhe": "Não há menção a kit físico. O contrato é por aluno/mês até dez/2029. Migrar exige aditivo. Em 2027 também correm a diferença diferida e o fim do preço transitório."
+   },
+   {
+    "item": "5. Dados cadastrais completos para a Eskolare",
+    "situacao": "ausente",
+    "detalhe": "Constam razão social, CNPJ, endereço e e-mail/telefone da representante. Faltam inscrição estadual, e-mail financeiro e endereço/responsável de entrega dos kits."
+   },
+   {
+    "item": "6. Assinatura comprovada (trilha) no PDF",
+    "situacao": "ok",
+    "detalhe": "Contrato: 3 de 3 assinaturas em 20/10/2025 (Autentique, selo ICP-Brasil). Aditivo: 4 de 4 em 30/04/2026."
+   },
+   {
+    "item": "7. Juros 1% a.m. e multa 2% por atraso",
+    "situacao": "ok",
+    "detalhe": "Multa de 2% e juros simples de 1% ao mês pro rata die, mais correção por IGP-M (cl. 4.8). O aditivo cl. 8.1 remete aos mesmos encargos."
+   },
+   {
+    "item": "8. Comodato/equipamentos e destino ao fim",
+    "situacao": "ausente",
+    "detalhe": "Sem comodato. A escola adquire os equipamentos (cl. 2.3) e a We Make não investe fisicamente (cl. 3.1 e). Não há bem a devolver."
+   },
+   {
+    "item": "9. Mínimo de alunos e tolerância",
+    "situacao": "divergente",
+    "detalhe": "Mínimo de 200 alunos (cl. 4.1), igual para todos os anos. O censo de 2026 deu 322. Não há tolerância nem regra expressa para queda abaixo do mínimo."
+   },
+   {
+    "item": "10. Vigência alinhada ao ano letivo",
+    "situacao": "ok",
+    "detalhe": "De 01/01/2026 a 31/12/2029, anos civis completos (cl. 7.1)."
+   }
+  ],
+  "pontos_de_atencao": [
+   "Em 2027 o excedente de 122 alunos volta ao valor cheio por aluno (R$16,50 com IPCA, cl. 4.4). A mensalidade da base mínima também sofre reajuste. Se o censo se mantiver em 322, o valor mensal pode ficar acima de R$5.313,00 (322 x R$16,50 sem IPCA), mais as 6 parcelas separadas da diferença diferida.",
+   "O mínimo (200) está defasado frente ao censo (322). Convém um aditivo que fixe o novo mínimo, pois a base garantida é muito menor que a receita real.",
+   "O aditivo diz que o valor excedente cheio da cl. 4.4 é o 'valor contratual por aluno vigente' (R$16,50 em 2026). Foi o que o aditivo usou nos cálculos (6.344 = 6,50 x 122 x 8).",
+   "A diferença de R$6.344,00 em 2027 deve vir em boleto separado (aditivo cl. 7.2 c). Em caso de atraso acima de 15 dias vence tudo e a condição de 2026 pode ser cancelada (cl. 8.2).",
+   "O nome varia: razão social SOUZA E MOREIRA SS LTDA, fantasia CEI EDUCAR KIDS, domínio colegioeducarlondrina.com.br. Confirmar o nome a constar na Eskolare.",
+   "A cl. 4.2.2 diz que o reajuste vale 'a partir do 13º mês', mas o contrato começou a ser pago em out/2025 (1ª parcela na assinatura). A 13ª parcela vence em 12/01/2027, então jan/2027 é o primeiro mês reajustado.",
+   "Multa por descumprimento: 30% do total (cl. 5.2) e 30% do remanescente em rescisão unilateral (cl. 7.3). As duas se sobrepõem."
+  ],
+  "avisos": [
+   "Os 2 PDFs foram lidos completos (contrato com 20 páginas, aditivo com 8). Não houve corte em 80 páginas e o texto veio legível.",
+   "Percentual de IPCA de 2027 não consta nos documentos, por isso os valores de 2027 a 2029 ficam null.",
+   "O 'valor_previsto_total' de 2026 (R$57.412,00) é cálculo meu somando competências. A 1ª parcela (R$3.300,00) foi paga em out/2025, e há quem conte o devido em 2026 como R$54.112,00.",
+   "O minimo_alunos por ano (200) vem da cl. 4.4, que fala em 'limite mínimo ... em cada ano de contrato conforme a cl. 4.1'. O contrato não traz tabela por ano."
+  ],
+  "gerado_em": "2026-12-29"
+ },
+ "9b4c9253-e356-4e0d-988b-6a95373c6ada": {
+  "escola": "Colégio Cristão Amar",
+  "documentos": [
+   {
+    "tipo": "contrato",
+    "titulo": "Instrumento Particular de Contratação de Serviços (2. CCA.pdf)",
+    "fileId": "1_VlceFM9zxRjnL52FosyUhHLeMA3a9Xs",
+    "tem_assinatura_comprovada": false,
+    "data_assinatura": "2024-08-15",
+    "efeito_resumo": "Contrato de 48 meses (01/01/2025 a 31/12/2028) com mínimo de alunos crescente (160, 180, 240, 320) e valor por aluno escalonado de R$24,00 a R$30,00 (cl. 5.1.1 e 5.2). Data do documento: Itajaí/SC, 15/08/2024. O PDF mostra só carimbo de assinatura digital da Contratante em 16/08/2024. Sem assinatura do Contratado e sem testemunhas nem trilha de auditoria."
+   }
+  ],
+  "partes": {
+   "contratante_razao_social": "ASSOCIAÇÃO EDUCACIONAL E ASSISTENCIAL AMAR",
+   "cnpj": "08.784.375/0001-00",
+   "representante_legal": "Thiago Furtado Ramos",
+   "endereco": "Rua Saul Schead dos Santos, 19, São Vicente, Itajaí/SC, CEP 88.309-390",
+   "email": "financeiro@colegiocristaoamar.com.br; representante: thiago@colegiocristaoamar.com.br",
+   "telefone": null
+  },
+  "vigencia": {
+   "inicio": "2025-01-01",
+   "fim": "2028-12-31",
+   "meses": 48,
+   "renovacao": "Sem prorrogação automática. Para continuar é preciso aditamento expresso (cl. 8.2)."
+  },
+  "objeto_resumo": "Currículo de educação tecnológica e maker com cosmovisão cristã do 1º ao 9º ano (180 planos de aula), plataforma virtual, assessoria educacional (4 encontros por ano) e assessoria de ecologia formativa (cl. 1.1 e 7.1). A escola compra materiais e equipamentos do espaço maker.",
+  "modelo_comercial": "mensalidade: valor por aluno ativo/mês sobre mínimo de alunos que cresce a cada ano; excedente cobrado por aluno (cl. 5.1 a 5.4). Sem kit físico.",
+  "valores": {
+   "descricao": "Valor de referência R$40,00 por aluno/mês (cl. 5.1.2), com desconto por ano: R$24,00 (2025), R$25,00 (2026), R$28,75 (2027), R$30,00 (2028) (cl. 5.2.1 a 5.2.4). Valor líquido total a pagar: R$298.080,00 (cl. 5.2). O mesmo contrato traz R$451.200,00 como total (cl. 5.1) e R$432.000,00 como base antes do desconto (cl. 5.2).",
+   "mensalidade_inicial": 3840.0,
+   "por_ano": [
+    {
+     "ano": 2025,
+     "valor_mensal": 3840.0,
+     "valor_anual": 46080.0,
+     "valor_por_aluno": 24.0
+    },
+    {
+     "ano": 2026,
+     "valor_mensal": 4500.0,
+     "valor_anual": 54000.0,
+     "valor_por_aluno": 25.0
+    },
+    {
+     "ano": 2027,
+     "valor_mensal": 6900.0,
+     "valor_anual": 82800.0,
+     "valor_por_aluno": 28.75
+    },
+    {
+     "ano": 2028,
+     "valor_mensal": 9600.0,
+     "valor_anual": 115200.0,
+     "valor_por_aluno": 30.0
+    }
+   ],
+   "desconto_progressivo": "Desconto por aluno decrescente: R$16,00 (2025), R$15,00 (2026), R$11,25 (2027), R$10,00 (2028) sobre R$40,00. Soma de R$133.920,00 (cl. 5.2).",
+   "forma_de_calculo": "Mínimo de alunos do ano x valor por aluno com desconto: 160 x 24 = 3.840; 180 x 25 = 4.500; 240 x 28,75 = 6.900; 320 x 30 = 9.600 (cl. 5.1.1 e 5.2.1-5.2.4). Excedente pelo valor por aluno do ano (cl. 5.4)."
+  },
+  "minimo_alunos": {
+   "por_ano": [
+    {
+     "ano": 2025,
+     "minimo": 160
+    },
+    {
+     "ano": 2026,
+     "minimo": 180
+    },
+    {
+     "ano": 2027,
+     "minimo": 240
+    },
+    {
+     "ano": 2028,
+     "minimo": 320
+    }
+   ],
+   "tolerancia_flutuacao": "Não há faixa de tolerância nem regra expressa para queda abaixo do mínimo. A parcela é fixada em Anexo II pelo mínimo de cada ano.",
+   "regra_excedente": "Novas matrículas acima do mínimo pagam adicional por aluno ao valor do ano: R$24,00 (2025), R$25,00 (2026), R$28,75 (2027), R$30,00 (2028) (cl. 5.4). Cobrança retroativa para matrículas entre atualizações do Censo (cl. 5.4.1)."
+  },
+  "censo": {
+   "existe_clausula": true,
+   "periodicidade_ou_data": "Atualização bimestral (cl. 2.6.2). Anexo I: cadastramento até 28/fev e atualizações até 5/mai, 5/jul, 5/set, 5/nov e 5/dez de cada ano, de 2025 a 2028.",
+   "como_funciona": "A escola cadastra e atualiza o Censo de Alunos (nome, segmento, série, turma, data de matrícula/saída e dados do responsável) no local informado pela We Make (cl. 2.2 a e 2.6). O Censo libera a plataforma e é a base do excedente (cl. 5.4.1). O mínimo não é ajustado pelo Censo: já vem escalonado por ano na cl. 5.1.1.",
+   "clausula": "Cl. 2.2 a, 2.6, 2.6.1, 2.6.2, 5.4.1 e Anexo I",
+   "resultado_censo_2026": null
+  },
+  "reajuste_anual": {
+   "indice": null,
+   "data_base": null,
+   "regra": "Não há reajuste por índice. O preço sobe por escalonamento pré-definido (R$24,00, R$25,00, R$28,75, R$30,00) nas cl. 5.2.1 a 5.2.4. O IGP-M só aparece como correção monetária em caso de atraso (cl. 5.7).",
+   "clausula": "Cl. 5.2.1 a 5.2.4 (escalonamento fixo) e 5.7 (IGP-M apenas em mora)",
+   "tabela_propria": "Valor por aluno por ano: 2025 = R$24,00; 2026 = R$25,00; 2027 = R$28,75; 2028 = R$30,00. Mensalidade mínima: R$3.840,00; R$4.500,00; R$6.900,00; R$9.600,00."
+  },
+  "pagamento": {
+   "forma": "Boleto ou transferência bancária na conta do Banco Inter, 077, ag. 0001, c/c 28894037-7, Pix CNPJ 48.760.895/0001-99 (cl. 5.6)",
+   "parcelas": "48 parcelas mensais e sucessivas: 12 de R$3.840,00 (2025), 12 de R$4.500,00 (2026), 12 de R$6.900,00 (2027), 12 de R$9.600,00 (2028) (cl. 5.5 e Anexo II)",
+   "dia_vencimento": "Dia 12 de cada mês",
+   "primeira_parcela": "R$3.840,00 na assinatura do contrato: 160 alunos x R$24,00 (cl. 5.3)",
+   "juros": "1% ao mês, juros simples, pro rata die; mais correção por IGP-M (ou IPCA, se o IGP-M for extinto)",
+   "multa": "2%",
+   "clausula": "Cl. 5.3, 5.5, 5.6 e 5.7"
+  },
+  "devido_em_2026": {
+   "valor_previsto_total": 54000.0,
+   "como_calculei": "12 parcelas de R$4.500,00 (180 alunos x R$25,00), de jan a dez/2026, conforme Anexo II e cl. 5.5. É o mínimo contratual. Os excedentes acima de 180 alunos custam R$25,00 por aluno por mês (cl. 5.4), mas não há dado de censo para calcular.",
+   "parcelas_2026": "13ª a 24ª parcelas de R$4.500,00, vencendo dia 12 de jan a dez/2026."
+  },
+  "comodato_equipamentos": "Não há. A We Make não faz investimento físico (cl. 3.1 e). A escola compra e repõe materiais e equipamentos (cl. 2.3). A cl. 2.9 proíbe emprestar ou dar em comodato os projetos da We Make a terceiros.",
+  "rescisao_e_multa": "Descumprimento de qualquer cláusula gera rescisão imediata (cl. 6.1) e multa de 20% sobre o valor total do contrato da cl. 5.1 (cl. 6.2). Rescisão unilateral: multa de 20% sobre o valor remanescente (cl. 8.3). A cl. 5.1 diz R$451.200,00 e a cl. 5.2 menciona R$432.000,00.",
+  "foro": "Comarca de Itajaí/SC (cl. 12.1, que repete o número 12.1 do mesmo artigo)",
+  "clausulas_especiais": [
+   "Mínimo de alunos que cresce a cada ano (160, 180, 240, 320), com a parcela mínima fixada em Anexo II (cl. 5.1.1 e 5.5).",
+   "Contrato cl. 2.5: autoriza a We Make a divulgar imagens e marca da escola como case.",
+   "Contrato cl. 12.4: comunicações só por meios que provem ciência.",
+   "Contrato cl. 12.2: veda cessão do contrato sem consentimento escrito."
+  ],
+  "dados_para_eskolare": {
+   "razao_social": "ASSOCIAÇÃO EDUCACIONAL E ASSISTENCIAL AMAR",
+   "cnpj": "08.784.375/0001-00",
+   "inscricao_estadual": null,
+   "endereco_faturamento": "Rua Saul Schead dos Santos, 19, São Vicente, Itajaí/SC, CEP 88.309-390",
+   "email_financeiro": "financeiro@colegiocristaoamar.com.br",
+   "contato_portal": "thiago@colegiocristaoamar.com.br (e-mail do representante legal; o documento não o designa como contato de portal)",
+   "quem_recebe_kits": null
+  },
+  "lacunas_vs_modelo_atual": [
+   {
+    "item": "1. Cobrança por boleto/Eskolare prevista",
+    "situacao": "divergente",
+    "detalhe": "Boleto ou transferência/Pix para o Banco Inter (cl. 5.6). A Eskolare não é citada."
+   },
+   {
+    "item": "2. Censo anual de alunos com ajuste do mínimo",
+    "situacao": "divergente",
+    "detalhe": "Censo bimestral existe (cl. 2.6.2) e rege o excedente (cl. 5.4.1). O mínimo é escalonado de forma fixa por ano (cl. 5.1.1) e não se ajusta ao Censo."
+   },
+   {
+    "item": "3. Reajuste anual com índice e data-base",
+    "situacao": "ausente",
+    "detalhe": "Sem índice nem data-base. O preço sobe pelo escalonamento fixo de 2025 a 2028 (cl. 5.2.1 a 5.2.4). O IGP-M só vale para correção por atraso (cl. 5.7)."
+   },
+   {
+    "item": "4. Previsão de migração para Kit We Make 2027",
+    "situacao": "ausente",
+    "detalhe": "Não há menção a kit físico. Em 2027 o contrato prevê mínimo de 240 alunos a R$28,75 (cl. 5.2.3). A migração exige aditivo."
+   },
+   {
+    "item": "5. Dados cadastrais completos para a Eskolare",
+    "situacao": "ausente",
+    "detalhe": "Constam razão social, CNPJ, endereço e e-mail financeiro. Faltam inscrição estadual, contato do portal e endereço/responsável de entrega dos kits."
+   },
+   {
+    "item": "6. Assinatura comprovada (trilha) no PDF",
+    "situacao": "ausente",
+    "detalhe": "O PDF só mostra carimbo digital da Contratante (16/08/2024). Não há assinatura do Contratado nem testemunhas visíveis. Não há trilha de auditoria."
+   },
+   {
+    "item": "7. Juros 1% a.m. e multa 2% por atraso",
+    "situacao": "ok",
+    "detalhe": "Multa de 2% e juros simples de 1% ao mês, pro rata die, mais correção por IGP-M (cl. 5.7)."
+   },
+   {
+    "item": "8. Comodato/equipamentos e destino ao fim",
+    "situacao": "ausente",
+    "detalhe": "Sem comodato. A escola adquire os equipamentos (cl. 2.3) e a We Make não investe fisicamente (cl. 3.1 e). Não há bem a devolver."
+   },
+   {
+    "item": "9. Mínimo de alunos e tolerância",
+    "situacao": "divergente",
+    "detalhe": "Mínimo por ano definido (160, 180, 240, 320). Tolerância de flutuação inexistente."
+   },
+   {
+    "item": "10. Vigência alinhada ao ano letivo",
+    "situacao": "ok",
+    "detalhe": "De 01/01/2025 a 31/12/2028, anos civis completos (cl. 8.1)."
+   }
+  ],
+  "pontos_de_atencao": [
+   "Foi fornecido só o contrato. Não há aditivo, então não sei se o Censo de 2026 alterou o mínimo (180) ou a cobrança de excedentes.",
+   "Valor total inconsistente: cl. 5.1 diz R$451.200,00, mas cl. 5.2 parte de R$432.000,00 e o líquido é R$298.080,00. A multa de 20% (cl. 6.2) remete à cl. 5.1, então a base da multa fica ambígua (diferença de R$19.200,00 na base).",
+   "A mensalidade mínima salta de R$4.500,00 (2026) para R$6.900,00 (2027), cerca de 53%, e para R$9.600,00 em 2028. O mínimo de 240 alunos em 2027 só funciona se a escola tiver matrículas suficientes; senão a multa e a cobrança do piso causam fricção.",
+   "O contrato acaba em 31/12/2028 e não prorroga sozinho. A migração para o Kit We Make em 2027 pediria aditivo ou rescisão consensual.",
+   "A contratada no contrato é Denis Júlio Pereira Francisco, microempresário individual, com o CNPJ 48.760.895/0001-99. Esse CNPJ hoje é da WE MAKE EDUCACAO TECNOLOGICA LTDA (nos outros dois contratos). Não há documento sobre a sucessão para esta escola, e a cl. 12.2 veda cessão sem consentimento escrito.",
+   "Erros de redação: a Cláusula 4ª não aparece (vai da 3ª para a 5ª), há dois itens 12.1, a cl. 7.1.1 escreve 'Fundamental Anos Iniciais' para o 9º ano e a cl. 2.4 remete ao prazo da cl. 5.3.",
+   "O PDF não traz assinatura do Contratado nem trilha. Recomenda-se obter a via assinada."
+  ],
+  "avisos": [
+   "O PDF foi lido completo por read_file_content. Não houve corte em 80 páginas e o texto veio legível.",
+   "A Cláusula 4ª não aparece no texto extraído. Pode ser omissão do documento ou falha da extração. Conferir no PDF visualmente.",
+   "Assinaturas manuscritas ou em imagem podem não aparecer na extração. 'tem_assinatura_comprovada: false' significa que há só carimbo digital da Contratante no texto e nenhuma trilha, e não prova de que o Contratado não assinou.",
+   "Não há aditivo para esta escola entre os arquivos fornecidos."
+  ],
+  "gerado_em": "2026-12-29"
+ },
+ "5fce1869-dc56-426b-8fbe-102e9b0fc10f": {
+  "escola": "Escola Cristã Paz",
+  "documentos": [
+   {
+    "tipo": "contrato",
+    "titulo": "11. [300426] Escola Cristã Paz - 2027 [conformidade].pdf (Instrumento Particular de Parceria Educacional e Prestação de Serviços, modelo Parceria Padrão)",
+    "fileId": "1ZGrEhxdEoJrjtJ94jakSzaoHIMhMz8Qd",
+    "tem_assinatura_comprovada": true,
+    "data_assinatura": "2026-04-30",
+    "efeito_resumo": "Contrato de 48 meses (01/01/2027 a 31/12/2030), mensalidade inicial R$ 3.762,00, base mínima de 180 alunos, implantação isenta (cl. 4.3, 7.1, Anexo II). Trilha Autentique: 4 de 4 assinaturas (Dênis Júlio Pereira Francisco, Edina Karine Sopran De Souza Sanchez e 2 testemunhas), 30/04/2026 10:15 a 10:32; selo PAdES."
+   }
+  ],
+  "partes": {
+   "contratante_razao_social": "ESCOLA CRISTA PAZ (nome fantasia ESCOLA CRISTÃ PAZ)",
+   "cnpj": "62.363.335/0001-21",
+   "representante_legal": "Edina Karine de Sousa Sanchez, CPF 335.757.888-39 (no preâmbulo). A trilha de auditoria registra 'Edina Karine Sopran De Souza Sanchez', mesmo CPF.",
+   "endereco": "Rua Benedita Silva Rosa, nº 2450, bairro Vila Carolina, Itapetininga/SP, CEP 18.207-480",
+   "email": "escolacristapaz@gmail.com",
+   "telefone": "(15) 9 9168-3839 (WhatsApp)"
+  },
+  "vigencia": {
+   "inicio": "2027-01-01",
+   "fim": "2030-12-31",
+   "meses": 48,
+   "renovacao": "Sem prorrogação automática; continuidade exige instrumento escrito, aditivo ou novo contrato (cl. 7.2). O contrato entra em vigor na assinatura, mas o prazo de 48 meses conta de 01/01/2027; atividades preparatórias podem começar na assinatura (cl. 7.1, 7.1.1)."
+  },
+  "objeto_resumo": "Serviços educacionais no modelo Parceria Padrão: currículo de educação tecnológica e maker com cosmovisão cristã (EF1 do 1º ao 5º ano e EF2 do 6º ao 9º ano), acesso à Plataforma Digital We Make, assessoria educacional recorrente (prioritariamente remota), assessoria de ecologia formativa e onboarding inicial (presencial). Inclui documentação técnica da sala maker (memorial descritivo, layout técnico e projeto técnico detalhado) conforme Anexo II, item 8 (cl. 1.1, 1.2, Anexo II).",
+  "modelo_comercial": "outro: mensalidade composta por valor-base mensal por escola (R$ 2.200,00) mais valor por aluno ativo (R$ 11,00), com ajuste de complexidade por segmento e base mínima de faturamento de 180 alunos (cl. 4.1, 4.1.1, 4.1.2). Não é Kit We Make e não prevê material impresso.",
+  "valores": {
+   "descricao": "Memória de cálculo do Anexo II, item 4: R$ 2.200,00 + (R$ 11,00 x 180 alunos = R$ 1.980,00) = R$ 4.180,00; ajuste de complexidade 0%; desconto de 10% (R$ 418,00); mensalidade inicial R$ 3.762,00 (cl. 4.2). Implantação inicial de R$ 4.500,00 com isenção de 100%, valor final R$ 0,00 (cl. 4.3, Anexo II item 5, Anexo III item 1). O desconto de 10% aparece só no Anexo II (itens 4 e 9); o corpo das cláusulas 4.1.1 e 4.2 não o menciona.",
+   "mensalidade_inicial": 3762.0,
+   "por_ano": [
+    {
+     "ano": 2027,
+     "valor_mensal": 3762.0,
+     "valor_anual": 45144.0,
+     "valor_por_aluno": null
+    },
+    {
+     "ano": 2028,
+     "valor_mensal": null,
+     "valor_anual": null,
+     "valor_por_aluno": null
+    },
+    {
+     "ano": 2029,
+     "valor_mensal": null,
+     "valor_anual": null,
+     "valor_por_aluno": null
+    },
+    {
+     "ano": 2030,
+     "valor_mensal": null,
+     "valor_anual": null,
+     "valor_por_aluno": null
+    }
+   ],
+   "desconto_progressivo": "Não há desconto progressivo. Há desconto único de 10% sobre o subtotal (Anexo II, item 4) e 'sem ajuste de complexidade (condição promocional)' (Anexo II, item 3c). O contrato não informa quanto seria o ajuste para dois segmentos; o Anexo II só lista as faixas 0% (um segmento), 5% (dois) e 10% (três).",
+   "forma_de_calculo": "Mensalidade = (valor-base mensal + valor por aluno x alunos ativos) com ajuste de complexidade, menos desconto (cl. 4.1, Anexo II item 4). Alunos acima da base mínima pagam o valor unitário vigente mais o ajuste de complexidade, se houver (cl. 4.4, 4.4.1). Valores de 2028 em diante: não constam; dependem do IPCA (cl. 4.5). O valor por aluno efetivo não vem escrito no contrato (R$ 3.762,00 / 180 = R$ 20,90, conta minha)."
+  },
+  "minimo_alunos": {
+   "por_ano": [
+    {
+     "ano": 2027,
+     "minimo": 180
+    },
+    {
+     "ano": 2028,
+     "minimo": 180
+    },
+    {
+     "ano": 2029,
+     "minimo": 180
+    },
+    {
+     "ano": 2030,
+     "minimo": 180
+    }
+   ],
+   "tolerancia_flutuacao": "Não há. A base mínima é piso de faturamento: redução de alunos não reduz a mensalidade, salvo ajuste expresso e escrito (cl. 4.4.4; Anexo III item 5).",
+   "regra_excedente": "Aluno acima de 180 gera valor adicional igual ao valor unitário por aluno vigente (R$ 11,00 no início, reajustado) mais ajuste de complexidade quando cabível (cl. 4.4, 4.4.1). Apurado pelo Censo e suas atualizações, com cobrança complementar ou retroativa quando cabível (cl. 4.4.2, 4.4.3)."
+  },
+  "censo": {
+   "existe_clausula": true,
+   "periodicidade_ou_data": "Cadastramento até 27/02/2027 e 28/02 nos anos seguintes; atualizações até 5 de julho e 5 de dezembro de cada ano, 2027 a 2030 (Anexo I). Duas atualizações por ano.",
+   "como_funciona": "A escola cadastra e atualiza o Censo no ambiente indicado pela We Make, com nome do aluno, segmento, série, turma, data de matrícula, data de saída em caso de transferência, e nome, CPF e e-mail do responsável (cl. 2.2 'a', 2.8). Atraso superior a 30 dias autoriza suspensão parcial ou total dos acessos mediante comunicação prévia, sem novar nem alterar a base mínima (cl. 2.8.4, 2.8.5). O Censo alimenta a apuração de excedentes (cl. 4.4.2); não ajusta o mínimo para baixo.",
+   "clausula": "cl. 2.2 'a', 2.8 a 2.8.5, 4.4.2, Anexo I"
+  },
+  "reajuste_anual": {
+   "indice": "IPCA/IBGE ou outro índice oficial substituto (cl. 4.5, 4.5.3)",
+   "data_base": "Cada 12 meses de vigência contratual. O primeiro reajuste vem após 12 meses, sobre o valor inicial de R$ 3.762,00 (cl. 4.5.2). A vigência começa em 01/01/2027, então o primeiro reajuste cai em janeiro de 2028; o contrato não escreve esse mês.",
+   "regra": "Variação acumulada do IPCA; índice negativo vira zero, sem redução (cl. 4.5.1). Há renegociação por fato extraordinário que desequilibre custos diretos, mediante elementos objetivos apresentados pela Contratada (cl. 4.5.4, 4.5.5).",
+   "clausula": "cl. 4.5 a 4.5.5; Anexo III item 3",
+   "tabela_propria": null
+  },
+  "pagamento": {
+   "forma": "Boleto bancário emitido pela Contratada (cl. 4.6; Anexo III item 6). O contrato não cita Eskolare, PIX nem transferência.",
+   "parcelas": "48 mensalidades recorrentes (Anexo III item 2). Implantação isenta, valor R$ 0,00.",
+   "dia_vencimento": "Todo dia 5 (cl. 4.6.1; Anexo III item 2)",
+   "primeira_parcela": "05/01/2027; última prevista em 05/12/2030 (Anexo III item 2)",
+   "juros": "1% ao mês, pro rata die, mais correção pelo IGP-M/FGV (cl. 4.7)",
+   "multa": "2% sobre o valor devido (cl. 4.7). Atraso acima de 30 dias permite suspender atendimentos, liberações e acessos (cl. 4.7.1, 4.7.2).",
+   "clausula": "cl. 4.6, 4.6.1, 4.6.2, 4.7 a 4.7.2; Anexo III"
+  },
+  "devido_em_2026": {
+   "valor_previsto_total": 0.0,
+   "como_calculei": "A vigência começa em 01/01/2027 e a primeira mensalidade vence em 05/01/2027 (cl. 7.1; Anexo III item 2). A implantação (R$ 4.500,00) está isenta em 100% (cl. 4.3; Anexo III item 1). Nada vence em 2026 por este contrato.",
+   "parcelas_2026": "Nenhuma. Primeira cobrança: 05/01/2027, R$ 3.762,00."
+  },
+  "comodato_equipamentos": "Sem cláusula de comodato nem de fornecimento de equipamentos. Pelo contrário: a Contratada não fornece materiais, mobiliário, ferramentas nem equipamentos, salvo contratação específica (cl. 1.3, 3.2 'k', 6.1.7 'e'), e a escola compra e repõe o que for preciso (cl. 2.4). Não há destino de equipamentos ao fim do contrato porque não há equipamento We Make na escola.",
+  "rescisao_e_multa": "Rescisão antecipada e imotivada pela Contratante: multa de 30% do valor remanescente do Contrato, mais valores vencidos (cl. 7.3). Descumprimento grave imputável a qualquer parte: notificação e prazo razoável para sanar quando for sanável; depois, resolução, suspensão e as penalidades aplicáveis, inclusive a multa da cl. 7.3 'quando cabível' (cl. 5.1, 5.1.1, 5.4, 7.3.1). O contrato não define 'valor remanescente'.",
+  "foro": "Comarca de Natal/RN (cl. 11.11)",
+  "clausulas_especiais": [
+   "Cl. 4.3: implantação inicial (onboarding presencial) de R$ 4.500,00 isenta em 100% como negociação especial. O valor, quando cobrado, cobre passagens, hospedagem e translados (cl. 4.3.2); com a isenção, a We Make absorve esse custo.",
+   "Cl. 4.3.4: remarcação ou cancelamento da atividade presencial por culpa da escola permite cobrar custos adicionais de logística.",
+   "Cl. 4.4.4: base mínima de 180 alunos é piso de faturamento, sem redução automática.",
+   "Anexo II item 3c: sem ajuste de complexidade ('condição promocional'), apesar de a escola ter dois segmentos (EF1 e EF2).",
+   "Anexo II item 8: documentação técnica da sala maker com memorial descritivo, layout técnico e projeto técnico detalhado. O mesmo item traz as duas caixas 'Não aplicável' e 'Aplicável', e só a segunda está marcada.",
+   "Cl. 8.2 a 8.6: apenas direito de uso institucional, restrito, não exclusivo e vinculado à vigência; as restrições de propriedade intelectual sobrevivem ao fim do contrato.",
+   "Cl. 10.2: sigilo por toda a vigência e por 5 anos depois."
+  ],
+  "dados_para_eskolare": {
+   "razao_social": "ESCOLA CRISTA PAZ",
+   "cnpj": "62.363.335/0001-21",
+   "inscricao_estadual": null,
+   "endereco_faturamento": null,
+   "email_financeiro": null,
+   "contato_portal": null,
+   "quem_recebe_kits": null
+  },
+  "lacunas_vs_modelo_atual": [
+   {
+    "item": "1. Cobrança por boleto/Eskolare prevista",
+    "situacao": "divergente",
+    "detalhe": "Boleto bancário previsto, emitido pela Contratada (cl. 4.6; Anexo III item 6). Eskolare não aparece. Passar a faturar pela Eskolare muda o emissor do boleto e exige aditivo ou comunicação formal."
+   },
+   {
+    "item": "2. Censo anual de alunos com ajuste do mínimo",
+    "situacao": "divergente",
+    "detalhe": "Censo existe (cadastro até fevereiro e atualizações em 5/jul e 5/dez; cl. 2.8, Anexo I). Só gera excedente para cima (cl. 4.4.2); o mínimo de 180 não se ajusta para baixo (cl. 4.4.4)."
+   },
+   {
+    "item": "3. Reajuste anual com índice e data-base definidos",
+    "situacao": "ok",
+    "detalhe": "IPCA, a cada 12 meses de vigência, sobre o valor inicial (cl. 4.5, 4.5.2). A data-base não é escrita; decorre de 01/01/2027, logo janeiro de 2028 (leitura minha)."
+   },
+   {
+    "item": "4. Migração para o Kit We Make 2027",
+    "situacao": "ausente",
+    "detalhe": "Contrato Parceria Padrão com vigência iniciando em 2027, sem kit, material impresso nem cláusula de migração. A cl. 1.3 exclui 'aquisição de kits' do objeto. Migrar exige aditivo (cl. 11.5)."
+   },
+   {
+    "item": "5. Dados cadastrais completos para a Eskolare (IE, financeiro, endereço de entrega)",
+    "situacao": "ausente",
+    "detalhe": "Constam razão social, CNPJ, endereço da sede, e-mail geral e WhatsApp. Faltam inscrição estadual, e-mail financeiro, contato do portal e endereço e responsável de entrega."
+   },
+   {
+    "item": "6. Assinatura comprovada (trilha) no PDF",
+    "situacao": "ok",
+    "detalhe": "Autentique, 4 de 4 assinaturas em 30/04/2026, selo PAdES, hash SHA256 c3169846...e6ff5. Nome da signatária na trilha difere do preâmbulo (Sopran De Souza x de Sousa), mesmo CPF."
+   },
+   {
+    "item": "7. Juros 1% a.m. e multa 2% por atraso",
+    "situacao": "ok",
+    "detalhe": "Cl. 4.7: multa de 2%, juros de 1% ao mês pro rata die e correção pelo IGP-M."
+   },
+   {
+    "item": "8. Comodato/equipamentos e destino ao fim",
+    "situacao": "ausente",
+    "detalhe": "Sem comodato. A escola adquire e repõe os equipamentos (cl. 2.4) e a We Make não fornece nenhum (cl. 3.2 'k')."
+   },
+   {
+    "item": "9. Mínimo de alunos e tolerância",
+    "situacao": "divergente",
+    "detalhe": "Mínimo de 180 existe (cl. 4.1.2, 4.4.4). Não há tolerância de flutuação, e o piso é rígido."
+   },
+   {
+    "item": "10. Vigência alinhada ao ano letivo",
+    "situacao": "ok",
+    "detalhe": "01/01/2027 a 31/12/2030, ano civil (cl. 7.1). O contrato foi assinado em abril de 2026 e nada é cobrado em 2026."
+   }
+  ],
+  "pontos_de_atencao": [
+   "O contrato foi assinado em 30/04/2026, mas só começa em 2027. A escola não paga nada em 2026, e a We Make pode ter assessoria preparatória (cl. 7.1.1) sem receita.",
+   "O contrato fixa desconto de 10% e 'sem ajuste de complexidade' só no Anexo II. Se houver divergência de leitura, o corpo das cláusulas 4.1.1 e 4.2 não explica como se chega a R$ 3.762,00.",
+   "O contrato não prevê Kit We Make, material impresso, Eskolare nem comodato. Qualquer migração em 2027 depende de aditivo.",
+   "A cl. 7.3 usa 'valor remanescente do Contrato' sem definir. Hoje não há regra, como a do 2TA da Aprender e Viver (cl. 6.10), para apurá-lo.",
+   "Piso de 180 alunos sem tolerância: se a escola ficar abaixo da base, continua pagando o piso, o que tende a gerar pedido de renegociação."
+  ],
+  "avisos": [
+   "PDF lido por inteiro: 30 páginas, com termo de assinaturas e relatório de auditoria. Não foi cortado em 80 páginas, e o texto está legível.",
+   "O arquivo se chama '[conformidade]'. Não vi outra versão de contrato desta escola no Drive; a busca foi só pelo fileId informado.",
+   "O endereço de faturamento, e-mail financeiro e IE ficaram nulos porque o contrato não os traz. O endereço da sede está em partes.endereco."
+  ],
+  "gerado_em": "2026-12-29"
+ },
+ "95a3e9d8-b4d0-42d5-9ad5-c32a8a4ed4ca": {
+  "escola": "ACR Classical Christian School",
+  "documentos": [
+   {
+    "tipo": "contrato",
+    "titulo": "10. [300426] ACR School 2026 [assinado].pdf (Instrumento Particular de Contratação de Serviços)",
+    "fileId": "1g9N9kke3fCvPiLkr_AUfwmmX3MeBM4R4",
+    "tem_assinatura_comprovada": true,
+    "data_assinatura": "2026-04-30",
+    "efeito_resumo": "Contrato de 45 meses (02/04/2026 a 31/12/2029), 42 alunos mínimos, R$ 20,00/aluno/mês em 2026 e R$ 23,25 em 2027, IPCA a partir de 2028 (cl. 4.4, 7.1). Trilha Autentique: 3 de 3 assinaturas em 30/04/2026 (Dênis, Valdir Motta e uma testemunha)."
+   }
+  ],
+  "partes": {
+   "contratante_razao_social": "ACR CLASSICAL CHRISTIAN SCHOOL LTDA (nome fantasia ACR CLASSICAL CHRISTIAN SCHOOL)",
+   "cnpj": "57.733.520/0001-20",
+   "representante_legal": "Valdir Motta, CPF 115.906.898-44",
+   "endereco": "Av. Antártico, nº 425, bairro Jardim do Mar, São Bernardo do Campo/SP, CEP 09726-150 (o preâmbulo escreve 'Rua Av. Antártico')",
+   "email": "secretaria@acrschool.com.br (a trilha de auditoria registra o e-mail de assinatura valquiria@acr1.com.br)",
+   "telefone": "(11) 4174-7808 (indicado como WhatsApp no preâmbulo)"
+  },
+  "vigencia": {
+   "inicio": "2026-04-02",
+   "fim": "2029-12-31",
+   "meses": 45,
+   "renovacao": "Sem prorrogação automática; continuidade só por aditamento expresso (cl. 7.2). Os serviços de ecologia formativa começam na assinatura (cl. 7.1)."
+  },
+  "objeto_resumo": "Prestação de serviços de currículo de educação tecnológica e maker com cosmovisão cristã (EF1, do 1º ao 5º ano; 100 planos de aula), plataforma virtual de aprendizagem, assessoria educacional (3 encontros por ano, o primeiro presencial) e assessoria de ecologia formativa (cl. 1.1, 6.1.1, 6.1.3). A escola compra o material e os equipamentos do espaço maker (cl. 2.3).",
+  "modelo_comercial": "mensalidade: valor por aluno ao mês, com mínimo de 42 alunos e escada de preço por ano, sem kit nem material impresso (cl. 4.1, 4.4).",
+  "valores": {
+   "descricao": "Valor de Referência do Contrato R$ 62.370,00 (R$ 33,00 x 42 alunos x 45 meses), só base econômica de referência, não é o preço devido (cl. 4.1, 4.1.1). Preço efetivo por aluno: R$ 20,00 em 2026 (parcelas 1 a 9), R$ 23,25 em 2027 (parcelas 10 a 21), depois IPCA (cl. 4.4.1 a 4.4.3; Anexo II).",
+   "mensalidade_inicial": 840.0,
+   "por_ano": [
+    {
+     "ano": 2026,
+     "valor_mensal": 840.0,
+     "valor_anual": 7560.0,
+     "valor_por_aluno": 20.0
+    },
+    {
+     "ano": 2027,
+     "valor_mensal": 976.5,
+     "valor_anual": 11718.0,
+     "valor_por_aluno": 23.25
+    },
+    {
+     "ano": 2028,
+     "valor_mensal": null,
+     "valor_anual": null,
+     "valor_por_aluno": null
+    },
+    {
+     "ano": 2029,
+     "valor_mensal": null,
+     "valor_anual": null,
+     "valor_por_aluno": null
+    }
+   ],
+   "desconto_progressivo": "Não é desconto, é escada de preço: R$ 20,00 (2026), R$ 23,25 (2027) e, de 2028 em diante, IPCA sobre R$ 23,25 (cl. 4.4, 4.4.3). Desconto comercial sobre o Valor de Referência sem percentual (cl. 4.2, 4.4).",
+   "forma_de_calculo": "Parcela mensal = valor por aluno x alunos ativos, no mínimo 42 (cl. 4.4.1, 4.4.2). Valores de 2028 e 2029 não constam: dependem do IPCA (Anexo II lista 'Reajuste anual' nas parcelas 22 a 45)."
+  },
+  "minimo_alunos": {
+   "por_ano": [
+    {
+     "ano": 2026,
+     "minimo": 42
+    },
+    {
+     "ano": 2027,
+     "minimo": 42
+    },
+    {
+     "ano": 2028,
+     "minimo": 42
+    },
+    {
+     "ano": 2029,
+     "minimo": 42
+    }
+   ],
+   "tolerancia_flutuacao": "Não há tolerância nem regra de redução abaixo de 42. O contrato fala em 'parcela mensal mínima' (cl. 4.4.1, 4.4.2).",
+   "regra_excedente": "Aluno excedente paga o valor mensal por aluno vigente no período (cl. 4.6). Matrículas depois do início do ano entram pelo Censo, com cobrança retroativa se ocorrerem entre atualizações (cl. 4.6.1)."
+  },
+  "censo": {
+   "existe_clausula": true,
+   "periodicidade_ou_data": "A cl. 2.6.2 diz 'periodicidade bimestral'. O Anexo I marca: 2026 cadastro até 30/04 e atualizações até 5/jul, 5/set, 5/dez; 2027 a 2029 cadastro até 28/02 e atualizações até 5/mai, 5/jul, 5/set, 5/dez.",
+   "como_funciona": "A escola cadastra e atualiza o Censo (nome do aluno, segmento, série, turma, data de matrícula, data de saída; nome e e-mail do responsável, sem CPF nesta versão) no local indicado pela We Make, para liberar a plataforma (cl. 2.2 'a', 2.6, 2.6.1, 2.6.2). O CPF e dados sensíveis só são tratados se estritamente necessário (cl. 9.2.1). O Censo apura excedentes e cobrança retroativa (cl. 4.6.1). O contrato não prevê suspensão por atraso do Censo.",
+   "clausula": "cl. 2.2 'a', 2.6 a 2.6.2, 4.6.1, 9.2.1, Anexo I"
+  },
+  "reajuste_anual": {
+   "indice": "IPCA/IBGE; na ausência, o índice oficial que o substitua (cl. 4.4.3 'b')",
+   "data_base": "O primeiro reajuste ocorre na parcela 22 (vence 05/01/2028), sobre R$ 23,25, 'e assim sucessivamente a cada aniversário do contrato' (cl. 4.4.3 'c'). O aniversário do contrato seria abril (início em 02/04/2026), mas as parcelas e o Anexo II colocam o reajuste em janeiro. O período de apuração do IPCA não é definido.",
+   "regra": "IPCA aplicado anualmente ao valor mensal por aluno; deflação vira zero (cl. 4.4.3 'a'). Renegociação por aumento extraordinário de papel, logística ou licença de software (cl. 4.4.4).",
+   "clausula": "cl. 4.4.3, 4.4.4, 4.8.1",
+   "tabela_propria": "Tabela fixa só até 2027: R$ 20,00 (2026) e R$ 23,25 (2027). A partir de 2028, IPCA."
+  },
+  "pagamento": {
+   "forma": "Boleto bancário ou transferência para Banco Inter (077), agência 0001, conta 28894037-7, PIX CNPJ 48.760.895/0001-99 (cl. 4.9). Eskolare não consta.",
+   "parcelas": "45 prestações mensais e sucessivas (cl. 4.8; Anexo II)",
+   "dia_vencimento": "Dia 5 de cada mês, a partir da 2ª parcela (cl. 4.8, 4.9)",
+   "primeira_parcela": "Parcela 1 de R$ 840,00 'no ato de assinatura' (cl. 4.7; Anexo II). Parcela 2 em 05/05/2026. Atenção: cl. 4.9 diz 'a partir de maio de 2026'.",
+   "juros": "Juros simples de 1% ao mês, pro rata die, mais correção pelo IGP-M/FGV ou, se extinto, outro índice ou IPCA (cl. 4.10)",
+   "multa": "2% (cl. 4.10)",
+   "clausula": "cl. 4.7 a 4.10; Anexo II"
+  },
+  "devido_em_2026": {
+   "valor_previsto_total": 7560.0,
+   "como_calculei": "9 parcelas de R$ 840,00 em 2026 (R$ 20,00 x 42 alunos mínimos): parcela 1 na assinatura (30/04/2026) e parcelas 2 a 9 de 05/05 a 05/12/2026 (cl. 4.4.1, 4.7; Anexo II). R$ 840,00 x 9 = R$ 7.560,00. Excedentes de alunos acima de 42 somariam a esse valor (cl. 4.6).",
+   "parcelas_2026": "1ª R$ 840,00 na assinatura (30/04/2026); 2ª a 9ª de R$ 840,00 em 05/05, 05/06, 05/07, 05/08, 05/09, 05/10, 05/11 e 05/12/2026."
+  },
+  "comodato_equipamentos": "Sem comodato. A escola adquire e repõe materiais, máquinas e insumos do espaço maker (cl. 2.3). A We Make não faz investimento físico, só ajuda com a listagem de compras (cl. 3.1 'e').",
+  "rescisao_e_multa": "Rescisão unilateral imotivada pela Contratante: multa de 30% do saldo remanescente do Preço Contratual Efetivo, sobre as parcelas vincendas (cl. 7.3). A Contratante rescinde sem multa se a Contratada descumprir obrigação material e não sanar em 15 dias úteis após notificação (cl. 7.4 a 7.4.2). Violação de propriedade intelectual, sigilo ou não reprodução: multa não compensatória de 30% do Valor de Referência de R$ 62.370,00, ou seja R$ 18.711,00 (cálculo meu), além de perdas e danos (cl. 5.1).",
+  "foro": "Comarca de Natal/RN (cl. 11.11)",
+  "clausulas_especiais": [
+   "Cl. 4.1 e 4.1.1: 'Valor de Referência do Contrato' de R$ 62.370,00 não é preço devido; serve só às hipóteses expressas (multa da cl. 5.1).",
+   "Cl. 5.1: multa de 30% do Valor de Referência apenas por violação de IP, sigilo ou uso indevido.",
+   "Cl. 7.4 a 7.4.2: direito da escola de rescindir sem multa por inadimplemento material da We Make (15 dias úteis para sanar).",
+   "Cl. 2.5.1: imagem de aluno identificável só caso a caso, com anuência da escola.",
+   "Cl. 9.2.1 e 9.2.2: CPF e dados sensíveis só se estritamente necessário; melhor interesse da criança.",
+   "Cl. 6.1.3: os custos da assessoria presencial de implantação ficam com a Contratada, salvo se a escola não oferecer as condições mínimas e não avisar com 30 dias (cl. 6.1.3 'a' iii, iv). Nesse caso a escola paga a viagem."
+  ],
+  "dados_para_eskolare": {
+   "razao_social": "ACR CLASSICAL CHRISTIAN SCHOOL LTDA",
+   "cnpj": "57.733.520/0001-20",
+   "inscricao_estadual": null,
+   "endereco_faturamento": null,
+   "email_financeiro": null,
+   "contato_portal": null,
+   "quem_recebe_kits": null
+  },
+  "lacunas_vs_modelo_atual": [
+   {
+    "item": "1. Cobrança por boleto/Eskolare prevista",
+    "situacao": "divergente",
+    "detalhe": "Boleto ou transferência/PIX para o Banco Inter da We Make (cl. 4.9). Eskolare não consta."
+   },
+   {
+    "item": "2. Censo anual de alunos com ajuste do mínimo",
+    "situacao": "divergente",
+    "detalhe": "Censo com 4 atualizações por ano em 2027 a 2029 e 3 em 2026 (Anexo I), embora a cl. 2.6.2 diga 'bimestral'. Só gera excedente; o mínimo de 42 não é ajustado por Censo."
+   },
+   {
+    "item": "3. Reajuste anual com índice e data-base definidos",
+    "situacao": "divergente",
+    "detalhe": "Índice definido (IPCA, cl. 4.4.3). Data-base ambígua: 'a cada aniversário do contrato' (início em abril) versus reajuste a partir da parcela 22, em janeiro de 2028. Período de apuração do IPCA não definido."
+   },
+   {
+    "item": "4. Migração para o Kit We Make 2027",
+    "situacao": "ausente",
+    "detalhe": "Sem material impresso, sem unidade Kit e sem cláusula de migração. O 2027 já está precificado em R$ 23,25 por aluno ao mês. Migrar exige aditivo (cl. 11.5)."
+   },
+   {
+    "item": "5. Dados cadastrais completos para a Eskolare (IE, financeiro, endereço de entrega)",
+    "situacao": "ausente",
+    "detalhe": "Constam razão social, CNPJ, endereço, e-mail da secretaria e telefone. Faltam inscrição estadual, e-mail financeiro, contato do portal e endereço e responsável de entrega."
+   },
+   {
+    "item": "6. Assinatura comprovada (trilha) no PDF",
+    "situacao": "ok",
+    "detalhe": "Autentique, hash a15c4ef3...a26a8, 3 de 3 assinaturas em 30/04/2026. A testemunha 02 não consta; só uma testemunha assinou (o contrato prevê duas)."
+   },
+   {
+    "item": "7. Juros 1% a.m. e multa 2% por atraso",
+    "situacao": "ok",
+    "detalhe": "Cl. 4.10: multa de 2%, juros simples de 1% ao mês pro rata die, mais correção por IGP-M."
+   },
+   {
+    "item": "8. Comodato/equipamentos e destino ao fim",
+    "situacao": "ausente",
+    "detalhe": "Sem comodato; a escola compra os equipamentos (cl. 2.3) e a We Make não investe fisicamente (cl. 3.1 'e')."
+   },
+   {
+    "item": "9. Mínimo de alunos e tolerância",
+    "situacao": "divergente",
+    "detalhe": "Mínimo de 42 existe (cl. 4.1, 4.4.1). Não há tolerância de flutuação."
+   },
+   {
+    "item": "10. Vigência alinhada ao ano letivo",
+    "situacao": "divergente",
+    "detalhe": "Início em 02/04/2026, com assinatura em 30/04/2026 (vigência retroativa), em vez de 01/01. Termina em 31/12/2029, o que é alinhado. Primeiro ano com 9 parcelas."
+   }
+  ],
+  "pontos_de_atencao": [
+   "A cl. 2.6.2 diz censo bimestral, mas o Anexo I tem 3 atualizações em 2026 e 4 nos anos seguintes: divergência interna.",
+   "Vigência começa em 02/04/2026, 28 dias antes da assinatura (30/04/2026). Serviços de ecologia formativa 'iniciam desde a assinatura' (cl. 7.1).",
+   "Reajuste em janeiro de 2028 (parcela 22) versus 'aniversário do contrato' em abril: o texto não resolve qual vale, nem a janela de 12 meses do IPCA.",
+   "Preços de 2027 já fixos em R$ 23,25 por aluno ao mês, o que equivale a R$ 279,00 por aluno ao ano. Esse valor fica acima do Kit We Make da Aprender e Viver (R$ 250,00 por aluno ao ano), mas cobre serviços distintos (sem material impresso).",
+   "Cl. 7.3 usa 'Preço Contratual Efetivo' e 'parcelas vincendas'; a cl. 4.2 não dá o percentual do desconto, só remete ao Anexo II.",
+   "O contrato prevê duas testemunhas, mas só uma assinou."
+  ],
+  "avisos": [
+   "PDF lido por inteiro: 20 páginas, com trilha de auditoria. Não foi cortado em 80 páginas, e o texto está legível.",
+   "A cl. 2.2 'a' pede para o Censo nome e e-mail do responsável, sem o CPF; as versões das outras escolas pedem CPF (cl. 9.2.1 deste contrato restringe seu uso)."
+  ],
+  "gerado_em": "2026-12-29"
+ },
+ "c22f82b8-5021-419e-bd0f-a7b131b63910": {
+  "escola": "Escola Sagrados Corações",
+  "documentos": [
+   {
+    "tipo": "minuta",
+    "titulo": "9. Sagrados Corações.pdf (corpo do arquivo: '[Minuta] Sagrados Corações 2026.docx', Instrumento Particular de Contratação de Serviços)",
+    "fileId": "1tDRXBs-eu-T3O1gx2392ntMzYXe6JWWR",
+    "tem_assinatura_comprovada": false,
+    "data_assinatura": null,
+    "efeito_resumo": "É apenas a minuta, datada 'Natal/RN, 7 de janeiro de 2026'. Linhas de assinatura em branco, sem trilha de auditoria. Não há prova de que o contrato foi assinado. Se vier a ser assinado nesses termos: 60 meses (01/01/2026 a 31/12/2030, cl. 7.1), mínimo de 60 alunos, R$ 15,00 em 2026, R$ 17,50 em 2027, R$ 19,50 em 2028 e IPCA a partir do 37º mês."
+   }
+  ],
+  "partes": {
+   "contratante_razao_social": "SANTOS EDUCARE LTDA (nome fantasia ESCOLA SAGRADOS CORAÇÕES)",
+   "cnpj": "57.975.036/0001-08",
+   "representante_legal": "André Luiz Santos, CPF 070.615.229-84",
+   "endereco": "Rua Santos Dumont, nº 420, bairro Centro, Jacarezinho/PR, CEP 86.400-000",
+   "email": "sagradoscoracoesescola@gmail.com",
+   "telefone": "(43) 9 9651-8069 (WhatsApp)"
+  },
+  "vigencia": {
+   "inicio": "2026-01-01",
+   "fim": "2030-12-31",
+   "meses": 60,
+   "renovacao": "Sem prorrogação automática; exige aditamento expresso (cl. 7.3). Parcelas com vencimento após 31/12/2030 continuam exigíveis (cl. 7.2). Vigência e datas vêm da minuta, não de contrato assinado."
+  },
+  "objeto_resumo": "Prestação de serviços de currículo de educação tecnológica e maker com cosmovisão cristã (EF1 e EF2, do 1º ao 9º ano; 180 planos de aula), plataforma virtual de aprendizagem, assessoria educacional (3 encontros por ano, o primeiro presencial) e assessoria de ecologia formativa (cl. 1.1, 6.1.1, 6.1.3). A escola compra os materiais e equipamentos (cl. 2.3).",
+  "modelo_comercial": "mensalidade: valor por aluno ao mês, mínimo de 60 alunos, escada de preço por ano, sem kit nem material impresso (cl. 4.1 a 4.2.4).",
+  "valores": {
+   "descricao": "Valor total de referência R$ 118.800,00 (R$ 33,00 x 60 alunos x 60 meses; cl. 4.1, 4.1.1). Com desconto negociado: R$ 15,00 por aluno ao mês no 1º ano, R$ 17,50 no 2º, R$ 19,50 no 3º e IPCA sobre R$ 19,50 a partir do 37º mês (cl. 4.2 a 4.2.4).",
+   "mensalidade_inicial": 900.0,
+   "por_ano": [
+    {
+     "ano": 2026,
+     "valor_mensal": 900.0,
+     "valor_anual": 10800.0,
+     "valor_por_aluno": 15.0
+    },
+    {
+     "ano": 2027,
+     "valor_mensal": 1050.0,
+     "valor_anual": 12600.0,
+     "valor_por_aluno": 17.5
+    },
+    {
+     "ano": 2028,
+     "valor_mensal": 1170.0,
+     "valor_anual": 14040.0,
+     "valor_por_aluno": 19.5
+    },
+    {
+     "ano": 2029,
+     "valor_mensal": null,
+     "valor_anual": null,
+     "valor_por_aluno": null
+    },
+    {
+     "ano": 2030,
+     "valor_mensal": null,
+     "valor_anual": null,
+     "valor_por_aluno": null
+    }
+   ],
+   "desconto_progressivo": "Escada crescente, não desconto: R$ 15,00, R$ 17,50 e R$ 19,50 por aluno ao mês nos meses 1 a 12, 13 a 24 e 25 a 36; do mês 37 em diante, IPCA sobre R$ 19,50 (cl. 4.2.1 a 4.2.4; Anexo II).",
+   "forma_de_calculo": "Parcela mínima = valor por aluno x 60 alunos (cl. 4.2.1 a 4.2.3). Excedentes pagam o valor mensal por aluno vigente (cl. 4.4). Valores de 2029 e 2030 não constam; o Anexo II lista 'Reajuste anual' nas parcelas 37 a 60."
+  },
+  "minimo_alunos": {
+   "por_ano": [
+    {
+     "ano": 2026,
+     "minimo": 60
+    },
+    {
+     "ano": 2027,
+     "minimo": 60
+    },
+    {
+     "ano": 2028,
+     "minimo": 60
+    },
+    {
+     "ano": 2029,
+     "minimo": 60
+    },
+    {
+     "ano": 2030,
+     "minimo": 60
+    }
+   ],
+   "tolerancia_flutuacao": "Não há tolerância nem regra de redução abaixo de 60 (cl. 4.1, 4.2.1 a 4.2.3 falam em 'parcela mensal mínima').",
+   "regra_excedente": "Aluno acima do mínimo paga o valor mensal por aluno vigente no período (cl. 4.4, 4.6.1 'a'). Matrículas após o início do ano entram pelo Censo, com cobrança retroativa entre atualizações (cl. 4.4.1)."
+  },
+  "censo": {
+   "existe_clausula": true,
+   "periodicidade_ou_data": "Cl. 2.6.2: 'periodicidade bimestral'. Anexo I, todos os anos 2026 a 2030: cadastramento até 27/02 (28/02 nos demais anos) e atualizações até 5/mai, 5/jul, 5/set, 5/nov e 5/dez.",
+   "como_funciona": "A escola cadastra e atualiza o Censo (nome do aluno, segmento, série, turma, data de matrícula e saída; nome, CPF e e-mail do responsável) no local indicado pela We Make, para liberar a plataforma (cl. 2.2 'a', 2.6 a 2.6.2). Apura excedentes e cobrança retroativa (cl. 4.4.1). Não há previsão de suspensão por atraso do Censo nem ajuste do mínimo para baixo.",
+   "clausula": "cl. 2.2 'a', 2.6 a 2.6.2, 4.4.1, Anexo I"
+  },
+  "reajuste_anual": {
+   "indice": "IPCA/IBGE, com substituto legal (cl. 4.2.4 'b')",
+   "data_base": "Primeiro reajuste na parcela 37 (vence 07/01/2029), sobre R$ 19,50, e 'a cada aniversário do contrato' depois (cl. 4.2.4 'c'; 4.6.1). Janeiro, mas o contrato chama de aniversário.",
+   "regra": "IPCA anual sobre o valor mensal por aluno; deflação vale zero (cl. 4.2.4 'a'). Renegociação por aumento extraordinário de papel, logística ou licença de software (cl. 4.2.5).",
+   "clausula": "cl. 4.2.4, 4.2.5, 4.6.1",
+   "tabela_propria": "Tabela fixa nos 3 primeiros anos: R$ 15,00, R$ 17,50 e R$ 19,50 por aluno ao mês. A partir de 2029, IPCA."
+  },
+  "pagamento": {
+   "forma": "Boleto ou transferência para Banco Inter (077), agência 0001, conta 28894037-7, PIX CNPJ 48.760.895/0001-99 (cl. 4.7). Eskolare não consta.",
+   "parcelas": "60 prestações mensais e sucessivas (cl. 4.6; Anexo II)",
+   "dia_vencimento": "Dia 7 de cada mês, a partir da 2ª parcela (cl. 4.6, 4.7)",
+   "primeira_parcela": "Parcela 1 de R$ 900,00 no ato da assinatura (cl. 4.5; Anexo II). Parcela 2 em 07/02/2026.",
+   "juros": "Juros simples de 1% ao mês, pro rata die, mais correção por IGP-M ou substituto (IPCA) (cl. 4.8)",
+   "multa": "2% (cl. 4.8)",
+   "clausula": "cl. 4.5 a 4.8; Anexo II"
+  },
+  "devido_em_2026": {
+   "valor_previsto_total": 10800.0,
+   "como_calculei": "SÓ SE A MINUTA TIVER SIDO ASSINADA NESTES TERMOS (não há prova). Pelo Anexo II, 12 parcelas de R$ 900,00 em 2026: parcela 1 na assinatura e parcelas 2 a 12 de 07/02 a 07/12/2026 (R$ 15,00 x 60 alunos mínimos). 12 x R$ 900,00 = R$ 10.800,00. Excedentes de alunos somariam a isso (cl. 4.4).",
+   "parcelas_2026": "1ª R$ 900,00 na assinatura; 2ª a 12ª de R$ 900,00 em 07/02, 07/03, 07/04, 07/05, 07/06, 07/07, 07/08, 07/09, 07/10, 07/11 e 07/12/2026 (Anexo II). Sem contrato assinado, nada disso é exigível documentalmente."
+  },
+  "comodato_equipamentos": "Sem comodato. A escola adquire e repõe materiais, máquinas e insumos (cl. 2.3). A We Make não faz investimento físico, só ajuda com a listagem de compras (cl. 3.1 'e').",
+  "rescisao_e_multa": "Cl. 5.1: o descumprimento de qualquer cláusula por qualquer parte gera 'rescisão imediata'. Cl. 5.2: multa de 30% sobre o valor total do contrato (cl. 4.1 = R$ 118.800,00, ou seja R$ 35.640,00, cálculo meu) por descumprimento de qualquer cláusula. Cl. 7.4: rescisão unilateral gera multa de 30% sobre o valor remanescente. As cl. 5.2 e 7.4 se sobrepõem. Redação da minuta.",
+  "foro": "Comarca de Natal/RN (cl. 11.11)",
+  "clausulas_especiais": [
+   "Cl. 4.2: desconto de R$ 15,00 por aluno no 1º ano, 'em caráter de negociação especial', sobre o valor de referência de R$ 33,00.",
+   "Cl. 4.5: a primeira parcela é paga na assinatura.",
+   "Cl. 6.1.3 'a' iii: os custos da assessoria inicial de implantação ficam com a Contratada, salvo se a escola não oferecer as condições mínimas e não avisar com 30 dias, caso em que a escola paga a viagem (cl. 6.1.3 'a' iv).",
+   "Cl. 7.2: as parcelas que vencerem depois de 31/12/2030 permanecem exigíveis.",
+   "Cl. 2.5: autorização de uso de imagem e vídeo do laboratório e da marca da escola em divulgação da We Make."
+  ],
+  "dados_para_eskolare": {
+   "razao_social": "SANTOS EDUCARE LTDA (nome fantasia ESCOLA SAGRADOS CORAÇÕES)",
+   "cnpj": "57.975.036/0001-08",
+   "inscricao_estadual": null,
+   "endereco_faturamento": null,
+   "email_financeiro": null,
+   "contato_portal": null,
+   "quem_recebe_kits": null
+  },
+  "lacunas_vs_modelo_atual": [
+   {
+    "item": "1. Cobrança por boleto/Eskolare prevista",
+    "situacao": "divergente",
+    "detalhe": "Boleto ou transferência/PIX para o Banco Inter da We Make (cl. 4.7). Eskolare não consta."
+   },
+   {
+    "item": "2. Censo anual de alunos com ajuste do mínimo",
+    "situacao": "divergente",
+    "detalhe": "Censo com 5 atualizações por ano (Anexo I), embora a cl. 2.6.2 diga 'bimestral'. Gera excedente; o mínimo de 60 não é ajustado."
+   },
+   {
+    "item": "3. Reajuste anual com índice e data-base definidos",
+    "situacao": "divergente",
+    "detalhe": "IPCA definido, mas só do 37º mês em diante (janeiro de 2029). Antes, tabela fixa. Data-base descrita como 'aniversário do contrato'. Período de apuração do IPCA não definido."
+   },
+   {
+    "item": "4. Migração para o Kit We Make 2027",
+    "situacao": "ausente",
+    "detalhe": "Sem kit, material impresso ou cláusula de migração. 2027 já precificado a R$ 17,50 por aluno ao mês. Exigiria contrato assinado e depois aditivo."
+   },
+   {
+    "item": "5. Dados cadastrais completos para a Eskolare (IE, financeiro, endereço de entrega)",
+    "situacao": "ausente",
+    "detalhe": "Constam razão social, CNPJ, endereço, e-mail geral e WhatsApp. Faltam inscrição estadual, e-mail financeiro, contato do portal, endereço e responsável de entrega."
+   },
+   {
+    "item": "6. Assinatura comprovada (trilha) no PDF",
+    "situacao": "ausente",
+    "detalhe": "É minuta. Linhas de assinatura em branco, sem trilha, hash ou testemunhas. Busca por 'Sagrados' e 'Santos Educare' no Drive retornou só este arquivo."
+   },
+   {
+    "item": "7. Juros 1% a.m. e multa 2% por atraso",
+    "situacao": "ok",
+    "detalhe": "Cl. 4.8: multa de 2%, juros simples de 1% ao mês e correção por IGP-M. Só vale se o contrato for assinado."
+   },
+   {
+    "item": "8. Comodato/equipamentos e destino ao fim",
+    "situacao": "ausente",
+    "detalhe": "Sem comodato; a escola compra os equipamentos (cl. 2.3)."
+   },
+   {
+    "item": "9. Mínimo de alunos e tolerância",
+    "situacao": "divergente",
+    "detalhe": "Mínimo de 60 existe (cl. 4.1). Não há tolerância de flutuação."
+   },
+   {
+    "item": "10. Vigência alinhada ao ano letivo",
+    "situacao": "ok",
+    "detalhe": "01/01/2026 a 31/12/2030 (cl. 7.1). A minuta é de 7 de janeiro de 2026 e as parcelas começam em fevereiro."
+   }
+  ],
+  "pontos_de_atencao": [
+   "No banco consta só a minuta. Sem trilha de assinatura, a We Make não consegue provar mínimo, preços, multas nem vigência. A cobrança de 2026 (R$ 10.800,00 previstos) fica sem prova documental.",
+   "A minuta é de 07/01/2026, com a primeira parcela 'na assinatura'. Se a escola já usa a plataforma em 2026 sem contrato, convém confirmar se existe o PDF assinado em outro lugar (e-mail, Autentique).",
+   "As cl. 5.1 e 5.2 (rescisão imediata e multa de 30% do valor total por qualquer descumprimento de qualquer parte) são mais duras e menos precisas que as dos contratos mais novos (Paz, ACR). A cl. 7.4 acumula multa por rescisão unilateral de 30% do remanescente.",
+   "Nome do representante no preâmbulo (André Luiz Santos) não pode ser conferido com trilha de assinatura.",
+   "A cl. 2.6.2 diz censo bimestral e o Anexo I traz 5 datas por ano."
+  ],
+  "avisos": [
+   "DOCUMENTO É MINUTA SEM ASSINATURA. O corpo do PDF inicia com '[Minuta] Sagrados Corações 2026.docx', as linhas de CONTRATANTE, CONTRATADO e testemunhas estão em branco, e não há trilha de auditoria. O título do arquivo no Drive ('9. Sagrados Corações.pdf') não informa que é minuta.",
+   "Todos os dados abaixo (vigência, valores, minimo, multas) são da minuta, não de contrato comprovadamente em vigor.",
+   "PDF lido por inteiro, sem corte em 80 páginas; texto legível."
+  ],
+  "gerado_em": "2026-12-29"
+ },
+ "d0c20506-e7ec-4fc7-8921-bc9e522996e1": {
+  "escola": "Escola Cristã Aprender e Viver",
+  "documentos": [
+   {
+    "tipo": "contrato",
+    "titulo": "[131025] Escola Cristã Aprender e Viver 2026 [assinado].pdf (Instrumento Particular de Contratação de Serviços nº 131025, original de 2026-2030)",
+    "fileId": "1rn3jJ4IDWlmprI0v7QEU-w39GRlHa47d",
+    "tem_assinatura_comprovada": true,
+    "data_assinatura": "2025-10-15",
+    "efeito_resumo": "Contrato original: 60 meses (01/01/2026 a 31/12/2030), mínimo 150 alunos, 2026 gratuito por prêmio da ACSI Brasil (cl. 4.2.1), R$ 18,25 em 2027, R$ 20,75 em 2028, R$ 22,00 em 2029 e R$ 24,00 em 2030 por aluno ao mês. Trilha Autentique: Dênis Júlio Pereira Francisco assinou em 13/10/2025, Thiago dos Santos Pereira em 14/10/2025 e a testemunha Luiz Felipe da Silva Marinho em 15/10/2025 (3 assinaturas). O documento tem data de 13 de outubro de 2025."
+   },
+   {
+    "tipo": "aditivo",
+    "titulo": "5.1 Aditivo - Escola Cristã Aprender e Viver.pdf (Termo Aditivo de Rerratificação)",
+    "fileId": "16T6v8itz1yP_E6FTXZgvHrGE3U0i6HaK",
+    "tem_assinatura_comprovada": false,
+    "data_assinatura": null,
+    "efeito_resumo": "Corrige 10 erros materiais de referências cruzadas (cl. 2.4, 3.1 'd', 4.2, 4.4, 4.6, 5.2, 6.1.3 'a' iv, 7.2, 10.7.1, 10.8). Não altera valor, prazo ou preço. Instrumento datado 'Natal/RN, 21 de outubro de 2025'. O texto extraído começa com '[Minuta] ...docx', tem linhas de assinatura em branco e nenhuma trilha: assinatura não comprovada."
+   },
+   {
+    "tipo": "aditivo",
+    "titulo": "[131025] Termo Aditivo - Escola Cristã Aprender e Viver 2026.pdf",
+    "fileId": "1yihuLS2vA9KPM-Wdwv8KAWD6q1VKvwEu",
+    "tem_assinatura_comprovada": false,
+    "data_assinatura": null,
+    "efeito_resumo": "Mesmo texto do 5.1 (rerratificação de 21/10/2025), com tamanho idêntico no Drive (145.217 bytes). Apesar do título '2026', NÃO traz a gratuidade de 2026; a gratuidade está no contrato original (cl. 4.2.1). Sem trilha de assinatura."
+   },
+   {
+    "tipo": "aditivo",
+    "titulo": "[2TA] Termo Aditivo - Escola Cristã Aprender e Viver 2027.pdf (Segundo Termo Aditivo, migração para Kit We Make)",
+    "fileId": "140qLSL5-c6dekWZUKDOnE8suOmx8EJxi",
+    "tem_assinatura_comprovada": false,
+    "data_assinatura": null,
+    "efeito_resumo": "Instrumento datado 'João Pessoa/PB, 18 de setembro de 2026'. Migra o objeto para o Kit We Make a partir do ano letivo de 2027: R$ 250,00 por aluno, 158 alunos, R$ 39.500,00 em 5 parcelas de R$ 7.900,00 (05/01 a 05/05/2027), mantém vigência até 31/12/2030 (cl. 1.2, 6.3, 6.4; Anexo II). Revoga as cl. 4.1 a 4.6 do contrato e o Anexo II (cl. 6.1) e muda o foro para João Pessoa/PB (cl. 11.1). O PDF não tem trilha de assinatura nem assinaturas visíveis no texto: só nomes sob linhas em branco."
+   }
+  ],
+  "partes": {
+   "contratante_razao_social": "JOVENS COM UMA MISSÃO CURITIBA (nome fantasia ESCOLA CRISTÃ APRENDER E VIVER)",
+   "cnpj": "05.576.803/0001-02",
+   "representante_legal": "Thiago dos Santos Pereira, CPF 329.967.508-70",
+   "endereco": "Rua Capitão Leônidas Marques, nº 3649, bairro Uberaba, Curitiba/PR, CEP 81.550-000",
+   "email": "aprendereviver@jocumcuritiba.org.br",
+   "telefone": "(41) 9 9868-1867 (WhatsApp)"
+  },
+  "vigencia": {
+   "inicio": "2026-01-01",
+   "fim": "2030-12-31",
+   "meses": 60,
+   "renovacao": "Sem prorrogação automática (cl. 7.2 do contrato). O 2TA preserva o prazo 'integralmente inalterado' (cl. 1.2) e exige um termo aditivo anual para atualizar alunos, valor do Kit e cronograma de pagamento (cl. 6.7)."
+  },
+  "objeto_resumo": "No contrato original: currículo de educação tecnológica e maker com cosmovisão cristã (1º ao 9º ano), plataforma virtual, assessoria educacional (4 encontros, o primeiro presencial) e ecologia formativa (cl. 1.1, 6.1.3). A partir de 2027, o 2TA muda o objeto para o Kit We Make, unidade indivisível com currículo, material didático impresso em dois volumes por aluno, plataforma, assessoria recorrente e ecologia formativa (2TA cl. 2.1, 2.2).",
+  "modelo_comercial": "kit a partir de 2027 (por 2TA, não comprovado assinado); mensalidade por aluno com 2026 gratuito no contrato original. O 2TA revoga a mensalidade e passa a faturar R$ 250,00 por aluno ao ano em 5 parcelas (2TA cl. 6.1 a 6.4).",
+  "valores": {
+   "descricao": "Contrato original: referência de R$ 297.000,00 (R$ 33,00 x 150 alunos x 60 meses; cl. 4.1), desconto de R$ 144.000,00 e saldo de R$ 153.000,00 (cl. 4.2). 2026 gratuito a título de 'premiação' do concurso cultural do Congresso Nacional de Educadores Cristãos 2025 da ACSI Brasil (cl. 4.2.1). 2027 a 2030 por aluno ao mês: R$ 18,25, R$ 20,75, R$ 22,00 e R$ 24,00 (cl. 4.2.2 a 4.2.5). O 2TA substitui isso a partir de 2027 por R$ 250,00 por aluno ao ano (cl. 6.3).",
+   "mensalidade_inicial": 0.0,
+   "por_ano": [
+    {
+     "ano": 2026,
+     "valor_mensal": 0.0,
+     "valor_anual": 0.0,
+     "valor_por_aluno": 0.0
+    },
+    {
+     "ano": 2027,
+     "valor_mensal": null,
+     "valor_anual": 39500.0,
+     "valor_por_aluno": 250.0
+    },
+    {
+     "ano": 2028,
+     "valor_mensal": null,
+     "valor_anual": null,
+     "valor_por_aluno": null
+    },
+    {
+     "ano": 2029,
+     "valor_mensal": null,
+     "valor_anual": null,
+     "valor_por_aluno": null
+    },
+    {
+     "ano": 2030,
+     "valor_mensal": null,
+     "valor_anual": null,
+     "valor_por_aluno": null
+    }
+   ],
+   "desconto_progressivo": "No contrato original, desconto decrescente sobre R$ 33,00 por aluno ao mês: R$ 33,00 em 2026, R$ 14,75 em 2027, R$ 12,25 em 2028, R$ 11,00 em 2029 e R$ 9,00 em 2030 (cl. 4.2.1 a 4.2.5). Superado a partir de 2027 pelo 2TA (cl. 6.1). O 2TA diz que as condições são excepcionais por 'parceria veterana' e não são referência para novas contratações (cl. 1.4).",
+   "forma_de_calculo": "Original: parcela mínima = valor por aluno x 150 alunos. Excedentes pagam o valor do ano (cl. 4.4). 2TA: Kit We Make vigente x alunos ativos do ano letivo (cl. 6.2). 2027: R$ 250,00 x 158 = R$ 39.500,00 (cl. 6.4; Anexo I do 2TA: série a série, de 1º ao 9º ano). 2028 a 2030: Kit reajustado por IPCA sobre o valor do ano anterior e quantitativo indicado, formalizados por termo aditivo anual (cl. 6.6, 6.7)."
+  },
+  "minimo_alunos": {
+   "por_ano": [
+    {
+     "ano": 2026,
+     "minimo": 150
+    },
+    {
+     "ano": 2027,
+     "minimo": null
+    },
+    {
+     "ano": 2028,
+     "minimo": null
+    },
+    {
+     "ano": 2029,
+     "minimo": null
+    },
+    {
+     "ano": 2030,
+     "minimo": null
+    }
+   ],
+   "tolerancia_flutuacao": "Original: mínimo de 150 sem tolerância (cl. 4.1.1, 4.2.2). 2TA: sem mínimo; o quantitativo é o indicado na 2ª Chamada (até 1º de dezembro do ano anterior) e vira base de faturamento (cl. 4.1, 4.2). Redução relevante só por acordo expresso e escrito (cl. 6.9). Em 2027 o quantitativo é 158 (2TA, cl. 6.4; Anexo I).",
+   "regra_excedente": "2TA: aluno excedente paga o Kit vigente via pedido complementar. Matrícula até 15 dias antes do fim do 2º bimestre (1º trimestre para escola trimestral): Kit integral. Nos últimos 15 dias: Kit integral ou só o 2º volume. Depois: só o 2º volume, 50% do Kit (cl. 5.1 a 5.3, 6.8). Original: valor por aluno do ano (cl. 4.4)."
+  },
+  "censo": {
+   "existe_clausula": true,
+   "periodicidade_ou_data": "Original: cl. 2.6.2 diz 'bimestral'; o Anexo I marca cadastramento até 27/02/2026 e atualizações até 5/mai, 5/jul, 5/set, 5/nov e 5/dez (2026 a 2030; cadastro em 28/02 nos anos seguintes). 2TA: Primeira Chamada até 1º de novembro e Segunda Chamada até 1º de dezembro do ano anterior (2TA cl. 4.1).",
+   "como_funciona": "Original: censo com nome do aluno, segmento, série, turma, data de matrícula e saída, e nome, CPF e e-mail do responsável (cl. 2.2 'a', 2.6). Libera a plataforma e apura excedentes e cobrança retroativa (cl. 4.4.1). 2TA: o calendário do Anexo I do contrato continua só para gestão de acessos; a base de faturamento é a Segunda Chamada (2TA cl. 4.2, 4.3). As Chamadas para 2027 (1º/nov e 1º/dez/2026) já passaram, e o 2TA registra 158 alunos no Anexo I.",
+   "clausula": "cl. 2.2 'a', 2.6 a 2.6.2, 4.4.1, Anexo I; 2TA cl. 4.1 a 4.3, 5, 6.8"
+  },
+  "reajuste_anual": {
+   "indice": "IPCA/IBGE, apurado nos 12 meses encerrados em outubro do ano anterior, ou índice oficial substituto (2TA cl. 6.6)",
+   "data_base": "Outubro do ano imediatamente anterior, a partir do ano letivo de 2028 (2TA cl. 6.6). O original não tem índice: usa tabela fixa de valores por ano.",
+   "regra": "O Valor do Kit é reajustado a cada ano letivo pelo IPCA acumulado dos 12 meses encerrados em outubro, sobre o valor do ano anterior (2TA cl. 6.6). Cada ano exige termo aditivo específico com quantidade, valor reajustado e cronograma (cl. 6.7).",
+   "clausula": "2TA cl. 6.6, 6.7; contrato original cl. 4.2.2 a 4.2.5 (tabela fixa, sem índice)",
+   "tabela_propria": "Tabela fixa de 2027 a 2030 no original (R$ 18,25, R$ 20,75, R$ 22,00, R$ 24,00 por aluno ao mês), revogada a partir de 2027 pelo 2TA se este estiver assinado."
+  },
+  "pagamento": {
+   "forma": "Boleto bancário ou transferência/PIX para Banco Inter (077), agência 0001, conta 28894037-7, PIX CNPJ 48.760.895/0001-99 (original cl. 4.6; 2TA cl. 6.5). Nota fiscal do valor total do Kit enviada a aprendereviver@jocumcuritiba.org.br (2TA, Anexo II). Eskolare não consta.",
+   "parcelas": "2026: 12 parcelas de R$ 0,00. 2027 pelo 2TA: 5 parcelas iguais de R$ 7.900,00. Pelo original: 12 parcelas de R$ 2.737,50 em 2027, que o 2TA revoga (cl. 4.5; 2TA cl. 6.1, 6.4).",
+   "dia_vencimento": "Original: dia 5 (cl. 4.6; Anexo II), mas a cl. 4.5 fala em 'todo dia 10' para as parcelas gratuitas de 2026. 2TA: dia 5.",
+   "primeira_parcela": "Original: 13ª parcela em 05/01/2027. 2TA: 1ª parcela de R$ 7.900,00 em 05/01/2027 (Anexo II).",
+   "juros": "Juros simples de 1% ao mês, pro rata die, mais IGP-M (cl. 4.7). O 2TA mantém a cl. 4.7 (cl. 6.11).",
+   "multa": "2% (cl. 4.7). O 2TA permite suspender novas entregas de material e o acesso à plataforma por inadimplência não regularizada (2TA cl. 6.11).",
+   "clausula": "original cl. 4.5 a 4.7, Anexo II; 2TA cl. 6.4, 6.5, 6.11, Anexo II"
+  },
+  "devido_em_2026": {
+   "valor_previsto_total": 0.0,
+   "como_calculei": "Original cl. 4.2.1 e 4.5: parcelas 1 a 12 (2026) de R$ 0,00 por premiação da ACSI Brasil; 'Totalizando R$ 0,00 em 2026'. Anexo II confirma. O 2TA só atua a partir do ano letivo de 2027 (cl. 6.1).",
+   "parcelas_2026": "12 parcelas de R$ 0,00. Primeira cobrança: 05/01/2027 (R$ 7.900,00 pelo 2TA se assinado, ou R$ 2.737,50 pelo contrato original se o 2TA não valer)."
+  },
+  "comodato_equipamentos": "Sem comodato. A escola adquire e repõe materiais e equipamentos (cl. 2.3). A We Make não faz investimento físico (cl. 3.1 'e'). O Material Didático Impresso do Kit é fornecido pela Contratada, com devolução permitida de até 10% do 1º volume (2TA cl. 3.5), e não há destino de equipamentos ao fim do contrato.",
+  "rescisao_e_multa": "Original: o descumprimento de qualquer cláusula por qualquer parte implica rescisão imediata (cl. 5.1) e multa de 30% sobre o valor total do contrato 'considerando a cláusula 4.1' (cl. 5.2), isto é R$ 297.000,00 x 30% = R$ 89.100,00 (cálculo meu). Rescisão unilateral: multa de 30% do valor remanescente (cl. 7.3). O 2TA define 'valor remanescente' como a soma dos anos letivos ainda não iniciados até 31/12/2030, pelo último Kit e último quantitativo, mais parcelas vencidas e não pagas do ano em curso (cl. 6.10), e ratifica as cl. 5.1, 5.2 e 7.3 (cl. 12.2). Uso de IA ou scraping é infração gravíssima e permite rescisão imediata (2TA cl. 7.3). Multa não compensatória de R$ 1.000.000,00 por reproduzir a metodologia em solução própria ou de terceiros (2TA cl. 8.2).",
+  "foro": "Contrato original e rerratificação: Natal/RN (cl. 11.11; rerratificação cl. 4.3). 2TA: João Pessoa/PB (cl. 11.1), que também se aplica à rerratificação e ao próprio 2TA (cl. 11.2). Só vale se o 2TA estiver assinado.",
+  "clausulas_especiais": [
+   "Cl. 4.2.1: 2026 gratuito como premiação do concurso cultural do Congresso Nacional de Educadores Cristãos 2025, da ACSI Brasil (desconto de R$ 33,00 por aluno).",
+   "Cl. 2.12 (original): a escola paga passagens, translado e hospedagem do onboarding presencial. O 2TA revoga a cl. 2.12 e extingue o 1º encontro presencial (2TA cl. 10.1); a assessoria passa a 4 encontros anuais remotos (2TA cl. 10.2).",
+   "2TA cl. 1.4: condições 'excepcionais' por parceria veterana, sem valer como referência para novas contratações.",
+   "2TA cl. 2.2: o Kit é unidade indivisível; sem venda de componentes soltos, salvo reposição e matrícula tardia (cl. 5).",
+   "2TA cl. 3.2 a 3.6: 1º volume antes do ano letivo, 2º volume entre junho e julho; frete do pedido regular por conta da We Make; devolução do 1º volume até 10% por série até 31/05; troca de defeito em 30 dias.",
+   "2TA cl. 7: proíbe usar o material para treinar IA e fazer scraping. Cl. 8.2: multa de R$ 1.000.000,00 corrigida pelo IGP-M por reprodução da metodologia, por 5 anos após o término.",
+   "2TA cl. 9: reescreve a proteção de dados (We Make operadora, escola controladora; dados de crianças pelo melhor interesse).",
+   "2TA cl. 6.9: redução relevante de alunos pode ser ajustada por acordo.",
+   "Rerratificação (cl. 2.1): corrige referências cruzadas; não altera preços."
+  ],
+  "dados_para_eskolare": {
+   "razao_social": "JOVENS COM UMA MISSÃO CURITIBA (nome fantasia ESCOLA CRISTÃ APRENDER E VIVER)",
+   "cnpj": "05.576.803/0001-02",
+   "inscricao_estadual": null,
+   "endereco_faturamento": null,
+   "email_financeiro": "aprendereviver@jocumcuritiba.org.br (indicado como destino da nota fiscal no 2TA, Anexo II; não é descrito como e-mail financeiro)",
+   "contato_portal": null,
+   "quem_recebe_kits": "Não há pessoa nomeada. O 2TA manda entregar na sede da escola, Rua Capitão Leônidas Marques, nº 3649, Uberaba, Curitiba/PR, CEP 81.550-000, e a escola cuida da distribuição interna (2TA cl. 3.3)."
+  },
+  "lacunas_vs_modelo_atual": [
+   {
+    "item": "1. Cobrança por boleto/Eskolare prevista",
+    "situacao": "divergente",
+    "detalhe": "Boleto bancário ou transferência/PIX para o Inter da We Make (original cl. 4.6; 2TA cl. 6.5). Eskolare não aparece. O 2TA, que migra para Kit, ainda prevê faturamento direto."
+   },
+   {
+    "item": "2. Censo anual de alunos com ajuste do mínimo",
+    "situacao": "divergente",
+    "detalhe": "Censo existe (original cl. 2.6; Anexo I). O mínimo de 150 não se ajusta. O 2TA troca o mínimo por indicação anual de alunos (Chamadas até 1º/nov e 1º/dez do ano anterior; cl. 4) e exige aditivo anual (cl. 6.7)."
+   },
+   {
+    "item": "3. Reajuste anual com índice e data-base definidos",
+    "situacao": "divergente",
+    "detalhe": "Original: sem índice, tabela fixa até 2030 (cl. 4.2.2 a 4.2.5). 2TA: IPCA dos 12 meses encerrados em outubro, a partir de 2028 (cl. 6.6). Definido só se o 2TA estiver assinado."
+   },
+   {
+    "item": "4. Previsão de migração para o modelo Kit We Make 2027",
+    "situacao": "divergente",
+    "detalhe": "O 2TA faz exatamente isso (R$ 250,00 por aluno, 158 alunos, R$ 39.500,00 em 5 parcelas de R$ 7.900,00, jan a mai/2027). Mas o PDF não prova a assinatura, e o contrato original ainda vale sem o 2TA."
+   },
+   {
+    "item": "5. Dados cadastrais completos para a Eskolare (IE, financeiro, endereço de entrega)",
+    "situacao": "ausente",
+    "detalhe": "Constam razão social, CNPJ, e-mail geral e endereço de entrega (2TA cl. 3.3). Faltam inscrição estadual, contato financeiro nomeado, contato do portal e quem recebe os kits."
+   },
+   {
+    "item": "6. Assinatura comprovada (trilha) no PDF",
+    "situacao": "divergente",
+    "detalhe": "Contrato original: ok (Autentique, 13 a 15/out/2025). Rerratificação (2 arquivos) e 2TA: sem trilha nem assinaturas visíveis no texto. O 2TA está datado 18/09/2026 (João Pessoa/PB) e a Drive só tem o PDF sem assinatura."
+   },
+   {
+    "item": "7. Juros 1% a.m. e multa 2% por atraso",
+    "situacao": "ok",
+    "detalhe": "Cl. 4.7 do original; o 2TA mantém (cl. 6.11) e acrescenta suspensão de entregas e plataforma."
+   },
+   {
+    "item": "8. Comodato/equipamentos e destino ao fim",
+    "situacao": "ausente",
+    "detalhe": "Sem comodato. A escola compra os equipamentos (cl. 2.3)."
+   },
+   {
+    "item": "9. Mínimo de alunos e tolerância",
+    "situacao": "divergente",
+    "detalhe": "Original: mínimo de 150 sem tolerância. 2TA: sem mínimo; vale o quantitativo da 2ª Chamada (158 em 2027) e a redução depende de acordo (cl. 6.9)."
+   },
+   {
+    "item": "10. Vigência alinhada ao ano letivo",
+    "situacao": "ok",
+    "detalhe": "01/01/2026 a 31/12/2030 (cl. 7.1). O 2TA preserva o prazo (cl. 1.2)."
+   }
+  ],
+  "pontos_de_atencao": [
+   "DIVERGÊNCIA DO 2TA: o banco diz que foi assinado em 18/09/2026; a tabela de aditivos diz 'sem assinatura'. No PDF do Drive (fileId 140qLSL5...), o texto traz 'João Pessoa/PB, 18 de setembro de 2026', linhas de assinatura em branco com nomes (Thiago dos Santos Pereira, Dênis Júlio Pereira Francisco, testemunhas Renato Silva de Assis e Emanuel dos Santos Peixoto) e nenhuma trilha, hash ou selo. 18/09/2026 é a data do instrumento, não prova de assinatura. Ao contrário do contrato original ('[assinado]' com trilha Autentique), o arquivo se chama '[2TA]' e foi criado no Drive em 15/11/2026 pelo mesmo usuário das cópias sem assinatura. Conclusão: assinatura NÃO comprovada pelo PDF.",
+   "Sem o 2TA assinado, valem o preço original de 2027 (R$ 2.737,50 por mês, R$ 32.850,00 no ano, mínimo de 150 alunos) e o foro de Natal/RN. Com o 2TA, são R$ 39.500,00 em 5 parcelas de jan a mai/2027, a primeira em 05/01/2027, a 7 dias da data de hoje (29/12/2026). A diferença é de R$ 6.650,00 a favor da We Make em 2027.",
+   "O arquivo '[131025] Termo Aditivo ... 2026.pdf' é cópia do aditivo 5.1 (rerratificação de 21/10/2025) e não contém a gratuidade de 2026: ela está na cl. 4.2.1 do contrato original.",
+   "A rerratificação também não tem trilha de assinatura, e o texto do Drive começa com '[Minuta]'. Se não foi assinada, as referências cruzadas erradas do contrato original ficam sem correção formal (por exemplo, a cl. 5.2 remete à cl. 5.1, quando o valor está na 4.1).",
+   "A cl. 5.2 ratificada no 2TA (cl. 12.2) mede a multa sobre 'valor total do contrato, considerando a cláusula 4.1'. O 2TA revoga a cl. 4.1 a partir de 2027, então a base da multa de 30% (R$ 297.000,00 no original) fica ambígua.",
+   "O 2TA pede termo aditivo anual (cl. 6.7). Sem ele para 2028, 2029 e 2030, o preço do Kit e o quantitativo ficam sem formalização; o Anexo II do 2TA só cobre 2027.",
+   "O 2TA é omisso sobre Eskolare: continua com boleto/PIX e nota fiscal da We Make.",
+   "Divergência interna do original: a cl. 4.5 fala em vencimento no 'dia 10' para as parcelas gratuitas de 2026, e o restante do texto fala em dia 5.",
+   "O contrato original é anterior ao Kit: a cl. 6.1.3 prevê 4 encontros com o primeiro presencial, e o 2TA extingue o onboarding presencial (cl. 10.1) e muda a assessoria para 4 encontros remotos anuais.",
+   "Cl. 2.12 do original joga na escola os custos de passagens, translado e hospedagem do onboarding; o 2TA revoga isso, mas só se assinado."
+  ],
+  "avisos": [
+   "CONTRATO ORIGINAL ENCONTRADO NO DRIVE. Busca com title contains 'Aprender e Viver' e 'contrato' retornou vazio; a busca com 'Aprender' e 'Viver' e a busca por fullText '131025' acharam: '[131025] Escola Cristã Aprender e Viver 2026 [assinado].pdf', fileId 1rn3jJ4IDWlmprI0v7QEU-w39GRlHa47d (assinado, trilha Autentique, 3 assinaturas, 13 a 15/out/2025). Esse fileId não está na lista do pedido nem, pelo que foi informado, no banco.",
+   "Há outros arquivos do Drive não lidos: '5. Escola Cristã Aprender e Viver.pdf' (1ZaLGFLgGR1_w2osZdy33eLpk_yyZtfeC; mesmo tamanho, 590.537 bytes, que o contrato assinado, provável cópia do contrato) e '[Minuta] Termo Aditivo - Escola Cristã Aprender e Viver 2027 [conformidade].pdf' (1beCJohK3AZPHxTSrswE2hnyjywfISDcE; minuta de 13/11/2026). A minuta 2027 pode diferir do 2TA lido. A pasta da escola no Drive é 1jVa_lmsOtVManMSsFMaItwryZ1SvTR2x.",
+   "Os arquivos da rerratificação (16T6v8it..., 1yihuLS2...) e do 2TA vieram como PDF sem trilha de assinatura e sem imagens de assinatura no texto extraído. A extração é só texto; não afasto que haja assinatura manuscrita em imagem. Confira o PDF no Drive.",
+   "PDFs lidos por inteiro, sem corte em 80 páginas.",
+   "A data de assinatura do contrato original é 2025-10-15 (última assinatura, a da testemunha). O documento é de 13 de outubro de 2025."
+  ],
+  "gerado_em": "2026-12-29"
+ }
+}
