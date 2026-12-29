@@ -31,6 +31,7 @@ export interface DashboardData {
     vigenciaFim: string | null
   }[]
   clausulasEspeciais: { nome: string; clausula: string }[]
+  reajuste2027: { nome: string; tipo: string; rotulo: string; valor: string; quando: string; clausula: string; semIndice: boolean; alerta: string | null }[]
 }
 
 // Paleta categórica validada (CVD-safe nos 4 primeiros slots, ordem fixa —
@@ -122,7 +123,7 @@ function RankingBarras({ titulo, itens, maior }: { titulo: string; itens: { nome
 }
 
 export function ContratosDashboardClient({ data, mapa }: { data: DashboardData; mapa: React.ReactNode }) {
-  const { kpis, modeloComercial, alunosPorSegmento, renovacoes, contratosResumo, clausulasEspeciais } = data
+  const { kpis, modeloComercial, alunosPorSegmento, renovacoes, contratosResumo, clausulasEspeciais, reajuste2027 } = data
 
   const topAnual = [...contratosResumo].filter(c => c.valorAnual > 0).sort((a, b) => b.valorAnual - a.valorAnual).slice(0, 10)
     .map(c => ({ nome: c.nome, valor: c.valorAnual }))
@@ -165,6 +166,38 @@ export function ContratosDashboardClient({ data, mapa }: { data: DashboardData; 
         <Kpi label="Aditivos Pendentes" value={String(kpis.aditivosPendentes)} insight="Termos aditivos já registrados que ainda aguardam assinatura da escola." color="#f59e0b" bg="#fffbeb" border="#fcd34d" />
         <Kpi label="Cláusulas Especiais" value={String(kpis.comClausulaEspecial)} insight="Contratos com condição comercial fora do padrão — ver lista de referência abaixo." color="#dc2626" bg="#fef2f2" border="#fecaca" />
       </div>
+
+
+      {/* ── Reajuste em 2027 por escola veterana (destaque) ───────────── */}
+      {reajuste2027.length > 0 && (
+        <div style={{ ...cardBase, border: '1.5px solid #00889e' }}>
+          <div style={{ ...secHdr, background: '#f0fdfa', display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '1rem', flexWrap: 'wrap' }}>
+            <div>
+              <div style={secTitle}>Reajuste em 2027 · escolas veteranas</div>
+              <div style={secSub}>Como cada contrato manda reajustar no ano que vem. Escolas sem cláusula de índice aparecem em vermelho.</div>
+            </div>
+            <a href="/contratos/dossie-veteranas" style={{ fontSize: '.78rem', fontWeight: 700, color: '#00889e', textDecoration: 'none', whiteSpace: 'nowrap' }}>Abrir dossiê completo →</a>
+          </div>
+          <div style={{ padding: '1.1rem 1.5rem', display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))', gap: '.9rem' }}>
+            {reajuste2027.map(r => {
+              const cor = r.semIndice ? '#dc2626' : r.tipo === 'ipca' || r.tipo === 'fixo' ? '#f59e0b' : '#16a34a'
+              return (
+                <div key={r.nome} style={{ border: '1px solid #e2e8f0', borderLeft: `4px solid ${cor}`, borderRadius: 10, padding: '.85rem 1rem', display: 'flex', flexDirection: 'column', gap: '.4rem', background: '#fff' }}>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', gap: '.5rem', alignItems: 'flex-start' }}>
+                    <strong style={{ fontSize: '.85rem', color: '#002933' }}>{r.nome}</strong>
+                    <span style={{ fontSize: '.66rem', fontWeight: 700, padding: '.15rem .5rem', borderRadius: 99, background: cor + '22', color: cor, whiteSpace: 'nowrap' }}>{r.rotulo}</span>
+                  </div>
+                  {r.semIndice ? <span style={{ alignSelf: 'flex-start', fontSize: '.66rem', fontWeight: 700, padding: '.15rem .5rem', borderRadius: 99, background: '#fee2e2', color: '#991b1b' }}>Sem cláusula de reajuste por índice</span> : null}
+                  <div style={{ fontSize: '.8rem', color: '#002933', lineHeight: 1.45 }}>{r.valor}</div>
+                  <div style={{ fontSize: '.74rem', color: '#64748b' }}><b>Quando:</b> {r.quando}</div>
+                  {r.alerta ? <div style={{ fontSize: '.72rem', color: '#92400e', background: '#fef3c7', padding: '.35rem .55rem', borderRadius: 8 }}>{r.alerta}</div> : null}
+                  <div style={{ fontSize: '.68rem', color: '#94a3b8' }}>{r.clausula}</div>
+                </div>
+              )
+            })}
+          </div>
+        </div>
+      )}
 
       <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1.5rem', alignItems: 'start' }}>
 

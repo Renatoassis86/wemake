@@ -4,6 +4,7 @@ import { calcTotalAlunosContrato, calcValorTotalContrato, SERIES_CONTRATO } from
 // BrasilMapa lê um geojson do disco (fs) — só pode rodar no servidor, por
 // isso é montado aqui (Server Component) e passado pronto como children pro
 // componente client, em vez de ser importado lá dentro.
+import { extraidoDaEscola } from '@/lib/dossie-veteranas'
 import { BrasilMapa } from '@/components/comercial/BrasilMapa'
 
 export const dynamic = 'force-dynamic'
@@ -129,7 +130,16 @@ export default async function ContratosPage() {
     .map(c => ({ nome: escolasPorId.get(c.escola_id)?.nome ?? '—', clausula: c.clausulas_especiais as string }))
     .sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'))
 
-  const data: DashboardData = { kpis, modeloComercial, alunosPorSegmento, renovacoes, contratosResumo, clausulasEspeciais }
+  // ── Reajuste de 2027 das veteranas (resumo conferido no dossiê) ─────────
+  const reajuste2027: DashboardData['reajuste2027'] = ativos
+    .filter(c => c.marcado_veterana)
+    .map(c => ({ nome: escolasPorId.get(c.escola_id)?.nome ?? '—', r: extraidoDaEscola(c.escola_id)?.reajuste_2027 }))
+    .map(({ nome, r }) => r
+      ? { nome, tipo: r.tipo, rotulo: r.rotulo, valor: r.valor, quando: r.quando, clausula: r.clausula, semIndice: !!r.sem_indice, alerta: r.alerta ?? null }
+      : { nome, tipo: 'sem_clausula', rotulo: 'Sem cláusula identificada', valor: 'Nenhuma regra de reajuste para 2027 foi localizada. Confira o contrato.', quando: '—', clausula: '', semIndice: true, alerta: null })
+    .sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'))
+
+  const data: DashboardData = { kpis, modeloComercial, alunosPorSegmento, renovacoes, contratosResumo, clausulasEspeciais, reajuste2027 }
 
   return <ContratosDashboardClient data={data} mapa={<BrasilMapa porEstado={porEstado} width={360} height={360} />} />
 }
